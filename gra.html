@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SPACEFIGHTER: The Bullet Hell | Michał Jarosiński</title>
-    <meta name="description" content="SPACEFIGHTER: The Bullet Hell — autorska gra indie dostępna na Steam. Kosmiczna strzelanka bullet hell stworzona przez Michała Jarosińskiego.">
+    <meta name="description" content="SPACEFIGHTER: The Bullet Hell — autorska gra indie dostępna na Steam. Wersja 2.0 z 3 grudnia 2026: bezpłatna aktualizacja, gra zbudowana od nowa, 6 statków, 19 broni, 9 bossów i kooperacja online (beta).">
     <meta name="keywords" content="SPACEFIGHTER, bullet hell, gra indie, Steam, kosmiczna strzelanka, Michał Jarosiński">
     <meta name="author" content="Michał Jarosiński">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -16,7 +16,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://m-jaro.pl/gra.html">
     <meta property="og:title" content="SPACEFIGHTER: The Bullet Hell | Michał Jarosiński">
-    <meta property="og:description" content="Kosmiczna strzelanka bullet hell dostępna na Steam. Autorska gra indie stworzona przez Michała Jarosińskiego.">
+    <meta property="og:description" content="Kosmiczna strzelanka bullet hell dostępna na Steam. Wersja 2.0 z 3 grudnia 2026 to bezpłatna aktualizacja: gra zbudowana od nowa.">
     <meta property="og:image" content="https://m-jaro.pl/og-gra.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -29,7 +29,7 @@
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://m-jaro.pl/gra.html">
     <meta property="twitter:title" content="SPACEFIGHTER: The Bullet Hell | Michał Jarosiński">
-    <meta property="twitter:description" content="Kosmiczna strzelanka bullet hell dostępna na Steam.">
+    <meta property="twitter:description" content="Kosmiczna strzelanka bullet hell dostępna na Steam. Wersja 2.0 z 3 grudnia 2026: bezpłatna aktualizacja.">
     <meta property="twitter:image" content="https://m-jaro.pl/og-gra.jpg">
     <meta property="twitter:image:alt" content="SPACEFIGHTER: The Bullet Hell key art">
 
@@ -49,7 +49,9 @@
                 "@id": "https://m-jaro.pl/gra.html#game",
                 "name": "SPACEFIGHTER: The Bullet Hell",
                 "alternateName": "SPACEFIGHTER",
-                "description": "Kosmiczna strzelanka bullet hell dostępna na Steam",
+                "description": "Kosmiczna strzelanka bullet hell dostępna na Steam. Wersja 2.0 (3 grudnia 2026, bezpłatna aktualizacja) zbudowana od nowa: 6 statków, 19 broni, 9 bossów, kooperacja online do 4 graczy (beta).",
+                "softwareVersion": "2.0",
+                "dateModified": "2026-12-03",
                 "url": "https://store.steampowered.com/app/4451950/SPACEFIGHTER__The_Bullet_Hell/",
                 "image": "https://m-jaro.pl/og-gra.jpg",
                 "applicationCategory": "GameApplication",
@@ -64,7 +66,7 @@
                     "price": "2.99",
                     "priceCurrency": "USD",
                     "url": "https://store.steampowered.com/app/4451950/SPACEFIGHTER__The_Bullet_Hell/",
-                    "availability": "https://schema.org/PreOrder"
+                    "availability": "https://schema.org/InStock"
                 }
             },
             {
@@ -81,6 +83,7 @@
                 "inLanguage": "pl-PL",
                 "about": { "@id": "https://m-jaro.pl/gra.html#game" },
                 "primaryImageOfPage": "https://m-jaro.pl/og-gra.jpg",
+                "dateModified": "2026-12-03",
                 "isPartOf": { "@id": "https://m-jaro.pl/#website" },
                 "breadcrumb": {
                     "@type": "BreadcrumbList",
@@ -408,7 +411,7 @@
             display: block;
             margin: 0 auto;
             width: 100%;
-            max-width: min(90%, 480px);
+            max-width: min(90%, 640px);
             height: auto;
             object-fit: contain;
         }
@@ -433,6 +436,13 @@
         .hero-trailer:hover {
             border-color: rgba(0, 255, 255, 0.35);
             box-shadow: 0 0 40px rgba(0, 255, 255, 0.12);
+        }
+        .hero-trailer-video {
+            width: 100%;
+            height: 100%;
+            display: block;
+            background: #000;
+            object-fit: contain;
         }
         .hero-trailer iframe {
             width: 100%;
@@ -974,26 +984,19 @@
         <section id="hero" aria-label="SPACEFIGHTER: The Bullet Hell">
             <div class="hero-inner">
                 <h1 class="hero-title" data-eye-title="SPACEFIGHTER" data-eye="Tytuł gry: bullet hell shooter dostępny na Steam.">
-                    <img src="press/logo/LOGOGRY.webp" alt="SPACEFIGHTER: The Bullet Hell" class="hero-logo-img" width="960" height="350" fetchpriority="high">
+                    <img src="press/logo/LOGOGRY.webp" alt="SPACEFIGHTER: The Bullet Hell" class="hero-logo-img" width="1487" height="262" fetchpriority="high">
                 </h1>
 
-                <div class="hero-trailer" aria-label="Trailer gry" data-eye-title="Trailer" data-eye="Obejrzyj zwiastun gry na YouTube.">
-                    <button type="button" class="yt-facade" id="yt-facade" aria-label="Odtwórz trailer" data-eye-title="Odtwórz" data-eye="Kliknij aby zobaczyć zwiastun SPACEFIGHTER."
-                            data-src="https://www.youtube.com/embed/YvaGGq1Ct3c"
-                            data-title="SPACEFIGHTER — Trailer"
-                            data-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
-                        <img src="https://i.ytimg.com/vi/YvaGGq1Ct3c/hqdefault.jpg" alt="" loading="lazy">
-                        <span class="hero-trailer-placeholder">
-                            <span class="play-icon" aria-hidden="true">&#9654;</span>
-                            <span class="label">Odtwórz trailer</span>
-                        </span>
-                    </button>
+                <div class="hero-trailer" aria-label="Trailer gry" data-eye-title="Trailer" data-eye="Obejrzyj zwiastun wersji 2.0. Kliknij, aby odtworzyć.">
+                    <button type="button" class="yt-facade" id="yt-facade" aria-label="Odtwórz trailer" data-src="https://www.youtube.com/embed/VuIG0Snz11I" data-title="SPACEFIGHTER 2.0 — Trailer" data-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"><img src="press/trailer/space-fighter-2.0-poster.jpg" alt="" width="1280" height="720" loading="lazy"><span class="hero-trailer-placeholder"><span class="play-icon" aria-hidden="true">&#9654;</span><span class="label">Odtwórz trailer</span></span></button>
                 </div>
 
                 <p class="hero-desc">
                     Zmasowany ogień, precyzja i kosmiczna arena.
                     Autorska gra indie stworzona od podstaw.
                     Jak długo wytrzymasz?
+                    Wersja 2.0 ukazała się 3 grudnia 2026 jako bezpłatna aktualizacja: gra została zbudowana od nowa.
+                    Sześć statków, 19 broni, 9 bossów, 13 członków załogi, 11 języków i kooperacja online do 4 graczy (beta).
                 </p>
 
                 <div class="hero-cta">
@@ -1082,15 +1085,12 @@
         // ── SCREENSHOTS GRID ──
         // Generated first so subsequent handlers (cursor, lightbox, reveal) can pick up the items.
         const SCREENSHOTS = [
-            { file: 'steam1.jpg', alt: 'SPACEFIGHTER — walka z bossem The Fortress', eyeTitle: 'The Fortress', eye: 'Epicka walka z pierwszym bossem.' },
-            { file: 'steam2.jpg', alt: 'SPACEFIGHTER — wybór statku (Ship Selection)', eyeTitle: 'Wybór statku', eye: 'Obierz swój statek na początek misji.' },
-            { file: 'steam3.jpg', alt: 'SPACEFIGHTER — nadciągająca fala The Siege', eyeTitle: 'The Siege', eye: 'Kolejna fala wrogów do pokonania.' },
-            { file: 'steam4.jpg', alt: 'SPACEFIGHTER — warsztat ulepszeń (Mothership Workshop)', eyeTitle: 'Warsztat statku', eye: 'Modernizuj i personalizuj swój statek.' },
-            { file: 'steam5.jpg', alt: 'SPACEFIGHTER — walka z bossem The Hunter', eyeTitle: 'The Hunter', eye: 'Zjadliwy boss gotowy do ataku.' },
-            { file: 'steam6.jpg', alt: 'SPACEFIGHTER — ulepszenia matki (Mothership Upgrades)', eyeTitle: 'Ulepszenia', eye: 'System modernizacji statku macierzystego.' },
-            { file: 'steam7.jpg', alt: 'SPACEFIGHTER — intensywna rozgrywka bullet hell', eyeTitle: 'Akcja', eye: 'Intensywna rozgrywka pełna kul i chaosu.' },
-            { file: 'steam8.jpg', alt: 'SPACEFIGHTER — wybór załogi (Crew)', eyeTitle: 'Załoga', eye: 'Wybierz specjalistów do swojej drużyny.' },
-            { file: 'steam9.jpg', alt: 'SPACEFIGHTER — wczesna runa, kosmiczna arena', eyeTitle: 'Arena kosmiczna', eye: 'Walka na wczesnym etapie przygody.' }
+            { file: 'steam1.jpg', alt: 'SPACEFIGHTER — walka z bossem wśród chmury pocisków', eyeTitle: 'Walka z bossem', eye: 'Chmura pocisków i boss na ekranie.' },
+            { file: 'steam2.jpg', alt: 'SPACEFIGHTER — walka z bossem The Centurion', eyeTitle: 'The Centurion', eye: 'Boss z paskiem zdrowia i własnym HUD statku.' },
+            { file: 'steam3.jpg', alt: 'SPACEFIGHTER — horda wrogów i pocisków', eyeTitle: 'Horda', eye: 'Roje wrogów i ogień na całym ekranie.' },
+            { file: 'steam4.jpg', alt: 'SPACEFIGHTER — wczesna faza rozgrywki z HUD statku', eyeTitle: 'Początek rozgrywki', eye: 'Statek, planeta i pierwsze fale wrogów.' },
+            { file: 'steam5.jpg', alt: 'SPACEFIGHTER — rozgrywka z własnym HUD statku i listą broni', eyeTitle: 'Własny HUD', eye: 'Każdy z sześciu statków ma własny HUD.' },
+            { file: 'steam6.jpg', alt: 'SPACEFIGHTER — gęsta fala wrogów i eksplozje', eyeTitle: 'Gęsta fala', eye: 'Eksplozje i fala wrogów w pełnym biegu.' }
         ];
         const screenshotsGrid = document.getElementById('screenshots-grid');
         SCREENSHOTS.forEach((shot, i) => {

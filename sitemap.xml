@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://m-jaro.pl/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -126,7 +126,7 @@
 
   <url>
     <loc>https://m-jaro.pl/gra.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -134,22 +134,22 @@
       <image:title>SPACEFIGHTER: The Bullet Hell</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://m-jaro.pl/press/screenshots/1wave.webp</image:loc>
-      <image:title>SPACEFIGHTER — pierwsza fala wrogów</image:title>
+      <image:loc>https://m-jaro.pl/press/screenshots/screenshot-1.webp</image:loc>
+      <image:title>SPACEFIGHTER — rozgrywka w wersji 2.0</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://m-jaro.pl/press/screenshots/boss2.webp</image:loc>
+      <image:loc>https://m-jaro.pl/press/screenshots/boss.webp</image:loc>
       <image:title>SPACEFIGHTER — walka z bossem</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://m-jaro.pl/press/screenshots/upgrades.webp</image:loc>
-      <image:title>SPACEFIGHTER — ekran ulepszeń</image:title>
+      <image:loc>https://m-jaro.pl/press/screenshots/screenshot-4.webp</image:loc>
+      <image:title>SPACEFIGHTER — walka z bossem The Centurion</image:title>
     </image:image>
   </url>
 
   <url>
     <loc>https://m-jaro.pl/gra-press.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -193,7 +193,7 @@
 
   <url>
     <loc>https://m-jaro.pl/gry.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

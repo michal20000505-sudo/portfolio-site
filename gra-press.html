@@ -6,8 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="pomiar.js?v=20261030b"></script>
     <title>SPACEFIGHTER: The Bullet Hell — Press Kit</title>
-    <meta name="description" content="Official press kit for SPACEFIGHTER: The Bullet Hell — solo-dev bullet heaven launching June 8, 2026 inside Steam Bullet Fest 2026. Factsheet, screenshots, descriptions, assets and contact.">
-    <meta name="keywords" content="SPACEFIGHTER, press kit, bullet hell, bullet heaven, indie game, Steam Bullet Fest 2026, Michał Jarosiński">
+    <meta name="description" content="Official press kit for SPACEFIGHTER: The Bullet Hell — solo-dev bullet heaven version 2.0 released December 3, 2026 as a free update. Factsheet, screenshots, descriptions, assets and contact.">
+    <meta name="keywords" content="SPACEFIGHTER, press kit, bullet hell, bullet heaven, indie game, SPACEFIGHTER 2.0, Michał Jarosiński">
     <meta name="author" content="Michał Jarosiński">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://m-jaro.pl/gra-press.html">
@@ -44,7 +44,9 @@
                 "@id": "https://m-jaro.pl/gra.html#game",
                 "name": "SPACEFIGHTER: The Bullet Hell",
                 "alternateName": "SPACEFIGHTER",
-                "description": "Top-down bullet-heaven roguelite where every run is a new build. Stack three weapon trees into synergies, fight bosses with real mechanics, and survive the chaos.",
+                "description": "Top-down bullet-heaven roguelite in space. Version 2.0, a free update released on December 3, 2026, rebuilt the game from scratch: 6 ships, 19 weapons, 9 bosses and online co-op for up to 4 players (beta).",
+                "softwareVersion": "2.0",
+                "dateModified": "2026-12-03",
                 "url": "https://store.steampowered.com/app/4451950/SPACEFIGHTER__The_Bullet_Hell/",
                 "image": "https://m-jaro.pl/og-gra.jpg",
                 "applicationCategory": "GameApplication",
@@ -60,7 +62,7 @@
                     "price": "2.99",
                     "priceCurrency": "USD",
                     "url": "https://store.steampowered.com/app/4451950/SPACEFIGHTER__The_Bullet_Hell/",
-                    "availability": "https://schema.org/PreOrder"
+                    "availability": "https://schema.org/InStock"
                 }
             },
             {
@@ -76,6 +78,7 @@
                 "url": "https://m-jaro.pl/gra-press.html",
                 "name": "SPACEFIGHTER: The Bullet Hell — Press Kit",
                 "description": "Official press kit for SPACEFIGHTER: The Bullet Hell. Factsheet, screenshots, descriptions, assets and contact.",
+                "dateModified": "2026-12-03",
                 "inLanguage": "en",
                 "about": { "@id": "https://m-jaro.pl/gra.html#game" },
                 "primaryImageOfPage": "https://m-jaro.pl/og-gra.jpg",
@@ -412,7 +415,7 @@
         .press-hero-logo {
             display: block;
             width: 100%;
-            max-width: 420px;
+            max-width: 600px;
             height: auto;
             object-fit: contain;
         }
@@ -564,11 +567,13 @@
             border-radius: 12px;
             overflow: hidden;
         }
+        .trailer-wrap video,
         .trailer-wrap iframe {
             width: 100%;
             height: 100%;
             border: none;
             display: block;
+            background: #000;
         }
         .trailer-placeholder {
             position: absolute;
@@ -1259,17 +1264,16 @@
                 <span class="press-label" data-i18n="press_label">Press Kit</span>
 
                 <h1 class="press-hero-title">
-                    <img src="press/logo/LOGOGRY.png" alt="SPACEFIGHTER: The Bullet Hell" class="press-hero-logo" fetchpriority="high">
+                    <img src="press/logo/LOGOGRY.png" alt="SPACEFIGHTER: The Bullet Hell" class="press-hero-logo" width="1487" height="262" fetchpriority="high">
                 </h1>
 
                 <p class="hero-tagline" data-i18n-html="hero.tag">
-                    <strong>Vampire Survivors meets bullet hell — in space.</strong>
-                    A top-down bullet-heaven roguelite where every run is a new build.
-                    Solo-dev project launching <strong>June 8, 2026</strong> inside Steam Bullet Fest 2026.
+                    <strong>SPACEFIGHTER is a top-down bullet-heaven roguelite in space.</strong>
+                    Version 2.0 was released on December 3, 2026 as a free update: the game was rebuilt from scratch.
                 </p>
 
                 <div class="hero-meta">
-                    <span class="chip chip-yellow" data-i18n="chip.release">Releases June 8, 2026</span>
+                    <span class="chip chip-yellow" data-i18n="chip.release">Version 2.0 · December 3, 2026</span>
                     <span class="chip chip-cyan" data-i18n="chip.platform">Steam · Windows</span>
                     <span class="chip" data-i18n="chip.bullet">Bullet Heaven</span>
                     <span class="chip" data-i18n="chip.roguelite">Roguelite</span>
@@ -1297,12 +1301,7 @@
                 <h2 class="section-heading" data-i18n="sec.01.heading">Watch the trailer</h2>
 
                 <div class="trailer-wrap">
-                    <iframe
-                        src="https://www.youtube.com/embed/4am-02hfpb4"
-                        title="SPACEFIGHTER — Official Trailer"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowfullscreen
-                        loading="lazy"></iframe>
+                    <iframe src="https://www.youtube.com/embed/VuIG0Snz11I" title="SPACEFIGHTER 2.0 — Official Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
                 </div>
             </div>
         </section>
@@ -1327,7 +1326,7 @@
                     <dd data-i18n="fs.based_val">Wrocław, Poland</dd>
 
                     <dt data-i18n="fs.release">Release date</dt>
-                    <dd data-i18n-html="fs.release_val">June 8, 2026 — inside <strong>Steam Bullet Fest 2026</strong> (June 8–15)</dd>
+                    <dd data-i18n-html="fs.release_val">Version 2.0: December 3, 2026 (free update)</dd>
 
                     <dt data-i18n="fs.platforms">Platforms</dt>
                     <dd data-i18n="fs.platforms_val">Windows (Steam)</dd>
@@ -1335,17 +1334,17 @@
                     <dt data-i18n="fs.genres">Genres</dt>
                     <dd data-i18n="fs.genres_val">Bullet Heaven · Roguelite · Top-Down Shooter · Survivors-like</dd>
 
-                    <dt data-i18n="fs.price">Price</dt>
-                    <dd data-i18n="fs.price_val">$2.99 USD (official launch price)</dd>
+                    <dt data-i18n="fs.coop">Multiplayer</dt>
+                    <dd data-i18n="fs.coop_val">Online co-op for up to 4 players (beta)</dd>
 
                     <dt data-i18n="fs.languages">Languages</dt>
-                    <dd data-i18n="fs.languages_val">English (interface + audio) · Store page in EN, 简体中文, Русский, Deutsch, 日本語, Português-BR, Español-LatAm, Français, Polski</dd>
+                    <dd data-i18n="fs.languages_val">11 languages · gamepad, or keyboard and mouse</dd>
 
                     <dt data-i18n="fs.engine">Engine</dt>
-                    <dd>Kotlin + LibGDX</dd>
+                    <dd>TypeScript + Pixi + Electron</dd>
 
-                    <dt data-i18n="fs.length">Length</dt>
-                    <dd data-i18n="fs.length_val">~8h to the final boss, then freeplay; runs 5–20 min (25–45 min for endgame builds); deep replayability via build variety</dd>
+                    <dt data-i18n="fs.content">Content</dt>
+                    <dd data-i18n="fs.content_val">6 ships · 19 weapons · 15 passives · 9 bosses · 13 crew members · 16 Steam achievements</dd>
 
                     <dt data-i18n="fs.steam">Steam page</dt>
                     <dd><a href="https://store.steampowered.com/app/4451950/SPACEFIGHTER__The_Bullet_Hell/" target="_blank" rel="noopener noreferrer">store.steampowered.com/app/4451950 ↗</a></dd>
@@ -1364,49 +1363,50 @@
 
                 <div class="desc-tabs" role="tablist" aria-label="Description length">
                     <button class="desc-tab active" role="tab" aria-selected="true"
-                            aria-controls="desc-50" data-target="desc-50" data-i18n="desc.tab50">50 words</button>
+                            aria-controls="desc-50" data-target="desc-50" data-i18n="desc.tab50">Short</button>
                     <button class="desc-tab" role="tab" aria-selected="false"
-                            aria-controls="desc-200" data-target="desc-200" data-i18n="desc.tab200">200 words</button>
+                            aria-controls="desc-200" data-target="desc-200" data-i18n="desc.tab200">Medium</button>
                     <button class="desc-tab" role="tab" aria-selected="false"
-                            aria-controls="desc-500" data-target="desc-500" data-i18n="desc.tab500">500 words</button>
+                            aria-controls="desc-500" data-target="desc-500" data-i18n="desc.tab500">Long</button>
                 </div>
 
                 <div class="desc-panel active" id="desc-50" role="tabpanel">
-                    <p class="desc-panel-text" id="desc-50-text" data-i18n="desc.text50" data-copy-source>SPACEFIGHTER is a top-down bullet-heaven roguelite where every run is a new build. Stack three weapon trees into broken synergies, fight bosses with real mechanics, and survive the chaos. Solo-dev project launching June 8 on Steam — right inside Steam Bullet Fest 2026.</p>
+                    <p class="desc-panel-text" id="desc-50-text" data-i18n="desc.text50" data-copy-source>SPACEFIGHTER is a top-down bullet-heaven roguelite in space. Version 2.0 was released on December 3, 2026 as a free update: the game was rebuilt from scratch. Online co-op for up to 4 players (beta).</p>
                     <div class="desc-panel-footer">
-                        <span class="word-count" data-i18n="desc.meta50">~50 words · tweet / one-liner</span>
+                        <span class="word-count" data-i18n="desc.meta50">~35 words · tweet / one-liner</span>
                         <button class="btn btn-muted copy-btn" data-copy="desc-50" data-i18n="copy_btn">Copy to clipboard</button>
                     </div>
                 </div>
 
                 <div class="desc-panel" id="desc-200" role="tabpanel">
-                    <p class="desc-panel-text" id="desc-200-text" data-i18n="desc.text200" data-copy-source>SPACEFIGHTER - The Bullet Hell is a top-down auto-shooter survival game launching June 8, 2026, on Steam — directly inside Steam Bullet Fest 2026. The game blends bullet-heaven structure (Vampire Survivors, Brotato) with shooter craft (real boss mechanics, weapon synergies, pilot identity).
+                    <p class="desc-panel-text" id="desc-200-text" data-i18n="desc.text200" data-copy-source>SPACEFIGHTER is a top-down bullet-heaven roguelite in space. Version 2.0 was released on December 3, 2026 as a free update: the game was rebuilt from scratch.
 
-Players pilot a 2D starship and build their arsenal across three branching weapon trees — ballistic, explosive, and energy — fusing them into cross-tree combinations that produce wild emergent builds. Bosses arrive mid-wave with real patterns: telegraphed wind-ups, weak points, integrated into the wave flow rather than gating it. Meta progression sits on a "mothership" hub (6+ unlockable upgrades between runs) plus rescuable crew that gives permanent ship perks across deaths.
+Six ships, 19 weapons, 15 passives, 9 bosses and 13 crew members; a mothership with a workshop, a bestiary, 16 Steam achievements, leaderboards and Steam Cloud. 11 languages; gamepad, or keyboard and mouse.
 
-The game is built solo by Michał JARO Jarosiński (Wrocław, Poland) using a modern AI-assisted development workflow — Claude Code for the codebase, AI image tools for a portion of visual assets, with creative direction, balancing, and integration owned by the developer. Full AI disclosure is on the Steam page.
+Online co-op for up to 4 players (beta). Built from scratch on a new engine (TypeScript, Pixi, Electron; previously Kotlin and LibGDX).
 
-Launch coincides with Steam Bullet Fest 2026 (June 8–15) and the Steam Summer Sale (June 25–July 9). Official launch price: $2.99 USD.</p>
+The game is built solo by Michał JARO Jarosiński (Wrocław, Poland) using a modern AI-assisted development workflow — Claude Code for the codebase, AI image tools for a portion of visual assets, with creative direction, balancing, and integration owned by the developer. Full AI disclosure is on the Steam page. In 2.0 these tools were used, among others, for the logo; ships, enemies and projectiles in the gameplay are drawn in code from pixel grids.</p>
                     <div class="desc-panel-footer">
-                        <span class="word-count" data-i18n="desc.meta200">~200 words · article intro</span>
+                        <span class="word-count" data-i18n="desc.meta200">~80 words · article intro</span>
                         <button class="btn btn-muted copy-btn" data-copy="desc-200" data-i18n="copy_btn">Copy to clipboard</button>
                     </div>
                 </div>
 
                 <div class="desc-panel" id="desc-500" role="tabpanel">
-                    <p class="desc-panel-text" id="desc-500-text" data-i18n="desc.text500" data-copy-source>When Vampire Survivors showed up in 2022, one dev with a tiny engine kicked off a whole genre. Three years later, "bullet heaven" is one of the most copied formats on Steam — and most copies miss what made the original click: the meta-loop, the build identity, the feeling that you found the synergy.
+                    <p class="desc-panel-text" id="desc-500-text" data-i18n="desc.text500" data-copy-source>SPACEFIGHTER is a top-down bullet-heaven roguelite in space. Version 2.0 was released on December 3, 2026 as a free update: the game was rebuilt from scratch.
 
-SPACEFIGHTER - The Bullet Hell is one solo dev's answer to "what should a bullet heaven feel like in 2026?" Pilot a 2D starship, choose from a roster of ships with distinct kits, and grow your arsenal across three weapon trees — ballistic, explosive, and energy. Each tree has its own scaling identity: ballistic rewards precision and consecutive hits, explosive cranks chain detonations and area control, energy is the synergy-builder with beams, lock-on, and regen tools. The fun is in the cross-tree combinations that produce wild emergent builds. By minute 12 of a good run, the screen is busy and the build is doing the work.
+Six ships, 19 weapons, 15 passives, 9 bosses and 13 crew members; a mothership with a workshop, a bestiary, 16 Steam achievements, leaderboards and Steam Cloud. 11 languages; gamepad, or keyboard and mouse.
 
-Where many survivors-likes stumble is the boss design. SPACEFIGHTER answers with bosses that have real patterns: telegraphed wind-ups, weak points, integrated into the wave flow rather than gating it. The first kill feels earned. The first wipe teaches something. Death is data — and meta progression sits on a "mothership" hub (6+ unlockable upgrades between runs) plus rescuable crew that gives permanent ship perks across deaths.
+Ships: Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider.
+Bosses: The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher.
 
-The game is built by Michał JARO Jarosiński, a solo developer from Wrocław, Poland, using a modern AI-assisted workflow. Claude Code (Anthropic) handles the codebase under his direction. AI image tools cover a portion of visual assets, with the developer doing direction, editing, balancing, audio, and final integration. The Steam page has full AI disclosure. It's part of an emerging movement of solo developers shipping at content scale that would have required full studios five years ago — and Jarosiński is openly documenting the workflow because, as he puts it, "transparency is the only way this works long-term."
+The camera pulls back 53% further, each of the six ships has its own HUD, weapon looks change across 15 upgrade levels, enemies and bosses break apart into hull fragments, and there are new effects and sound. Progress from 1.x carries over automatically.
 
-SPACEFIGHTER launches June 8, 2026 — squarely inside Steam Bullet Fest 2026 (June 8–15), Valve's first dedicated showcase for the bullet hell / bullet heaven genre. A second push lands during Steam Summer Sale (June 25 – July 9). Official launch price: $2.99 USD.
+Online co-op for up to 4 players (beta). Built from scratch on a new engine (TypeScript, Pixi, Electron; previously Kotlin and LibGDX).
 
-For fans of Vampire Survivors, Brotato, Halls of Torment, and 20 Minutes Till Dawn — but with bosses that actually fight back.</p>
+The game is built by Michał JARO Jarosiński, a solo developer from Wrocław, Poland, using a modern AI-assisted workflow. Claude Code (Anthropic) handles the codebase under his direction. AI image tools cover a portion of visual assets, with the developer doing direction, editing, balancing, audio, and final integration. The Steam page has full AI disclosure. It's part of an emerging movement of solo developers shipping at content scale that would have required full studios five years ago — and Jarosiński is openly documenting the workflow because, as he puts it, "transparency is the only way this works long-term." In 2.0 these tools were used, among others, for the logo; ships, enemies and projectiles in the gameplay are drawn in code from pixel grids.</p>
                     <div class="desc-panel-footer">
-                        <span class="word-count" data-i18n="desc.meta500">~500 words · review-ready</span>
+                        <span class="word-count" data-i18n="desc.meta500">~160 words · review-ready</span>
                         <button class="btn btn-muted copy-btn" data-copy="desc-500" data-i18n="copy_btn">Copy to clipboard</button>
                     </div>
                 </div>
@@ -1684,8 +1684,8 @@ For fans of Vampire Survivors, Brotato, Halls of Torment, and 20 Minutes Till Da
     'bc.portfolio': 'Portfolio',
     'bc.presskit': 'Press Kit',
     'press_label': 'Press Kit',
-    'hero.tag': '<strong>Vampire Survivors meets bullet hell — in space.</strong> A top-down bullet-heaven roguelite where every run is a new build. Solo-dev project launching <strong>June 8, 2026</strong> inside Steam Bullet Fest 2026.',
-    'chip.release': 'Releases June 8, 2026',
+    'hero.tag': '<strong>SPACEFIGHTER is a top-down bullet-heaven roguelite in space.</strong> Version 2.0 was released on December 3, 2026 as a free update: the game was rebuilt from scratch.',
+    'chip.release': 'Version 2.0 · December 3, 2026',
     'chip.platform': 'Steam · Windows',
     'chip.bullet': 'Bullet Heaven',
     'chip.roguelite': 'Roguelite',
@@ -1724,46 +1724,47 @@ For fans of Vampire Survivors, Brotato, Halls of Torment, and 20 Minutes Till Da
     'fs.based': 'Based in',
     'fs.based_val': 'Wrocław, Poland',
     'fs.release': 'Release date',
-    'fs.release_val': 'June 8, 2026 — inside <strong>Steam Bullet Fest 2026</strong> (June 8–15)',
+    'fs.release_val': 'Version 2.0: December 3, 2026 (free update)',
     'fs.platforms': 'Platforms',
     'fs.platforms_val': 'Windows (Steam)',
     'fs.genres': 'Genres',
     'fs.genres_val': 'Bullet Heaven · Roguelite · Top-Down Shooter · Survivors-like',
-    'fs.price': 'Price',
-    'fs.price_val': '$2.99 USD (official launch price)',
+    'fs.coop': 'Multiplayer',
+    'fs.coop_val': 'Online co-op for up to 4 players (beta)',
     'fs.languages': 'Languages',
-    'fs.languages_val': 'English (interface + audio) · Store page in EN, 简体中文, Русский, Deutsch, 日本語, Português-BR, Español-LatAm, Français, Polski',
+    'fs.languages_val': '11 languages · gamepad, or keyboard and mouse',
     'fs.engine': 'Engine',
-    'fs.length': 'Length',
-    'fs.length_val': '~8h to the final boss, then freeplay; runs 5–20 min (25–45 min for endgame builds); deep replayability via build variety',
+    'fs.content': 'Content',
+    'fs.content_val': '6 ships · 19 weapons · 15 passives · 9 bosses · 13 crew members · 16 Steam achievements',
     'fs.steam': 'Steam page',
     'fs.contact': 'Press contact',
-    'desc.tab50': '50 words',
-    'desc.tab200': '200 words',
-    'desc.tab500': '500 words',
-    'desc.meta50': '~50 words · tweet / one-liner',
-    'desc.meta200': '~200 words · article intro',
-    'desc.meta500': '~500 words · review-ready',
+    'desc.tab50': 'Short',
+    'desc.tab200': 'Medium',
+    'desc.tab500': 'Long',
+    'desc.meta50': '~35 words · tweet / one-liner',
+    'desc.meta200': '~80 words · article intro',
+    'desc.meta500': '~160 words · review-ready',
     'copy_btn': 'Copy to clipboard',
-    'desc.text50': `SPACEFIGHTER is a top-down bullet-heaven roguelite where every run is a new build. Stack three weapon trees into broken synergies, fight bosses with real mechanics, and survive the chaos. Solo-dev project launching June 8 on Steam — right inside Steam Bullet Fest 2026.`,
-    'desc.text200': `SPACEFIGHTER - The Bullet Hell is a top-down auto-shooter survival game launching June 8, 2026, on Steam — directly inside Steam Bullet Fest 2026. The game blends bullet-heaven structure (Vampire Survivors, Brotato) with shooter craft (real boss mechanics, weapon synergies, pilot identity).
+    'desc.text50': `SPACEFIGHTER is a top-down bullet-heaven roguelite in space. Version 2.0 was released on December 3, 2026 as a free update: the game was rebuilt from scratch. Online co-op for up to 4 players (beta).`,
+    'desc.text200': `SPACEFIGHTER is a top-down bullet-heaven roguelite in space. Version 2.0 was released on December 3, 2026 as a free update: the game was rebuilt from scratch.
 
-Players pilot a 2D starship and build their arsenal across three branching weapon trees — ballistic, explosive, and energy — fusing them into cross-tree combinations that produce wild emergent builds. Bosses arrive mid-wave with real patterns: telegraphed wind-ups, weak points, integrated into the wave flow rather than gating it. Meta progression sits on a "mothership" hub (6+ unlockable upgrades between runs) plus rescuable crew that gives permanent ship perks across deaths.
+Six ships, 19 weapons, 15 passives, 9 bosses and 13 crew members; a mothership with a workshop, a bestiary, 16 Steam achievements, leaderboards and Steam Cloud. 11 languages; gamepad, or keyboard and mouse.
 
-The game is built solo by Michał JARO Jarosiński (Wrocław, Poland) using a modern AI-assisted development workflow — Claude Code for the codebase, AI image tools for a portion of visual assets, with creative direction, balancing, and integration owned by the developer. Full AI disclosure is on the Steam page.
+Online co-op for up to 4 players (beta). Built from scratch on a new engine (TypeScript, Pixi, Electron; previously Kotlin and LibGDX).
 
-Launch coincides with Steam Bullet Fest 2026 (June 8–15) and the Steam Summer Sale (June 25–July 9). Official launch price: $2.99 USD.`,
-    'desc.text500': `When Vampire Survivors showed up in 2022, one dev with a tiny engine kicked off a whole genre. Three years later, "bullet heaven" is one of the most copied formats on Steam — and most copies miss what made the original click: the meta-loop, the build identity, the feeling that you found the synergy.
+The game is built solo by Michał JARO Jarosiński (Wrocław, Poland) using a modern AI-assisted development workflow — Claude Code for the codebase, AI image tools for a portion of visual assets, with creative direction, balancing, and integration owned by the developer. Full AI disclosure is on the Steam page. In 2.0 these tools were used, among others, for the logo; ships, enemies and projectiles in the gameplay are drawn in code from pixel grids.`,
+    'desc.text500': `SPACEFIGHTER is a top-down bullet-heaven roguelite in space. Version 2.0 was released on December 3, 2026 as a free update: the game was rebuilt from scratch.
 
-SPACEFIGHTER - The Bullet Hell is one solo dev's answer to "what should a bullet heaven feel like in 2026?" Pilot a 2D starship, choose from a roster of ships with distinct kits, and grow your arsenal across three weapon trees — ballistic, explosive, and energy. Each tree has its own scaling identity: ballistic rewards precision and consecutive hits, explosive cranks chain detonations and area control, energy is the synergy-builder with beams, lock-on, and regen tools. The fun is in the cross-tree combinations that produce wild emergent builds. By minute 12 of a good run, the screen is busy and the build is doing the work.
+Six ships, 19 weapons, 15 passives, 9 bosses and 13 crew members; a mothership with a workshop, a bestiary, 16 Steam achievements, leaderboards and Steam Cloud. 11 languages; gamepad, or keyboard and mouse.
 
-Where many survivors-likes stumble is the boss design. SPACEFIGHTER answers with bosses that have real patterns: telegraphed wind-ups, weak points, integrated into the wave flow rather than gating it. The first kill feels earned. The first wipe teaches something. Death is data — and meta progression sits on a "mothership" hub (6+ unlockable upgrades between runs) plus rescuable crew that gives permanent ship perks across deaths.
+Ships: Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider.
+Bosses: The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher.
 
-The game is built by Michał JARO Jarosiński, a solo developer from Wrocław, Poland, using a modern AI-assisted workflow. Claude Code (Anthropic) handles the codebase under his direction. AI image tools cover a portion of visual assets, with the developer doing direction, editing, balancing, audio, and final integration. The Steam page has full AI disclosure. It's part of an emerging movement of solo developers shipping at content scale that would have required full studios five years ago — and Jarosiński is openly documenting the workflow because, as he puts it, "transparency is the only way this works long-term."
+The camera pulls back 53% further, each of the six ships has its own HUD, weapon looks change across 15 upgrade levels, enemies and bosses break apart into hull fragments, and there are new effects and sound. Progress from 1.x carries over automatically.
 
-SPACEFIGHTER launches June 8, 2026 — squarely inside Steam Bullet Fest 2026 (June 8–15), Valve's first dedicated showcase for the bullet hell / bullet heaven genre. A second push lands during Steam Summer Sale (June 25 – July 9). Official launch price: $2.99 USD.
+Online co-op for up to 4 players (beta). Built from scratch on a new engine (TypeScript, Pixi, Electron; previously Kotlin and LibGDX).
 
-For fans of Vampire Survivors, Brotato, Halls of Torment, and 20 Minutes Till Dawn — but with bosses that actually fight back.`,
+The game is built by Michał JARO Jarosiński, a solo developer from Wrocław, Poland, using a modern AI-assisted workflow. Claude Code (Anthropic) handles the codebase under his direction. AI image tools cover a portion of visual assets, with the developer doing direction, editing, balancing, audio, and final integration. The Steam page has full AI disclosure. It's part of an emerging movement of solo developers shipping at content scale that would have required full studios five years ago — and Jarosiński is openly documenting the workflow because, as he puts it, "transparency is the only way this works long-term." In 2.0 these tools were used, among others, for the logo; ships, enemies and projectiles in the gameplay are drawn in code from pixel grids.`,
     'store.lang_label': 'Language',
     'store.short_block_label': 'Short description (≤ 300 chars)',
     'store.long_block_label': 'Long description (Steam-ready)',
@@ -1806,8 +1807,8 @@ For fans of Vampire Survivors, Brotato, Halls of Torment, and 20 Minutes Till Da
     'bc.portfolio': 'Portfolio',
     'bc.presskit': 'Press Kit',
     'press_label': 'Press Kit',
-    'hero.tag': '<strong>Vampire Survivors spotyka bullet hell — w kosmosie.</strong> Top-down bullet-heaven roguelite, w którym każdy run to nowy build. Projekt solowego dewa, premiera <strong>8 czerwca 2026</strong> w ramach Steam Bullet Fest 2026.',
-    'chip.release': 'Premiera 8 czerwca 2026',
+    'hero.tag': '<strong>SPACEFIGHTER to kosmiczny roguelite typu bullet heaven w widoku z góry.</strong> Wersja 2.0 ukazała się 3 grudnia 2026 jako bezpłatna aktualizacja: gra została zbudowana od nowa.',
+    'chip.release': 'Wersja 2.0 · 3 grudnia 2026',
     'chip.platform': 'Steam · Windows',
     'chip.bullet': 'Bullet Heaven',
     'chip.roguelite': 'Roguelite',
@@ -1846,46 +1847,47 @@ For fans of Vampire Survivors, Brotato, Halls of Torment, and 20 Minutes Till Da
     'fs.based': 'Lokalizacja',
     'fs.based_val': 'Wrocław, Polska',
     'fs.release': 'Data premiery',
-    'fs.release_val': '8 czerwca 2026 — w ramach <strong>Steam Bullet Fest 2026</strong> (8–15 czerwca)',
+    'fs.release_val': 'Wersja 2.0: 3 grudnia 2026 (bezpłatna aktualizacja)',
     'fs.platforms': 'Platformy',
     'fs.platforms_val': 'Windows (Steam)',
     'fs.genres': 'Gatunki',
     'fs.genres_val': 'Bullet Heaven · Roguelite · Top-Down Shooter · Survivors-like',
-    'fs.price': 'Cena',
-    'fs.price_val': '$2.99 USD (oficjalna cena premierowa)',
+    'fs.coop': 'Tryb wieloosobowy',
+    'fs.coop_val': 'Co-op online do 4 graczy (beta)',
     'fs.languages': 'Języki',
-    'fs.languages_val': 'Angielski (interfejs + audio) · Strona sklepu w EN, 简体中文, Русский, Deutsch, 日本語, Português-BR, Español-LatAm, Français, Polski',
+    'fs.languages_val': '11 języków · pad albo klawiatura i mysz',
     'fs.engine': 'Silnik',
-    'fs.length': 'Długość rozgrywki',
-    'fs.length_val': '~8h do finałowego bossa, potem freeplay; runy 5–20 min (25–45 min dla endgame buildów); głęboka replayability dzięki różnorodności buildów',
+    'fs.content': 'Zawartość',
+    'fs.content_val': '6 statków · 19 broni · 15 pasywów · 9 bossów · 13 członków załogi · 16 osiągnięć Steam',
     'fs.steam': 'Strona Steam',
     'fs.contact': 'Kontakt prasowy',
-    'desc.tab50': '50 słów',
-    'desc.tab200': '200 słów',
-    'desc.tab500': '500 słów',
-    'desc.meta50': '~50 słów · tweet / one-liner',
-    'desc.meta200': '~200 słów · intro do artykułu',
-    'desc.meta500': '~500 słów · gotowe pod recenzję',
+    'desc.tab50': 'Krótki',
+    'desc.tab200': 'Średni',
+    'desc.tab500': 'Długi',
+    'desc.meta50': '~35 słów · tweet / one-liner',
+    'desc.meta200': '~80 słów · intro do artykułu',
+    'desc.meta500': '~160 słów · gotowe pod recenzję',
     'copy_btn': 'Skopiuj do schowka',
-    'desc.text50': `SPACEFIGHTER to top-down bullet-heaven roguelite, w którym każdy run to nowy build. Łącz trzy drzewka broni w rozbitne synergie, walcz z bossami o prawdziwych mechanikach i przeżyj chaos. Projekt solowego dewa, premiera 8 czerwca na Steamie — w ramach Steam Bullet Fest 2026.`,
-    'desc.text200': `SPACEFIGHTER - The Bullet Hell to top-down auto-shooter survival, którego premiera odbędzie się 8 czerwca 2026 na Steamie — w ramach Steam Bullet Fest 2026. Gra łączy strukturę bullet heaven (Vampire Survivors, Brotato) z rzemiosłem klasycznego shootera (prawdziwe mechaniki bossów, synergie broni, tożsamość pilota).
+    'desc.text50': `SPACEFIGHTER to kosmiczny roguelite typu bullet heaven w widoku z góry. Wersja 2.0 ukazała się 3 grudnia 2026 jako bezpłatna aktualizacja: gra została zbudowana od nowa. Co-op online do 4 graczy (beta).`,
+    'desc.text200': `SPACEFIGHTER to kosmiczny roguelite typu bullet heaven w widoku z góry. Wersja 2.0 ukazała się 3 grudnia 2026 jako bezpłatna aktualizacja: gra została zbudowana od nowa.
 
-Gracz pilotuje statek 2D i buduje arsenał w trzech rozgałęzionych drzewkach broni — balistycznym, wybuchowym i energetycznym — łącząc je w cross-tree kombinacje, z których wyłaniają się dzikie, emergentne buildy. Bossowie pojawiają się w trakcie fali, z prawdziwymi wzorcami: telegraphowane wind-upy, słabe punkty, wpasowani w przepływ fali zamiast jej blokowania. Meta-progresja siedzi na hubie „mothership" (6+ ulepszeń odblokowywanych między runami) plus ratowana załoga, która daje permanentne ship perki między śmierciami.
+Sześć statków, 19 broni, 15 pasywów, 9 bossów i 13 członków załogi; statek matka z warsztatem, bestiariusz, 16 osiągnięć Steam, tablice wyników i Steam Cloud. 11 języków; sterowanie padem albo klawiaturą i myszą.
 
-Grę tworzy solo Michał JARO Jarosiński (Wrocław, Polska), korzystając z nowoczesnego workflow wspomaganego AI — Claude Code dla kodu, narzędzia AI dla części assetów wizualnych, przy czym kierunek artystyczny, balancing i integracja należą do dewelopera. Pełne ujawnienie AI znajduje się na stronie Steam.
+Co-op online do 4 graczy (beta). Gra została zbudowana od zera na nowym silniku (TypeScript, Pixi, Electron; wcześniej Kotlin i LibGDX).
 
-Premiera zbiega się ze Steam Bullet Fest 2026 (8–15 czerwca) oraz Steam Summer Sale (25 czerwca – 9 lipca). Oficjalna cena premierowa: $2.99 USD.`,
-    'desc.text500': `Kiedy w 2022 pojawił się Vampire Survivors, jeden deweloper z malutkim silnikiem rozpalił cały gatunek. Trzy lata później „bullet heaven" to jeden z najczęściej kopiowanych formatów na Steamie — a większość kopii nie łapie tego, co sprawiło, że oryginał zaskoczył: meta-loopa, tożsamości buildu, uczucia, że to ty znalazłeś synergię.
+Grę tworzy solo Michał JARO Jarosiński (Wrocław, Polska), korzystając z nowoczesnego workflow wspomaganego AI — Claude Code dla kodu, narzędzia AI dla części assetów wizualnych, przy czym kierunek artystyczny, balancing i integracja należą do dewelopera. Pełne ujawnienie AI znajduje się na stronie Steam. W wersji 2.0 narzędzia te posłużyły między innymi do logo; statki, wrogowie i pociski w rozgrywce są rysowane kodem z siatek pikseli.`,
+    'desc.text500': `SPACEFIGHTER to kosmiczny roguelite typu bullet heaven w widoku z góry. Wersja 2.0 ukazała się 3 grudnia 2026 jako bezpłatna aktualizacja: gra została zbudowana od nowa.
 
-SPACEFIGHTER - The Bullet Hell to odpowiedź jednego solowego dewa na pytanie „jak powinien wyglądać bullet heaven w 2026?". Pilotuj statek 2D, wybieraj spośród różnych statków z odrębnymi zestawami i rozbudowuj arsenał w trzech drzewkach broni — balistycznym, wybuchowym i energetycznym. Każde drzewko ma własną tożsamość skalowania: balistyka nagradza precyzję i serie trafień, wybuchy rozkręcają detonacje łańcuchowe i kontrolę obszaru, energia jest budowniczym synergii — wiązki, lock-on, narzędzia regeneracji. Frajda kryje się w cross-tree kombinacjach, z których wyłaniają się dzikie, emergentne buildy. W 12. minucie dobrego runa ekran jest zatłoczony, a build robi robotę za ciebie.
+Sześć statków, 19 broni, 15 pasywów, 9 bossów i 13 członków załogi; statek matka z warsztatem, bestiariusz, 16 osiągnięć Steam, tablice wyników i Steam Cloud. 11 języków; sterowanie padem albo klawiaturą i myszą.
 
-Tam, gdzie wiele survivors-like potyka się, jest design bossów. SPACEFIGHTER odpowiada bossami z prawdziwymi wzorcami: telegraphowane wind-upy, słabe punkty, wpasowani w przepływ fali zamiast jej blokowania. Pierwszy kill czuje się zasłużenie. Pierwszy wipe czegoś uczy. Śmierć to dane — a meta-progresja siedzi na hubie „mothership" (6+ ulepszeń odblokowywanych między runami) plus ratowana załoga, która daje permanentne ship perki między śmierciami.
+Statki: Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider.
+Bossowie: The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher.
 
-Grę tworzy Michał JARO Jarosiński, solowy deweloper z Wrocławia, korzystając z nowoczesnego workflow wspomaganego AI. Claude Code (Anthropic) obsługuje codebase pod jego kierunkiem. Narzędzia AI pokrywają część assetów wizualnych, a deweloper odpowiada za reżyserię, edycję, balancing, audio i finalną integrację. Strona Steam zawiera pełne ujawnienie AI. To część rodzącego się ruchu solowych deweloperów, którzy dostarczają content w skali, jaka pięć lat temu wymagała pełnego studia — a Jarosiński otwarcie dokumentuje swój workflow, bo, jak sam mówi: „transparentność to jedyny sposób, żeby to się sprawdziło na dłuższą metę".
+Kamera odjeżdża o 53% dalej, każdy z sześciu statków ma własny HUD, wygląd broni zmienia się przez 15 poziomów ulepszeń, wrogowie i bossowie rozpadają się na fragmenty kadłuba, doszły nowe efekty i dźwięk. Postęp z wersji 1.x przenosi się automatycznie.
 
-SPACEFIGHTER ma premierę 8 czerwca 2026 — dokładnie w trakcie Steam Bullet Fest 2026 (8–15 czerwca), pierwszego dedykowanego pokazu Valve dla gatunku bullet hell / bullet heaven. Drugi push przypada na Steam Summer Sale (25 czerwca – 9 lipca). Oficjalna cena premierowa: $2.99 USD.
+Co-op online do 4 graczy (beta). Gra została zbudowana od zera na nowym silniku (TypeScript, Pixi, Electron; wcześniej Kotlin i LibGDX).
 
-Dla fanów Vampire Survivors, Brotato, Halls of Torment i 20 Minutes Till Dawn — ale z bossami, którzy faktycznie oddają.`,
+Grę tworzy Michał JARO Jarosiński, solowy deweloper z Wrocławia, korzystając z nowoczesnego workflow wspomaganego AI. Claude Code (Anthropic) obsługuje codebase pod jego kierunkiem. Narzędzia AI pokrywają część assetów wizualnych, a deweloper odpowiada za reżyserię, edycję, balancing, audio i finalną integrację. Strona Steam zawiera pełne ujawnienie AI. To część rodzącego się ruchu solowych deweloperów, którzy dostarczają content w skali, jaka pięć lat temu wymagała pełnego studia — a Jarosiński otwarcie dokumentuje swój workflow, bo, jak sam mówi: „transparentność to jedyny sposób, żeby to się sprawdziło na dłuższą metę". W wersji 2.0 narzędzia te posłużyły między innymi do logo; statki, wrogowie i pociski w rozgrywce są rysowane kodem z siatek pikseli.`,
     'store.lang_label': 'Język',
     'store.short_block_label': 'Krótki opis (≤ 300 znaków)',
     'store.long_block_label': 'Długi opis (gotowy pod Steam)',
@@ -1928,8 +1930,8 @@ Dla fanów Vampire Survivors, Brotato, Halls of Torment i 20 Minutes Till Dawn �
     'bc.portfolio': 'Portfolio',
     'bc.presskit': 'Press Kit',
     'press_label': 'Press Kit',
-    'hero.tag': '<strong>Vampire Survivors trifft Bullet Hell — im Weltraum.</strong> Ein Top-Down Bullet-Heaven-Roguelite, in dem jeder Run ein neuer Build ist. Solo-Dev-Projekt, Release am <strong>8. Juni 2026</strong> innerhalb des Steam Bullet Fest 2026.',
-    'chip.release': 'Erscheint am 8. Juni 2026',
+    'hero.tag': '<strong>SPACEFIGHTER ist ein Top-down-Bullet-Heaven-Roguelite im Weltraum.</strong> Version 2.0 erschien am 3. Dezember 2026 als kostenloses Update: Das Spiel wurde komplett neu gebaut.',
+    'chip.release': 'Version 2.0 · 3. Dezember 2026',
     'chip.platform': 'Steam · Windows',
     'chip.bullet': 'Bullet Heaven',
     'chip.roguelite': 'Roguelite',
@@ -1968,46 +1970,47 @@ Dla fanów Vampire Survivors, Brotato, Halls of Torment i 20 Minutes Till Dawn �
     'fs.based': 'Sitz',
     'fs.based_val': 'Wrocław, Polen',
     'fs.release': 'Release-Datum',
-    'fs.release_val': '8. Juni 2026 — innerhalb des <strong>Steam Bullet Fest 2026</strong> (8.–15. Juni)',
+    'fs.release_val': 'Version 2.0: 3. Dezember 2026 (kostenloses Update)',
     'fs.platforms': 'Plattformen',
     'fs.platforms_val': 'Windows (Steam)',
     'fs.genres': 'Genres',
     'fs.genres_val': 'Bullet Heaven · Roguelite · Top-Down Shooter · Survivors-Like',
-    'fs.price': 'Preis',
-    'fs.price_val': '$2.99 USD (offizieller Launch-Preis)',
+    'fs.coop': 'Mehrspieler',
+    'fs.coop_val': 'Online-Koop für bis zu 4 Spieler (Beta)',
     'fs.languages': 'Sprachen',
-    'fs.languages_val': 'Englisch (Interface + Audio) · Store-Seite in EN, 简体中文, Русский, Deutsch, 日本語, Português-BR, Español-LatAm, Français, Polski',
+    'fs.languages_val': '11 Sprachen · Gamepad oder Tastatur und Maus',
     'fs.engine': 'Engine',
-    'fs.length': 'Spiellänge',
-    'fs.length_val': '~8 Std. bis zum Endboss, danach Freeplay; Runs 5–20 Min. (25–45 Min. für Endgame-Builds); tiefe Replayability durch Build-Vielfalt',
+    'fs.content': 'Inhalt',
+    'fs.content_val': '6 Schiffe · 19 Waffen · 15 Passive · 9 Bosse · 13 Besatzungsmitglieder · 16 Steam-Erfolge',
     'fs.steam': 'Steam-Seite',
     'fs.contact': 'Pressekontakt',
-    'desc.tab50': '50 Wörter',
-    'desc.tab200': '200 Wörter',
-    'desc.tab500': '500 Wörter',
-    'desc.meta50': '~50 Wörter · Tweet / Einzeiler',
-    'desc.meta200': '~200 Wörter · Artikel-Intro',
-    'desc.meta500': '~500 Wörter · review-ready',
+    'desc.tab50': 'Kurz',
+    'desc.tab200': 'Mittel',
+    'desc.tab500': 'Lang',
+    'desc.meta50': '~35 Wörter · Tweet / Einzeiler',
+    'desc.meta200': '~80 Wörter · Artikel-Intro',
+    'desc.meta500': '~160 Wörter · review-ready',
     'copy_btn': 'In die Zwischenablage kopieren',
-    'desc.text50': `SPACEFIGHTER ist ein Top-Down Bullet-Heaven-Roguelite, in dem jeder Run ein neuer Build ist. Stack drei Waffenzweige zu kaputten Synergien, bekämpfe Bosse mit echten Mechaniken und überlebe das Chaos. Solo-Dev-Projekt, Release am 8. Juni auf Steam — direkt im Steam Bullet Fest 2026.`,
-    'desc.text200': `SPACEFIGHTER - The Bullet Hell ist ein Top-Down Auto-Shooter-Survival-Game, das am 8. Juni 2026 auf Steam erscheint — direkt innerhalb des Steam Bullet Fest 2026. Das Spiel verbindet die Bullet-Heaven-Struktur (Vampire Survivors, Brotato) mit klassischem Shooter-Handwerk (echte Boss-Mechaniken, Waffen-Synergien, Pilot-Identität).
+    'desc.text50': `SPACEFIGHTER ist ein Top-down-Bullet-Heaven-Roguelite im Weltraum. Version 2.0 erschien am 3. Dezember 2026 als kostenloses Update: Das Spiel wurde komplett neu gebaut. Online-Koop für bis zu 4 Spieler (Beta).`,
+    'desc.text200': `SPACEFIGHTER ist ein Top-down-Bullet-Heaven-Roguelite im Weltraum. Version 2.0 erschien am 3. Dezember 2026 als kostenloses Update: Das Spiel wurde komplett neu gebaut.
 
-Spieler steuern ein 2D-Raumschiff und bauen ihr Arsenal über drei verzweigte Waffenzweige aus — ballistisch, explosiv und Energie — und fusionieren sie zu Cross-Tree-Kombinationen, aus denen wilde, emergente Builds entstehen. Bosse erscheinen mitten in der Welle mit echten Patterns: angekündigte Wind-Ups, Schwachstellen, eingebettet in den Wellenfluss statt ihn zu blockieren. Die Meta-Progression sitzt auf einem „Mothership"-Hub (6+ freischaltbare Upgrades zwischen den Runs) plus rettbare Crew, die permanente Ship-Perks über mehrere Tode hinweg gibt.
+Sechs Schiffe, 19 Waffen, 15 Passive, 9 Bosse und 13 Besatzungsmitglieder; dazu ein Mutterschiff mit Werkstatt, ein Bestiarium, 16 Steam-Erfolge, Bestenlisten und Steam Cloud. 11 Sprachen; Steuerung mit Gamepad oder mit Tastatur und Maus.
 
-Das Spiel wird solo von Michał JARO Jarosiński (Wrocław, Polen) entwickelt — mit einem modernen KI-unterstützten Workflow: Claude Code für die Codebasis, KI-Bildtools für einen Teil der visuellen Assets, während Creative Direction, Balancing und Integration beim Entwickler liegen. Die vollständige KI-Offenlegung steht auf der Steam-Seite.
+Online-Koop für bis zu 4 Spieler (Beta). Das Spiel wurde von Grund auf auf einer neuen Engine gebaut (TypeScript, Pixi, Electron; zuvor Kotlin und LibGDX).
 
-Der Launch fällt mit dem Steam Bullet Fest 2026 (8.–15. Juni) und dem Steam Summer Sale (25. Juni – 9. Juli) zusammen. Offizieller Launch-Preis: $2.99 USD.`,
-    'desc.text500': `Als Vampire Survivors 2022 auftauchte, hat ein Entwickler mit einer winzigen Engine ein ganzes Genre angeschoben. Drei Jahre später ist „Bullet Heaven" eines der meistkopierten Formate auf Steam — und die meisten Kopien verfehlen das, was das Original ausgemacht hat: den Meta-Loop, die Build-Identität, das Gefühl, dass du die Synergie selbst gefunden hast.
+Das Spiel wird solo von Michał JARO Jarosiński (Wrocław, Polen) entwickelt — mit einem modernen KI-unterstützten Workflow: Claude Code für die Codebasis, KI-Bildtools für einen Teil der visuellen Assets, während Creative Direction, Balancing und Integration beim Entwickler liegen. Die vollständige KI-Offenlegung steht auf der Steam-Seite. In Version 2.0 wurden diese Tools unter anderem für das Logo eingesetzt; Schiffe, Gegner und Projektile im Spiel werden per Code aus Pixelrastern gezeichnet.`,
+    'desc.text500': `SPACEFIGHTER ist ein Top-down-Bullet-Heaven-Roguelite im Weltraum. Version 2.0 erschien am 3. Dezember 2026 als kostenloses Update: Das Spiel wurde komplett neu gebaut.
 
-SPACEFIGHTER - The Bullet Hell ist die Antwort eines Solo-Devs auf die Frage „wie sollte sich ein Bullet Heaven 2026 anfühlen?". Steuere ein 2D-Raumschiff, wähle aus einem Lineup von Schiffen mit eigenständigen Kits und baue dein Arsenal über drei Waffenzweige aus — ballistisch, explosiv und Energie. Jeder Zweig hat seine eigene Scaling-Identität: ballistisch belohnt Präzision und aufeinanderfolgende Treffer, explosiv kurbelt Kettendetonationen und Flächenkontrolle an, Energie ist der Synergie-Builder mit Strahlen, Lock-On und Regen-Tools. Der Spaß liegt in den Cross-Tree-Kombinationen, aus denen wilde, emergente Builds entstehen. Ab Minute 12 eines guten Runs ist der Bildschirm voll, und der Build erledigt die Arbeit.
+Sechs Schiffe, 19 Waffen, 15 Passive, 9 Bosse und 13 Besatzungsmitglieder; dazu ein Mutterschiff mit Werkstatt, ein Bestiarium, 16 Steam-Erfolge, Bestenlisten und Steam Cloud. 11 Sprachen; Steuerung mit Gamepad oder mit Tastatur und Maus.
 
-Wo viele Survivors-Likes stolpern, ist das Boss-Design. SPACEFIGHTER antwortet mit Bossen, die echte Patterns haben: angekündigte Wind-Ups, Schwachstellen, eingebettet in den Wellenfluss statt ihn zu blockieren. Der erste Kill fühlt sich verdient an. Der erste Wipe lehrt dich etwas. Tod ist Daten — und die Meta-Progression sitzt auf einem „Mothership"-Hub (6+ freischaltbare Upgrades zwischen den Runs) plus rettbare Crew, die permanente Ship-Perks über mehrere Tode hinweg gibt.
+Schiffe: Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider.
+Bosse: The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher.
 
-Das Spiel wird von Michał JARO Jarosiński entwickelt, einem Solo-Entwickler aus Wrocław in Polen, mit einem modernen KI-unterstützten Workflow. Claude Code (Anthropic) übernimmt die Codebasis unter seiner Leitung. KI-Bildtools decken einen Teil der visuellen Assets ab, während der Entwickler Regie, Editing, Balancing, Audio und finale Integration selbst macht. Die Steam-Seite enthält die vollständige KI-Offenlegung. Es ist Teil einer aufstrebenden Bewegung von Solo-Entwicklern, die Content-Skalen liefern, für die vor fünf Jahren ganze Studios nötig gewesen wären — und Jarosiński dokumentiert den Workflow offen, denn, wie er sagt: „Transparenz ist der einzige Weg, wie das langfristig funktioniert."
+Die Kamera zieht sich um 53 % weiter zurück, jedes der sechs Schiffe hat ein eigenes HUD, das Aussehen der Waffen verändert sich über 15 Upgrade-Stufen, Gegner und Bosse zerfallen in Rumpfteile, dazu kommen neue Effekte und neuer Sound. Der Fortschritt aus Version 1.x wird automatisch übernommen.
 
-SPACEFIGHTER erscheint am 8. Juni 2026 — mittendrin im Steam Bullet Fest 2026 (8.–15. Juni), Valves erstem dedizierten Showcase für das Bullet Hell / Bullet Heaven Genre. Ein zweiter Push folgt während des Steam Summer Sale (25. Juni – 9. Juli). Offizieller Launch-Preis: $2.99 USD.
+Online-Koop für bis zu 4 Spieler (Beta). Das Spiel wurde von Grund auf auf einer neuen Engine gebaut (TypeScript, Pixi, Electron; zuvor Kotlin und LibGDX).
 
-Für Fans von Vampire Survivors, Brotato, Halls of Torment und 20 Minutes Till Dawn — aber mit Bossen, die tatsächlich zurückschlagen.`,
+Das Spiel wird von Michał JARO Jarosiński entwickelt, einem Solo-Entwickler aus Wrocław in Polen, mit einem modernen KI-unterstützten Workflow. Claude Code (Anthropic) übernimmt die Codebasis unter seiner Leitung. KI-Bildtools decken einen Teil der visuellen Assets ab, während der Entwickler Regie, Editing, Balancing, Audio und finale Integration selbst macht. Die Steam-Seite enthält die vollständige KI-Offenlegung. Es ist Teil einer aufstrebenden Bewegung von Solo-Entwicklern, die Content-Skalen liefern, für die vor fünf Jahren ganze Studios nötig gewesen wären — und Jarosiński dokumentiert den Workflow offen, denn, wie er sagt: „Transparenz ist der einzige Weg, wie das langfristig funktioniert." In Version 2.0 wurden diese Tools unter anderem für das Logo eingesetzt; Schiffe, Gegner und Projektile im Spiel werden per Code aus Pixelrastern gezeichnet.`,
     'store.lang_label': 'Sprache',
     'store.short_block_label': 'Kurzbeschreibung (≤ 300 Zeichen)',
     'store.long_block_label': 'Lange Beschreibung (Steam-ready)',
@@ -2050,8 +2053,8 @@ Für Fans von Vampire Survivors, Brotato, Halls of Torment und 20 Minutes Till D
     'bc.portfolio': 'Portfolio',
     'bc.presskit': 'Press Kit',
     'press_label': 'Press Kit',
-    'hero.tag': '<strong>Vampire Survivors se cruza con bullet hell — en el espacio.</strong> Un bullet-heaven roguelite top-down donde cada run es una build nueva. Proyecto solo dev, lanzamiento <strong>8 de junio de 2026</strong> dentro del Steam Bullet Fest 2026.',
-    'chip.release': 'Lanzamiento 8 de junio de 2026',
+    'hero.tag': '<strong>SPACEFIGHTER es un roguelite bullet heaven de vista cenital ambientado en el espacio.</strong> La versión 2.0 salió el 3 de diciembre de 2026 como actualización gratuita: el juego fue reconstruido desde cero.',
+    'chip.release': 'Versión 2.0 · 3 de diciembre de 2026',
     'chip.platform': 'Steam · Windows',
     'chip.bullet': 'Bullet Heaven',
     'chip.roguelite': 'Roguelite',
@@ -2090,46 +2093,47 @@ Für Fans von Vampire Survivors, Brotato, Halls of Torment und 20 Minutes Till D
     'fs.based': 'Sede',
     'fs.based_val': 'Wrocław, Polonia',
     'fs.release': 'Fecha de lanzamiento',
-    'fs.release_val': '8 de junio de 2026 — dentro del <strong>Steam Bullet Fest 2026</strong> (8–15 de junio)',
+    'fs.release_val': 'Versión 2.0: 3 de diciembre de 2026 (actualización gratuita)',
     'fs.platforms': 'Plataformas',
     'fs.platforms_val': 'Windows (Steam)',
     'fs.genres': 'Géneros',
     'fs.genres_val': 'Bullet Heaven · Roguelite · Top-Down Shooter · Survivors-like',
-    'fs.price': 'Precio',
-    'fs.price_val': '$2.99 USD (precio oficial de lanzamiento)',
+    'fs.coop': 'Multijugador',
+    'fs.coop_val': 'Cooperativo en línea para hasta 4 jugadores (beta)',
     'fs.languages': 'Idiomas',
-    'fs.languages_val': 'Inglés (interfaz + audio) · Página de tienda en EN, 简体中文, Русский, Deutsch, 日本語, Português-BR, Español-LatAm, Français, Polski',
+    'fs.languages_val': '11 idiomas · mando, o teclado y ratón',
     'fs.engine': 'Motor',
-    'fs.length': 'Duración',
-    'fs.length_val': '~8h hasta el jefe final, luego freeplay; runs de 5–20 min (25–45 min para builds de endgame); profunda rejugabilidad por variedad de builds',
+    'fs.content': 'Contenido',
+    'fs.content_val': '6 naves · 19 armas · 15 pasivas · 9 jefes · 13 miembros de tripulación · 16 logros de Steam',
     'fs.steam': 'Página de Steam',
     'fs.contact': 'Contacto de prensa',
-    'desc.tab50': '50 palabras',
-    'desc.tab200': '200 palabras',
-    'desc.tab500': '500 palabras',
-    'desc.meta50': '~50 palabras · tweet / one-liner',
-    'desc.meta200': '~200 palabras · intro de artículo',
-    'desc.meta500': '~500 palabras · listo para reseña',
+    'desc.tab50': 'Corto',
+    'desc.tab200': 'Medio',
+    'desc.tab500': 'Largo',
+    'desc.meta50': '~35 palabras · tweet / one-liner',
+    'desc.meta200': '~80 palabras · intro de artículo',
+    'desc.meta500': '~160 palabras · listo para reseña',
     'copy_btn': 'Copiar al portapapeles',
-    'desc.text50': `SPACEFIGHTER es un bullet-heaven roguelite top-down donde cada run es una build nueva. Apila tres árboles de armas en sinergias rotas, enfrenta jefes con mecánicas reales y sobrevive al caos. Proyecto solo dev, lanzamiento el 8 de junio en Steam — dentro del Steam Bullet Fest 2026.`,
-    'desc.text200': `SPACEFIGHTER - The Bullet Hell es un juego de supervivencia top-down auto-shooter que se lanza el 8 de junio de 2026 en Steam — directamente dentro del Steam Bullet Fest 2026. El juego mezcla la estructura de bullet heaven (Vampire Survivors, Brotato) con el oficio shooter (mecánicas de jefe reales, sinergias de armas, identidad del piloto).
+    'desc.text50': `SPACEFIGHTER es un roguelite bullet heaven de vista cenital ambientado en el espacio. La versión 2.0 salió el 3 de diciembre de 2026 como actualización gratuita: el juego fue reconstruido desde cero. Cooperativo en línea para hasta 4 jugadores (beta).`,
+    'desc.text200': `SPACEFIGHTER es un roguelite bullet heaven de vista cenital ambientado en el espacio. La versión 2.0 salió el 3 de diciembre de 2026 como actualización gratuita: el juego fue reconstruido desde cero.
 
-Los jugadores pilotan una nave 2D y construyen su arsenal a través de tres árboles de armas ramificados — balístico, explosivo y energía — fusionándolos en combinaciones cross-tree de las que emergen builds salvajes. Los jefes llegan a mitad de oleada con patrones reales: wind-ups telegrafiados, puntos débiles, integrados al flujo de oleadas en vez de bloquearlas. La meta-progresión vive en un hub "mothership" (6+ mejoras desbloqueables entre runs) más tripulación rescatable que otorga ship perks permanentes entre muertes.
+Seis naves, 19 armas, 15 pasivas, 9 jefes y 13 miembros de tripulación; además una nave nodriza con taller, un bestiario, 16 logros de Steam, tablas de clasificación y Steam Cloud. 11 idiomas; se juega con mando o con teclado y ratón.
 
-El juego lo construye en solitario Michał JARO Jarosiński (Wrocław, Polonia) usando un flujo moderno asistido por IA — Claude Code para el código, herramientas de imagen IA para una parte de los assets visuales, mientras la dirección creativa, el balance y la integración los lleva el desarrollador. La divulgación completa de IA está en la página de Steam.
+Cooperativo en línea para hasta 4 jugadores (beta). El juego se construyó desde cero sobre un motor nuevo (TypeScript, Pixi, Electron; antes Kotlin y LibGDX).
 
-El lanzamiento coincide con el Steam Bullet Fest 2026 (8–15 de junio) y el Steam Summer Sale (25 de junio – 9 de julio). Precio oficial de lanzamiento: $2.99 USD.`,
-    'desc.text500': `Cuando Vampire Survivors apareció en 2022, un solo dev con un motor diminuto encendió todo un género. Tres años después, "bullet heaven" es uno de los formatos más copiados en Steam — y la mayoría de las copias no captan lo que hizo clic con el original: el meta-loop, la identidad de build, la sensación de que tú encontraste la sinergia.
+El juego lo construye en solitario Michał JARO Jarosiński (Wrocław, Polonia) usando un flujo moderno asistido por IA — Claude Code para el código, herramientas de imagen IA para una parte de los assets visuales, mientras la dirección creativa, el balance y la integración los lleva el desarrollador. La divulgación completa de IA está en la página de Steam. En la versión 2.0 estas herramientas se usaron, entre otras cosas, para el logotipo; las naves, los enemigos y los proyectiles del juego se dibujan con código a partir de cuadrículas de píxeles.`,
+    'desc.text500': `SPACEFIGHTER es un roguelite bullet heaven de vista cenital ambientado en el espacio. La versión 2.0 salió el 3 de diciembre de 2026 como actualización gratuita: el juego fue reconstruido desde cero.
 
-SPACEFIGHTER - The Bullet Hell es la respuesta de un solo dev a "¿cómo debería sentirse un bullet heaven en 2026?". Pilota una nave 2D, elige entre un roster de naves con kits distintos y haz crecer tu arsenal a través de tres árboles de armas — balístico, explosivo y energía. Cada árbol tiene su propia identidad de scaling: balístico recompensa precisión y golpes consecutivos, explosivo dispara detonaciones en cadena y control de área, energía es el armador de sinergias con rayos, lock-on y herramientas de regen. La diversión está en las combinaciones cross-tree de las que emergen builds salvajes. Al minuto 12 de una buena run, la pantalla está llena y la build hace el trabajo.
+Seis naves, 19 armas, 15 pasivas, 9 jefes y 13 miembros de tripulación; además una nave nodriza con taller, un bestiario, 16 logros de Steam, tablas de clasificación y Steam Cloud. 11 idiomas; se juega con mando o con teclado y ratón.
 
-Donde muchos survivors-like tropiezan es en el diseño de jefes. SPACEFIGHTER responde con jefes con patrones reales: wind-ups telegrafiados, puntos débiles, integrados al flujo de oleadas en vez de bloquearlas. La primera kill se siente ganada. El primer wipe enseña algo. La muerte es información — y la meta-progresión vive en un hub "mothership" (6+ mejoras desbloqueables entre runs) más tripulación rescatable que otorga ship perks permanentes entre muertes.
+Naves: Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider.
+Jefes: The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher.
 
-El juego lo construye Michał JARO Jarosiński, un desarrollador solo de Wrocław, Polonia, usando un workflow moderno asistido por IA. Claude Code (Anthropic) maneja la codebase bajo su dirección. Herramientas de imagen IA cubren una parte de los assets visuales, mientras el desarrollador hace dirección, edición, balance, audio e integración final. La página de Steam tiene la divulgación completa de IA. Es parte de un movimiento emergente de desarrolladores solo que están sacando a escala de contenido lo que hace cinco años habría requerido estudios completos — y Jarosiński documenta el workflow abiertamente porque, como dice, "la transparencia es la única manera de que esto funcione a largo plazo".
+La cámara se aleja un 53 % más, cada una de las seis naves tiene su propio HUD, el aspecto de las armas cambia a lo largo de 15 niveles de mejora, los enemigos y los jefes se rompen en fragmentos de casco, y hay nuevos efectos y sonido. El progreso de la versión 1.x se transfiere automáticamente.
 
-SPACEFIGHTER se lanza el 8 de junio de 2026 — justo dentro del Steam Bullet Fest 2026 (8–15 de junio), el primer escaparate dedicado de Valve al género bullet hell / bullet heaven. Un segundo empuje cae durante el Steam Summer Sale (25 de junio – 9 de julio). Precio oficial de lanzamiento: $2.99 USD.
+Cooperativo en línea para hasta 4 jugadores (beta). El juego se construyó desde cero sobre un motor nuevo (TypeScript, Pixi, Electron; antes Kotlin y LibGDX).
 
-Para fans de Vampire Survivors, Brotato, Halls of Torment y 20 Minutes Till Dawn — pero con jefes que de verdad responden.`,
+El juego lo construye Michał JARO Jarosiński, un desarrollador solo de Wrocław, Polonia, usando un workflow moderno asistido por IA. Claude Code (Anthropic) maneja la codebase bajo su dirección. Herramientas de imagen IA cubren una parte de los assets visuales, mientras el desarrollador hace dirección, edición, balance, audio e integración final. La página de Steam tiene la divulgación completa de IA. Es parte de un movimiento emergente de desarrolladores solo que están sacando a escala de contenido lo que hace cinco años habría requerido estudios completos — y Jarosiński documenta el workflow abiertamente porque, como dice, "la transparencia es la única manera de que esto funcione a largo plazo". En la versión 2.0 estas herramientas se usaron, entre otras cosas, para el logotipo; las naves, los enemigos y los proyectiles del juego se dibujan con código a partir de cuadrículas de píxeles.`,
     'store.lang_label': 'Idioma',
     'store.short_block_label': 'Descripción corta (≤ 300 caracteres)',
     'store.long_block_label': 'Descripción larga (lista para Steam)',
@@ -2172,8 +2176,8 @@ Para fans de Vampire Survivors, Brotato, Halls of Torment y 20 Minutes Till Dawn
     'bc.portfolio': 'Portfolio',
     'bc.presskit': 'Press Kit',
     'press_label': 'Press Kit',
-    'hero.tag': '<strong>Vampire Survivors rencontre le bullet hell — dans l\'espace.</strong> Un bullet-heaven roguelite en vue de dessus où chaque run est un nouveau build. Projet solo dev, sortie le <strong>8 juin 2026</strong> dans le Steam Bullet Fest 2026.',
-    'chip.release': 'Sortie le 8 juin 2026',
+    'hero.tag': '<strong>SPACEFIGHTER est un roguelite bullet heaven en vue du dessus, dans l\'espace.</strong> La version 2.0 est sortie le 3 décembre 2026 sous forme de mise à jour gratuite : le jeu a été reconstruit de zéro.',
+    'chip.release': 'Version 2.0 · 3 décembre 2026',
     'chip.platform': 'Steam · Windows',
     'chip.bullet': 'Bullet Heaven',
     'chip.roguelite': 'Roguelite',
@@ -2212,46 +2216,47 @@ Para fans de Vampire Survivors, Brotato, Halls of Torment y 20 Minutes Till Dawn
     'fs.based': 'Basé à',
     'fs.based_val': 'Wrocław, Pologne',
     'fs.release': 'Date de sortie',
-    'fs.release_val': '8 juin 2026 — dans le <strong>Steam Bullet Fest 2026</strong> (8–15 juin)',
+    'fs.release_val': 'Version 2.0 : 3 décembre 2026 (mise à jour gratuite)',
     'fs.platforms': 'Plateformes',
     'fs.platforms_val': 'Windows (Steam)',
     'fs.genres': 'Genres',
     'fs.genres_val': 'Bullet Heaven · Roguelite · Top-Down Shooter · Survivors-like',
-    'fs.price': 'Prix',
-    'fs.price_val': '$2.99 USD (prix officiel de lancement)',
+    'fs.coop': 'Multijoueur',
+    'fs.coop_val': 'Coopération en ligne jusqu\'à 4 joueurs (bêta)',
     'fs.languages': 'Langues',
-    'fs.languages_val': 'Anglais (interface + audio) · Page boutique en EN, 简体中文, Русский, Deutsch, 日本語, Português-BR, Español-LatAm, Français, Polski',
+    'fs.languages_val': '11 langues · manette, ou clavier et souris',
     'fs.engine': 'Moteur',
-    'fs.length': 'Durée',
-    'fs.length_val': '~8h jusqu\'au boss final, puis freeplay ; runs de 5–20 min (25–45 min pour builds endgame) ; rejouabilité profonde grâce à la variété des builds',
+    'fs.content': 'Contenu',
+    'fs.content_val': '6 vaisseaux · 19 armes · 15 passifs · 9 boss · 13 membres d\'équipage · 16 succès Steam',
     'fs.steam': 'Page Steam',
     'fs.contact': 'Contact presse',
-    'desc.tab50': '50 mots',
-    'desc.tab200': '200 mots',
-    'desc.tab500': '500 mots',
-    'desc.meta50': '~50 mots · tweet / accroche',
-    'desc.meta200': '~200 mots · intro d\'article',
-    'desc.meta500': '~500 mots · prêt pour test',
+    'desc.tab50': 'Court',
+    'desc.tab200': 'Moyen',
+    'desc.tab500': 'Long',
+    'desc.meta50': '~35 mots · tweet / accroche',
+    'desc.meta200': '~80 mots · intro d\'article',
+    'desc.meta500': '~160 mots · prêt pour test',
     'copy_btn': 'Copier dans le presse-papiers',
-    'desc.text50': `SPACEFIGHTER est un bullet-heaven roguelite en vue de dessus où chaque run est un nouveau build. Empile trois arbres d'armes en synergies cassées, affronte des boss aux mécaniques réelles, et survis au chaos. Projet solo dev, sortie le 8 juin sur Steam — en plein Steam Bullet Fest 2026.`,
-    'desc.text200': `SPACEFIGHTER - The Bullet Hell est un jeu de survie auto-shooter en vue de dessus qui sort le 8 juin 2026 sur Steam — directement dans le Steam Bullet Fest 2026. Le jeu mêle la structure du bullet heaven (Vampire Survivors, Brotato) au savoir-faire du shooter (vraies mécaniques de boss, synergies d'armes, identité du pilote).
+    'desc.text50': `SPACEFIGHTER est un roguelite bullet heaven en vue du dessus, dans l'espace. La version 2.0 est sortie le 3 décembre 2026 sous forme de mise à jour gratuite : le jeu a été reconstruit de zéro. Coopération en ligne jusqu'à 4 joueurs (bêta).`,
+    'desc.text200': `SPACEFIGHTER est un roguelite bullet heaven en vue du dessus, dans l'espace. La version 2.0 est sortie le 3 décembre 2026 sous forme de mise à jour gratuite : le jeu a été reconstruit de zéro.
 
-Tu pilotes un vaisseau 2D et construis ton arsenal à travers trois arbres d'armes — balistique, explosif et énergie — en les fusionnant en combinaisons cross-tree d'où émergent des builds délirants. Les boss arrivent en pleine vague avec de vrais patterns : wind-ups télégraphés, points faibles, intégrés au flux des vagues plutôt que de le bloquer. La méta-progression repose sur un hub « mothership » (6+ améliorations à débloquer entre les runs) plus un équipage à secourir qui octroie des perks de vaisseau permanents au fil des morts.
+Six vaisseaux, 19 armes, 15 passifs, 9 boss et 13 membres d'équipage ; un vaisseau-mère avec un atelier, un bestiaire, 16 succès Steam, des classements et Steam Cloud. 11 langues ; manette, ou clavier et souris.
 
-Le jeu est construit en solo par Michał JARO Jarosiński (Wrocław, Pologne) avec un workflow moderne assisté par IA — Claude Code pour la codebase, outils d'imagerie IA pour une partie des assets visuels, la direction créative, l'équilibrage et l'intégration restant entre les mains du développeur. La divulgation complète d'IA est sur la page Steam.
+Coopération en ligne jusqu'à 4 joueurs (bêta). Le jeu a été construit de zéro sur un nouveau moteur (TypeScript, Pixi, Electron ; auparavant Kotlin et LibGDX).
 
-Le lancement coïncide avec le Steam Bullet Fest 2026 (8–15 juin) et le Steam Summer Sale (25 juin – 9 juillet). Prix officiel de lancement : $2.99 USD.`,
-    'desc.text500': `Quand Vampire Survivors est arrivé en 2022, un seul développeur avec un moteur minuscule a lancé tout un genre. Trois ans plus tard, "bullet heaven" est l'un des formats les plus copiés sur Steam — et la plupart des copies ratent ce qui faisait cliquer l'original : la méta-boucle, l'identité du build, le sentiment d'avoir trouvé la synergie.
+Le jeu est construit en solo par Michał JARO Jarosiński (Wrocław, Pologne) avec un workflow moderne assisté par IA — Claude Code pour la codebase, outils d'imagerie IA pour une partie des assets visuels, la direction créative, l'équilibrage et l'intégration restant entre les mains du développeur. La divulgation complète d'IA est sur la page Steam. Dans la version 2.0, ces outils ont servi entre autres pour le logo ; les vaisseaux, les ennemis et les projectiles du jeu sont dessinés par le code à partir de grilles de pixels.`,
+    'desc.text500': `SPACEFIGHTER est un roguelite bullet heaven en vue du dessus, dans l'espace. La version 2.0 est sortie le 3 décembre 2026 sous forme de mise à jour gratuite : le jeu a été reconstruit de zéro.
 
-SPACEFIGHTER - The Bullet Hell est la réponse d'un dev solo à la question "à quoi devrait ressembler un bullet heaven en 2026 ?". Pilote un vaisseau 2D, choisis parmi un roster de vaisseaux avec des kits distincts, et fais grandir ton arsenal à travers trois arbres d'armes — balistique, explosif et énergie. Chaque arbre a sa propre identité de scaling : le balistique récompense la précision et les coups consécutifs, l'explosif fait monter les détonations en chaîne et le contrôle de zone, l'énergie est le bâtisseur de synergies avec rayons, lock-on et outils de regen. Le fun se trouve dans les combinaisons cross-tree d'où émergent des builds délirants. À la 12e minute d'un bon run, l'écran est rempli et le build fait le boulot.
+Six vaisseaux, 19 armes, 15 passifs, 9 boss et 13 membres d'équipage ; un vaisseau-mère avec un atelier, un bestiaire, 16 succès Steam, des classements et Steam Cloud. 11 langues ; manette, ou clavier et souris.
 
-Là où beaucoup de survivors-like trébuchent, c'est le design des boss. SPACEFIGHTER répond avec des boss qui ont de vrais patterns : wind-ups télégraphés, points faibles, intégrés au flux des vagues plutôt que de le bloquer. Le premier kill se sent mérité. Le premier wipe t'apprend quelque chose. La mort, c'est de la donnée — et la méta-progression repose sur un hub « mothership » (6+ améliorations à débloquer entre les runs) plus un équipage à secourir qui octroie des perks de vaisseau permanents au fil des morts.
+Vaisseaux: Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider.
+Boss: The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher.
 
-Le jeu est construit par Michał JARO Jarosiński, développeur solo basé à Wrocław en Pologne, avec un workflow moderne assisté par IA. Claude Code (Anthropic) gère la codebase sous sa direction. Des outils d'imagerie IA couvrent une partie des assets visuels, le développeur faisant la direction, le montage, l'équilibrage, l'audio et l'intégration finale. La page Steam contient la divulgation complète d'IA. Cela s'inscrit dans un mouvement émergent de développeurs solo livrant à des échelles de contenu qui auraient demandé des studios entiers il y a cinq ans — et Jarosiński documente le workflow ouvertement, parce que, comme il le dit, "la transparence est la seule façon que ça fonctionne sur le long terme".
+La caméra recule de 53 % de plus, chacun des six vaisseaux a son propre HUD, l'apparence des armes change sur 15 niveaux d'amélioration, les ennemis et les boss se brisent en fragments de coque, avec de nouveaux effets et un nouveau son. La progression de la version 1.x est reprise automatiquement.
 
-SPACEFIGHTER sort le 8 juin 2026 — pile dans le Steam Bullet Fest 2026 (8–15 juin), la première vitrine dédiée de Valve au genre bullet hell / bullet heaven. Un second push tombe pendant le Steam Summer Sale (25 juin – 9 juillet). Prix officiel de lancement : $2.99 USD.
+Coopération en ligne jusqu'à 4 joueurs (bêta). Le jeu a été construit de zéro sur un nouveau moteur (TypeScript, Pixi, Electron ; auparavant Kotlin et LibGDX).
 
-Pour les fans de Vampire Survivors, Brotato, Halls of Torment et 20 Minutes Till Dawn — mais avec des boss qui ripostent vraiment.`,
+Le jeu est construit par Michał JARO Jarosiński, développeur solo basé à Wrocław en Pologne, avec un workflow moderne assisté par IA. Claude Code (Anthropic) gère la codebase sous sa direction. Des outils d'imagerie IA couvrent une partie des assets visuels, le développeur faisant la direction, le montage, l'équilibrage, l'audio et l'intégration finale. La page Steam contient la divulgation complète d'IA. Cela s'inscrit dans un mouvement émergent de développeurs solo livrant à des échelles de contenu qui auraient demandé des studios entiers il y a cinq ans — et Jarosiński documente le workflow ouvertement, parce que, comme il le dit, "la transparence est la seule façon que ça fonctionne sur le long terme". Dans la version 2.0, ces outils ont servi entre autres pour le logo ; les vaisseaux, les ennemis et les projectiles du jeu sont dessinés par le code à partir de grilles de pixels.`,
     'store.lang_label': 'Langue',
     'store.short_block_label': 'Description courte (≤ 300 caractères)',
     'store.long_block_label': 'Description longue (prête pour Steam)',
@@ -2294,8 +2299,8 @@ Pour les fans de Vampire Survivors, Brotato, Halls of Torment et 20 Minutes Till
     'bc.portfolio': 'ポートフォリオ',
     'bc.presskit': 'プレスキット',
     'press_label': 'プレスキット',
-    'hero.tag': '<strong>『ヴァンパイア・サバイバーズ』と弾幕シューティングの融合——宇宙で。</strong> ランごとに新しいビルドが生まれる、トップダウンのブレットヘブン・ローグライト。ソロ開発プロジェクト、<strong>2026年6月8日</strong>Steam Bullet Fest 2026にてリリース。',
-    'chip.release': '2026年6月8日リリース',
+    'hero.tag': '<strong>SPACEFIGHTERは、宇宙を舞台にした見下ろし型のバレットヘブン系ローグライトです。</strong> バージョン2.0は2026年12月3日に無料アップデートとして公開され、ゲームはゼロから作り直されました。',
+    'chip.release': 'バージョン2.0 · 2026年12月3日',
     'chip.platform': 'Steam · Windows',
     'chip.bullet': 'Bullet Heaven',
     'chip.roguelite': 'ローグライト',
@@ -2334,46 +2339,47 @@ Pour les fans de Vampire Survivors, Brotato, Halls of Torment et 20 Minutes Till
     'fs.based': '拠点',
     'fs.based_val': 'ポーランド、Wrocław',
     'fs.release': 'リリース日',
-    'fs.release_val': '2026年6月8日 — <strong>Steam Bullet Fest 2026</strong>（6月8日〜15日）内',
+    'fs.release_val': 'バージョン2.0：2026年12月3日（無料アップデート）',
     'fs.platforms': 'プラットフォーム',
     'fs.platforms_val': 'Windows (Steam)',
     'fs.genres': 'ジャンル',
     'fs.genres_val': 'ブレットヘブン · ローグライト · トップダウンシューター · サバイバーズライク',
-    'fs.price': '価格',
-    'fs.price_val': '$2.99 USD（公式リリース価格）',
+    'fs.coop': 'マルチプレイ',
+    'fs.coop_val': '最大4人のオンライン協力プレイ（ベータ）',
     'fs.languages': '対応言語',
-    'fs.languages_val': '英語（インターフェース＋音声）· ストアページは EN, 简体中文, Русский, Deutsch, 日本語, Português-BR, Español-LatAm, Français, Polski',
+    'fs.languages_val': '11言語 · ゲームパッド、またはキーボードとマウス',
     'fs.engine': 'エンジン',
-    'fs.length': 'プレイ時間',
-    'fs.length_val': '最終ボスまで約8時間、その後フリープレイ；1ラン5〜20分（エンドゲーム・ビルドは25〜45分）；ビルドの多様性による高いリプレイ性',
+    'fs.content': 'コンテンツ',
+    'fs.content_val': '艦船6隻 · 武器19種 · パッシブ15種 · ボス9体 · クルー13人 · Steam実績16個',
     'fs.steam': 'Steamページ',
     'fs.contact': 'プレス連絡先',
-    'desc.tab50': '50語',
-    'desc.tab200': '200語',
-    'desc.tab500': '500語',
-    'desc.meta50': '約50語 · ツイート / 一行紹介',
-    'desc.meta200': '約200語 · 記事イントロ',
-    'desc.meta500': '約500語 · レビュー対応',
+    'desc.tab50': '短',
+    'desc.tab200': '中',
+    'desc.tab500': '長',
+    'desc.meta50': '約35語 · ツイート / 一行紹介',
+    'desc.meta200': '約80語 · 記事イントロ',
+    'desc.meta500': '約160語 · レビュー対応',
     'copy_btn': 'クリップボードにコピー',
-    'desc.text50': `SPACEFIGHTERはトップダウンのブレットヘブン・ローグライト——ランごとに新しいビルドが生まれる。3つの武器ツリーを壊れたシナジーへと積み上げ、本物のメカニクスを持つボスと戦い、混沌を生き抜け。ソロ開発プロジェクト、6月8日にSteamでリリース——Steam Bullet Fest 2026にて。`,
-    'desc.text200': `SPACEFIGHTER - The Bullet Hellは、2026年6月8日にSteamでリリースされるトップダウン・オートシューター・サバイバルです——Steam Bullet Fest 2026の真っ只中で。ブレットヘブンの構造（『ヴァンパイア・サバイバーズ』、Brotato）と、シューターの作り込み（本物のボスメカニクス、武器シナジー、パイロットのアイデンティティ）を融合しています。
+    'desc.text50': `SPACEFIGHTERは、宇宙を舞台にした見下ろし型のバレットヘブン系ローグライトです。バージョン2.0は2026年12月3日に無料アップデートとして公開され、ゲームはゼロから作り直されました。最大4人までのオンライン協力プレイ（ベータ）。`,
+    'desc.text200': `SPACEFIGHTERは、宇宙を舞台にした見下ろし型のバレットヘブン系ローグライトです。バージョン2.0は2026年12月3日に無料アップデートとして公開され、ゲームはゼロから作り直されました。
 
-プレイヤーは2D宇宙戦闘機を操り、3つの分岐型武器ツリー——弾道、爆発、エネルギー——にまたがって武器庫を構築し、それらをクロスツリーの組み合わせへと融合させていく——そこから狂ったエマージェント・ビルドが生まれる。ボスはウェーブの途中に、本物のパターンを引き連れて登場する：テレグラフされるウィンドアップ、弱点、ウェーブをゲートせずに流れに溶け込む設計。メタプログレッションは「マザーシップ」ハブ（ラン間に解禁される6つ以上のアップグレード）に加え、救出可能なクルー（彼らだけが死を越えて永続的なシップ・パークを与える）に乗っている。
+6隻の艦船、19種類の武器、15種類のパッシブ、9体のボス、13人のクルー。ワークショップ付きの母艦、ベスティアリ、16個のSteam実績、リーダーボード、Steamクラウドに対応。11言語、ゲームパッドまたはキーボードとマウスで操作できます。
 
-ゲームはMichał JARO Jarosiński（ポーランド、Wrocław）が、現代のAIアシスト型開発ワークフローを使ってソロで制作しています——コードはClaude Code、ビジュアルアセットの一部はAI画像ツール、ただしクリエイティブ・ディレクション、バランス、統合はすべて開発者の手によるものです。完全なAI開示はSteamページにあります。
+最大4人までのオンライン協力プレイ（ベータ）。新しいエンジン（TypeScript、Pixi、Electron。以前はKotlinとLibGDX）でゼロから構築されました。
 
-リリースはSteam Bullet Fest 2026（6月8日〜15日）およびSteam Summer Sale（6月25日〜7月9日）と重なります。公式リリース価格：$2.99 USD。`,
-    'desc.text500': `2022年に『ヴァンパイア・サバイバーズ』が登場したとき、小さなエンジンを持つ一人のデベロッパーが、ジャンルそのものを立ち上げた。3年後、「ブレットヘブン」はSteamで最も模倣されているフォーマットの一つになったが、そのほとんどはオリジナルが刺さった理由——メタループ、ビルドのアイデンティティ、自分でシナジーを見つけたという感覚——を取りこぼしている。
+ゲームはMichał JARO Jarosiński（ポーランド、Wrocław）が、現代のAIアシスト型開発ワークフローを使ってソロで制作しています——コードはClaude Code、ビジュアルアセットの一部はAI画像ツール、ただしクリエイティブ・ディレクション、バランス、統合はすべて開発者の手によるものです。完全なAI開示はSteamページにあります。バージョン2.0では、これらのツールをロゴなどに使用しています。ゲーム内の艦船、敵、弾はピクセルの格子からコードで描画されています。`,
+    'desc.text500': `SPACEFIGHTERは、宇宙を舞台にした見下ろし型のバレットヘブン系ローグライトです。バージョン2.0は2026年12月3日に無料アップデートとして公開され、ゲームはゼロから作り直されました。
 
-SPACEFIGHTER - The Bullet Hellは、ソロデベロッパー一人による「2026年のブレットヘブンはどう感じられるべきか？」への答えだ。2D宇宙戦闘機を操り、それぞれ異なるキットを持つ戦闘機ロスターから選び、3つの武器ツリー——弾道、爆発、エネルギー——にまたがって武器庫を育てていく。各ツリーは独自のスケーリング・アイデンティティを持つ：弾道は精確さと連続ヒットを報い、爆発は連鎖爆発とエリアコントロールを加速させ、エネルギーはビーム、ロックオン、リジェネ・ツールを備えたシナジー構築役だ。本当の楽しさはクロスツリーの組み合わせ——そこから狂ったエマージェント・ビルドが生まれる——にある。良いランの12分目には、画面はびっしりと埋まり、ビルドが仕事をしてくれている。
+6隻の艦船、19種類の武器、15種類のパッシブ、9体のボス、13人のクルー。ワークショップ付きの母艦、ベスティアリ、16個のSteam実績、リーダーボード、Steamクラウドに対応。11言語、ゲームパッドまたはキーボードとマウスで操作できます。
 
-多くのサバイバーズライクが躓くのはボス設計だ。SPACEFIGHTERは、本物のパターンを持つボスで応える：テレグラフされるウィンドアップ、弱点、ウェーブをゲートせずに流れに溶け込む設計。最初のキルは獲得した手応えがある。最初の全滅は何かを教えてくれる。死はデータだ——そしてメタプログレッションは「マザーシップ」ハブ（ラン間に解禁される6つ以上のアップグレード）に加え、救出可能なクルー（彼らだけが死を越えて永続的なシップ・パークを与える）に乗っている。
+艦船: Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider.
+ボス: The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher.
 
-ゲームはポーランドのWrocławを拠点とするソロ開発者Michał JARO Jarosińskiが、現代のAIアシスト型ワークフローを使って制作している。Claude Code（Anthropic）が彼の指示の下でコードベースを扱う。AI画像ツールはビジュアルアセットの一部をカバーし、ディレクション、編集、バランス、音響、最終統合は開発者自身が行う。Steamページには完全なAI開示が掲載されている。これは、5年前であればフルスタジオを必要としたコンテンツスケールで出荷するソロ開発者たちの新興運動の一部であり——Jarosiński本人の言葉を借りれば「透明性こそが、長期的にこれが機能する唯一の方法だ」——彼はワークフローを公然と記録している。
+カメラがこれまでより53%遠くまで引き、6隻それぞれに専用のHUDが付き、武器の見た目は15段階の強化で変化します。敵とボスは船体の破片になって砕け散り、エフェクトとサウンドも一新されました。バージョン1.xの進行状況は自動的に引き継がれます。
 
-SPACEFIGHTERは2026年6月8日にリリースされる——ちょうどSteam Bullet Fest 2026（6月8日〜15日）の最中、Valve初のブレットヘル／ブレットヘブン・ジャンル専用ショーケースの中で。第二弾のプッシュはSteam Summer Sale（6月25日〜7月9日）に重なる。公式リリース価格：$2.99 USD。
+最大4人までのオンライン協力プレイ（ベータ）。新しいエンジン（TypeScript、Pixi、Electron。以前はKotlinとLibGDX）でゼロから構築されました。
 
-『ヴァンパイア・サバイバーズ』、Brotato、Halls of Torment、20 Minutes Till Dawnのファンへ——ただし、ちゃんと反撃してくるボスたちと共に。`,
+ゲームはポーランドのWrocławを拠点とするソロ開発者Michał JARO Jarosińskiが、現代のAIアシスト型ワークフローを使って制作している。Claude Code（Anthropic）が彼の指示の下でコードベースを扱う。AI画像ツールはビジュアルアセットの一部をカバーし、ディレクション、編集、バランス、音響、最終統合は開発者自身が行う。Steamページには完全なAI開示が掲載されている。これは、5年前であればフルスタジオを必要としたコンテンツスケールで出荷するソロ開発者たちの新興運動の一部であり——Jarosiński本人の言葉を借りれば「透明性こそが、長期的にこれが機能する唯一の方法だ」——彼はワークフローを公然と記録している。バージョン2.0では、これらのツールをロゴなどに使用しています。ゲーム内の艦船、敵、弾はピクセルの格子からコードで描画されています。`,
     'store.lang_label': '言語',
     'store.short_block_label': '短い説明（300文字以内）',
     'store.long_block_label': '長い説明（Steam対応）',
@@ -2416,8 +2422,8 @@ SPACEFIGHTERは2026年6月8日にリリースされる——ちょうどSteam Bu
     'bc.portfolio': 'Portfólio',
     'bc.presskit': 'Press Kit',
     'press_label': 'Press Kit',
-    'hero.tag': '<strong>Vampire Survivors encontra bullet hell — no espaço.</strong> Um bullet-heaven roguelite top-down onde cada run é uma build nova. Projeto solo dev, lançamento <strong>8 de junho de 2026</strong> dentro do Steam Bullet Fest 2026.',
-    'chip.release': 'Lançamento 8 de junho de 2026',
+    'hero.tag': '<strong>SPACEFIGHTER é um roguelite bullet heaven com visão de cima, ambientado no espaço.</strong> A versão 2.0 foi lançada em 3 de dezembro de 2026 como atualização gratuita: o jogo foi reconstruído do zero.',
+    'chip.release': 'Versão 2.0 · 3 de dezembro de 2026',
     'chip.platform': 'Steam · Windows',
     'chip.bullet': 'Bullet Heaven',
     'chip.roguelite': 'Roguelite',
@@ -2456,46 +2462,47 @@ SPACEFIGHTERは2026年6月8日にリリースされる——ちょうどSteam Bu
     'fs.based': 'Sede',
     'fs.based_val': 'Wrocław, Polônia',
     'fs.release': 'Data de lançamento',
-    'fs.release_val': '8 de junho de 2026 — dentro do <strong>Steam Bullet Fest 2026</strong> (8–15 de junho)',
+    'fs.release_val': 'Versão 2.0: 3 de dezembro de 2026 (atualização gratuita)',
     'fs.platforms': 'Plataformas',
     'fs.platforms_val': 'Windows (Steam)',
     'fs.genres': 'Gêneros',
     'fs.genres_val': 'Bullet Heaven · Roguelite · Top-Down Shooter · Survivors-like',
-    'fs.price': 'Preço',
-    'fs.price_val': '$2.99 USD (preço oficial de lançamento)',
+    'fs.coop': 'Multijogador',
+    'fs.coop_val': 'Cooperativo online para até 4 jogadores (beta)',
     'fs.languages': 'Idiomas',
-    'fs.languages_val': 'Inglês (interface + áudio) · Página da loja em EN, 简体中文, Русский, Deutsch, 日本語, Português-BR, Español-LatAm, Français, Polski',
+    'fs.languages_val': '11 idiomas · controle, ou teclado e mouse',
     'fs.engine': 'Engine',
-    'fs.length': 'Duração',
-    'fs.length_val': '~8h até o chefe final, depois freeplay; runs de 5–20 min (25–45 min para builds de endgame); rejogabilidade profunda pela variedade de builds',
+    'fs.content': 'Conteúdo',
+    'fs.content_val': '6 naves · 19 armas · 15 passivas · 9 chefes · 13 tripulantes · 16 conquistas da Steam',
     'fs.steam': 'Página Steam',
     'fs.contact': 'Contato de imprensa',
-    'desc.tab50': '50 palavras',
-    'desc.tab200': '200 palavras',
-    'desc.tab500': '500 palavras',
-    'desc.meta50': '~50 palavras · tweet / one-liner',
-    'desc.meta200': '~200 palavras · intro de artigo',
-    'desc.meta500': '~500 palavras · pronto pra resenha',
+    'desc.tab50': 'Curto',
+    'desc.tab200': 'Médio',
+    'desc.tab500': 'Longo',
+    'desc.meta50': '~35 palavras · tweet / one-liner',
+    'desc.meta200': '~80 palavras · intro de artigo',
+    'desc.meta500': '~160 palavras · pronto pra resenha',
     'copy_btn': 'Copiar para a área de transferência',
-    'desc.text50': `SPACEFIGHTER é um bullet-heaven roguelite top-down onde cada run é uma build nova. Empilhe três árvores de armas em sinergias quebradas, encare chefes com mecânicas reais e sobreviva ao caos. Projeto solo dev, lançamento 8 de junho na Steam — dentro do Steam Bullet Fest 2026.`,
-    'desc.text200': `SPACEFIGHTER - The Bullet Hell é um auto-shooter de sobrevivência top-down que chega em 8 de junho de 2026 na Steam — direto dentro do Steam Bullet Fest 2026. O jogo mistura a estrutura de bullet heaven (Vampire Survivors, Brotato) com a manha de shooter (mecânicas de chefe reais, sinergias de armas, identidade do piloto).
+    'desc.text50': `SPACEFIGHTER é um roguelite bullet heaven com visão de cima, ambientado no espaço. A versão 2.0 foi lançada em 3 de dezembro de 2026 como atualização gratuita: o jogo foi reconstruído do zero. Cooperativo online para até 4 jogadores (beta).`,
+    'desc.text200': `SPACEFIGHTER é um roguelite bullet heaven com visão de cima, ambientado no espaço. A versão 2.0 foi lançada em 3 de dezembro de 2026 como atualização gratuita: o jogo foi reconstruído do zero.
 
-Você pilota uma nave 2D e constrói seu arsenal por três árvores de armas ramificadas — balística, explosiva e energia — fundindo-as em combinações cross-tree de onde saem builds emergentes selvagens. Chefes chegam no meio da onda com padrões reais: wind-ups telegrafados, pontos fracos, integrados ao fluxo das ondas em vez de travá-las. A meta-progressão fica num hub "mothership" (6+ upgrades destraváveis entre runs) mais tripulação resgatável que dá ship perks permanentes ao longo das mortes.
+Seis naves, 19 armas, 15 passivas, 9 chefes e 13 tripulantes; uma nave-mãe com oficina, um bestiário, 16 conquistas da Steam, tabelas de classificação e Steam Cloud. 11 idiomas; controle, ou teclado e mouse.
 
-O jogo é feito solo por Michał JARO Jarosiński (Wrocław, Polônia) usando um workflow moderno assistido por IA — Claude Code para o código, ferramentas de imagem IA para uma parte dos assets visuais, com direção criativa, balanceamento e integração nas mãos do desenvolvedor. A divulgação completa de IA está na página da Steam.
+Cooperativo online para até 4 jogadores (beta). O jogo foi construído do zero em um novo motor (TypeScript, Pixi, Electron; antes Kotlin e LibGDX).
 
-O lançamento coincide com o Steam Bullet Fest 2026 (8–15 de junho) e o Steam Summer Sale (25 de junho – 9 de julho). Preço oficial de lançamento: $2.99 USD.`,
-    'desc.text500': `Quando Vampire Survivors apareceu em 2022, um dev solo com uma engine miúda inaugurou um gênero inteiro. Três anos depois, "bullet heaven" é um dos formatos mais copiados da Steam — e a maioria das cópias erra o que fez o original engatar: o meta-loop, a identidade da build, a sensação de que foi você que achou a sinergia.
+O jogo é feito solo por Michał JARO Jarosiński (Wrocław, Polônia) usando um workflow moderno assistido por IA — Claude Code para o código, ferramentas de imagem IA para uma parte dos assets visuais, com direção criativa, balanceamento e integração nas mãos do desenvolvedor. A divulgação completa de IA está na página da Steam. Na versão 2.0, essas ferramentas foram usadas, entre outras coisas, no logotipo; as naves, os inimigos e os projéteis do jogo são desenhados por código a partir de grades de pixels.`,
+    'desc.text500': `SPACEFIGHTER é um roguelite bullet heaven com visão de cima, ambientado no espaço. A versão 2.0 foi lançada em 3 de dezembro de 2026 como atualização gratuita: o jogo foi reconstruído do zero.
 
-SPACEFIGHTER - The Bullet Hell é a resposta de um dev solo à pergunta "como um bullet heaven deveria se sentir em 2026?". Pilote uma nave 2D, escolha entre um roster de naves com kits distintos, e faça seu arsenal crescer em três árvores de armas — balística, explosiva e energia. Cada árvore tem identidade de scaling própria: balística recompensa precisão e tiros em sequência, explosiva acelera detonações em cadeia e controle de área, energia é a construtora de sinergias com feixes, lock-on e ferramentas de regen. A graça está nas combinações cross-tree de onde saem builds emergentes selvagens. No minuto 12 de uma run boa, a tela tá lotada e a build faz o trabalho.
+Seis naves, 19 armas, 15 passivas, 9 chefes e 13 tripulantes; uma nave-mãe com oficina, um bestiário, 16 conquistas da Steam, tabelas de classificação e Steam Cloud. 11 idiomas; controle, ou teclado e mouse.
 
-Onde muitos survivors-like tropeçam é no design de chefe. SPACEFIGHTER responde com chefes com padrões de verdade: wind-ups telegrafados, pontos fracos, integrados ao fluxo das ondas em vez de travá-las. O primeiro kill se sente conquistado. O primeiro wipe ensina alguma coisa. Morte é dado — e a meta-progressão fica num hub "mothership" (6+ upgrades destraváveis entre runs) mais tripulação resgatável que dá ship perks permanentes ao longo das mortes.
+Naves: Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider.
+Chefes: The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher.
 
-O jogo é feito por Michał JARO Jarosiński, um desenvolvedor solo de Wrocław, Polônia, usando um workflow moderno assistido por IA. Claude Code (Anthropic) lida com a codebase sob a direção dele. Ferramentas de imagem IA cobrem uma parte dos assets visuais, e o desenvolvedor cuida de direção, edição, balanceamento, áudio e integração final. A página da Steam traz a divulgação completa de IA. É parte de um movimento emergente de devs solo entregando em escala de conteúdo que cinco anos atrás teria exigido estúdios inteiros — e Jarosiński documenta o workflow abertamente porque, como ele coloca, "transparência é o único jeito disso funcionar no longo prazo".
+A câmera se afasta 53% a mais, cada uma das seis naves tem seu próprio HUD, o visual das armas muda ao longo de 15 níveis de melhoria, inimigos e chefes se despedaçam em fragmentos de casco, com novos efeitos e som. O progresso da versão 1.x é transferido automaticamente.
 
-SPACEFIGHTER chega em 8 de junho de 2026 — bem no meio do Steam Bullet Fest 2026 (8–15 de junho), a primeira vitrine dedicada da Valve para o gênero bullet hell / bullet heaven. Um segundo push cai durante o Steam Summer Sale (25 de junho – 9 de julho). Preço oficial de lançamento: $2.99 USD.
+Cooperativo online para até 4 jogadores (beta). O jogo foi construído do zero em um novo motor (TypeScript, Pixi, Electron; antes Kotlin e LibGDX).
 
-Pra fãs de Vampire Survivors, Brotato, Halls of Torment e 20 Minutes Till Dawn — mas com chefes que devolvem o tiro.`,
+O jogo é feito por Michał JARO Jarosiński, um desenvolvedor solo de Wrocław, Polônia, usando um workflow moderno assistido por IA. Claude Code (Anthropic) lida com a codebase sob a direção dele. Ferramentas de imagem IA cobrem uma parte dos assets visuais, e o desenvolvedor cuida de direção, edição, balanceamento, áudio e integração final. A página da Steam traz a divulgação completa de IA. É parte de um movimento emergente de devs solo entregando em escala de conteúdo que cinco anos atrás teria exigido estúdios inteiros — e Jarosiński documenta o workflow abertamente porque, como ele coloca, "transparência é o único jeito disso funcionar no longo prazo". Na versão 2.0, essas ferramentas foram usadas, entre outras coisas, no logotipo; as naves, os inimigos e os projéteis do jogo são desenhados por código a partir de grades de pixels.`,
     'store.lang_label': 'Idioma',
     'store.short_block_label': 'Descrição curta (≤ 300 caracteres)',
     'store.long_block_label': 'Descrição longa (pronta pra Steam)',
@@ -2538,8 +2545,8 @@ Pra fãs de Vampire Survivors, Brotato, Halls of Torment e 20 Minutes Till Dawn 
     'bc.portfolio': 'Портфолио',
     'bc.presskit': 'Пресс-кит',
     'press_label': 'Пресс-кит',
-    'hero.tag': '<strong>Vampire Survivors встречает bullet hell — в космосе.</strong> Top-down bullet-heaven roguelite, где каждый ран — это новый билд. Соло-проект, релиз <strong>8 июня 2026</strong> в рамках Steam Bullet Fest 2026.',
-    'chip.release': 'Релиз 8 июня 2026',
+    'hero.tag': '<strong>SPACEFIGHTER — рогалик в жанре bullet heaven с видом сверху, действие которого происходит в космосе.</strong> Версия 2.0 вышла 3 декабря 2026 года как бесплатное обновление: игра создана заново с нуля.',
+    'chip.release': 'Версия 2.0 · 3 декабря 2026',
     'chip.platform': 'Steam · Windows',
     'chip.bullet': 'Bullet Heaven',
     'chip.roguelite': 'Roguelite',
@@ -2578,46 +2585,47 @@ Pra fãs de Vampire Survivors, Brotato, Halls of Torment e 20 Minutes Till Dawn 
     'fs.based': 'Локация',
     'fs.based_val': 'Wrocław, Польша',
     'fs.release': 'Дата релиза',
-    'fs.release_val': '8 июня 2026 — в рамках <strong>Steam Bullet Fest 2026</strong> (8–15 июня)',
+    'fs.release_val': 'Версия 2.0: 3 декабря 2026 (бесплатное обновление)',
     'fs.platforms': 'Платформы',
     'fs.platforms_val': 'Windows (Steam)',
     'fs.genres': 'Жанры',
     'fs.genres_val': 'Bullet Heaven · Roguelite · Top-Down Shooter · Survivors-like',
-    'fs.price': 'Цена',
-    'fs.price_val': '$2.99 USD (официальная цена релиза)',
+    'fs.coop': 'Мультиплеер',
+    'fs.coop_val': 'Онлайн-кооператив до 4 игроков (бета)',
     'fs.languages': 'Языки',
-    'fs.languages_val': 'Английский (интерфейс + аудио) · Страница магазина на EN, 简体中文, Русский, Deutsch, 日本語, Português-BR, Español-LatAm, Français, Polski',
+    'fs.languages_val': '11 языков · геймпад либо клавиатура и мышь',
     'fs.engine': 'Движок',
-    'fs.length': 'Продолжительность',
-    'fs.length_val': '~8ч до финального босса, затем фриплей; раны по 5–20 мин (25–45 мин для эндгейм-билдов); глубокая реиграбельность за счёт разнообразия билдов',
+    'fs.content': 'Содержание',
+    'fs.content_val': '6 кораблей · 19 видов оружия · 15 пассивных улучшений · 9 боссов · 13 членов экипажа · 16 достижений Steam',
     'fs.steam': 'Страница Steam',
     'fs.contact': 'Пресс-контакт',
-    'desc.tab50': '50 слов',
-    'desc.tab200': '200 слов',
-    'desc.tab500': '500 слов',
-    'desc.meta50': '~50 слов · твит / one-liner',
-    'desc.meta200': '~200 слов · вступление к статье',
-    'desc.meta500': '~500 слов · готов под обзор',
+    'desc.tab50': 'Короткий',
+    'desc.tab200': 'Средний',
+    'desc.tab500': 'Длинный',
+    'desc.meta50': '~35 слов · твит / one-liner',
+    'desc.meta200': '~80 слов · вступление к статье',
+    'desc.meta500': '~160 слов · готов под обзор',
     'copy_btn': 'Скопировать в буфер',
-    'desc.text50': `SPACEFIGHTER — это top-down bullet-heaven roguelite, где каждый ран — новый билд. Складывай три ветки оружия в поломанные синергии, дерись с боссами с настоящими механиками и выживай в хаосе. Соло-проект, релиз 8 июня в Steam — прямо в рамках Steam Bullet Fest 2026.`,
-    'desc.text200': `SPACEFIGHTER - The Bullet Hell — это top-down auto-shooter на выживание, релиз 8 июня 2026 в Steam — прямо внутри Steam Bullet Fest 2026. Игра смешивает структуру bullet heaven (Vampire Survivors, Brotato) с ремеслом классического шутера (настоящие механики боссов, синергии оружия, идентичность пилота).
+    'desc.text50': `SPACEFIGHTER — рогалик в жанре bullet heaven с видом сверху, действие которого происходит в космосе. Версия 2.0 вышла 3 декабря 2026 года как бесплатное обновление: игра создана заново с нуля. Онлайн-кооператив до 4 игроков (бета).`,
+    'desc.text200': `SPACEFIGHTER — рогалик в жанре bullet heaven с видом сверху, действие которого происходит в космосе. Версия 2.0 вышла 3 декабря 2026 года как бесплатное обновление: игра создана заново с нуля.
 
-Игрок управляет 2D-кораблём и строит арсенал через три ветвящиеся ветки оружия — баллистическая, взрывная и энергетическая — сплавляя их в кросс-древесные комбинации, из которых рождаются дикие эмерджентные билды. Боссы выходят в середине волны с настоящими паттернами: телеграфированные wind-up-ы, слабые места, вплетённые в течение волн, а не блокирующие их. Мета-прогрессия живёт в хабе «mothership» (6+ улучшений, открываемых между ранами), плюс спасаемая команда, которая даёт перманентные ship perks через смерти.
+Шесть кораблей, 19 видов оружия, 15 пассивных улучшений, 9 боссов и 13 членов экипажа; материнский корабль с мастерской, бестиарий, 16 достижений Steam, таблицы лидеров и Steam Cloud. 11 языков; управление геймпадом либо клавиатурой и мышью.
 
-Игру в одиночку делает Michał JARO Jarosiński (Wrocław, Польша), используя современный AI-ассистированный воркфлоу — Claude Code для кодовой базы, AI-инструменты изображений для части визуальных ассетов, при этом креативное направление, балансинг и интеграция остаются за разработчиком. Полное раскрытие AI — на странице Steam.
+Онлайн-кооператив до 4 игроков (бета). Игра создана с нуля на новом движке (TypeScript, Pixi, Electron; ранее Kotlin и LibGDX).
 
-Релиз совпадает со Steam Bullet Fest 2026 (8–15 июня) и Steam Summer Sale (25 июня – 9 июля). Официальная цена релиза: $2.99 USD.`,
-    'desc.text500': `Когда в 2022 появился Vampire Survivors, один разработчик с крошечным движком запустил целый жанр. Через три года «bullet heaven» — один из самых копируемых форматов в Steam, и большинство копий упускают то, что зацепило в оригинале: мета-луп, идентичность билда, чувство, что синергию нашёл ты сам.
+Игру в одиночку делает Michał JARO Jarosiński (Wrocław, Польша), используя современный AI-ассистированный воркфлоу — Claude Code для кодовой базы, AI-инструменты изображений для части визуальных ассетов, при этом креативное направление, балансинг и интеграция остаются за разработчиком. Полное раскрытие AI — на странице Steam. В версии 2.0 эти инструменты использовались, в частности, для логотипа; корабли, враги и снаряды в игре рисуются кодом по пиксельным сеткам.`,
+    'desc.text500': `SPACEFIGHTER — рогалик в жанре bullet heaven с видом сверху, действие которого происходит в космосе. Версия 2.0 вышла 3 декабря 2026 года как бесплатное обновление: игра создана заново с нуля.
 
-SPACEFIGHTER - The Bullet Hell — ответ одного соло-разработчика на вопрос «каким должен быть bullet heaven в 2026?». Управляй 2D-кораблём, выбирай из ростера кораблей с разными китами и наращивай арсенал через три ветки оружия — баллистическая, взрывная и энергетическая. У каждой ветки своя идентичность скейлинга: баллистика поощряет точность и серии попаданий, взрывная раскачивает цепочки детонаций и контроль зоны, энергетическая — строитель синергий с лучами, лок-оном и регеном. Кайф — в кросс-древесных комбинациях, из которых рождаются дикие эмерджентные билды. К 12-й минуте хорошего рана экран забит, а билд делает работу за тебя.
+Шесть кораблей, 19 видов оружия, 15 пассивных улучшений, 9 боссов и 13 членов экипажа; материнский корабль с мастерской, бестиарий, 16 достижений Steam, таблицы лидеров и Steam Cloud. 11 языков; управление геймпадом либо клавиатурой и мышью.
 
-Там, где многие survivors-like спотыкаются — это дизайн боссов. SPACEFIGHTER отвечает боссами с настоящими паттернами: телеграфированные wind-up-ы, слабые места, вплетённые в течение волн, а не блокирующие их. Первый килл ощущается заслуженным. Первый вайп чему-то учит. Смерть — это данные, а мета-прогрессия живёт в хабе «mothership» (6+ улучшений, открываемых между ранами), плюс спасаемая команда, которая даёт перманентные ship perks через смерти.
+Корабли: Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider.
+Боссы: The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher.
 
-Игру делает Michał JARO Jarosiński, соло-разработчик из Wrocław (Польша), используя современный AI-ассистированный воркфлоу. Claude Code (Anthropic) ведёт кодовую базу под его руководством. AI-инструменты изображений покрывают часть визуальных ассетов, а разработчик занимается режиссурой, монтажом, балансингом, аудио и финальной интеграцией. На странице Steam — полное раскрытие AI. Это часть набирающего силу движения соло-разработчиков, которые выпускают контент в масштабах, требовавших пять лет назад целых студий — и Jarosiński открыто документирует свой воркфлоу, потому что, как он говорит: «прозрачность — единственный способ, чтобы это работало в долгую».
+Камера отъезжает на 53% дальше, у каждого из шести кораблей свой HUD, внешний вид оружия меняется на протяжении 15 уровней улучшений, враги и боссы распадаются на фрагменты корпуса, добавлены новые эффекты и звук. Прогресс из версии 1.x переносится автоматически.
 
-SPACEFIGHTER выходит 8 июня 2026 — прямо в самом Steam Bullet Fest 2026 (8–15 июня), первой выделенной витрине Valve для жанра bullet hell / bullet heaven. Второй пуш приходится на Steam Summer Sale (25 июня – 9 июля). Официальная цена релиза: $2.99 USD.
+Онлайн-кооператив до 4 игроков (бета). Игра создана с нуля на новом движке (TypeScript, Pixi, Electron; ранее Kotlin и LibGDX).
 
-Для фанатов Vampire Survivors, Brotato, Halls of Torment и 20 Minutes Till Dawn — но с боссами, которые реально дают сдачи.`,
+Игру делает Michał JARO Jarosiński, соло-разработчик из Wrocław (Польша), используя современный AI-ассистированный воркфлоу. Claude Code (Anthropic) ведёт кодовую базу под его руководством. AI-инструменты изображений покрывают часть визуальных ассетов, а разработчик занимается режиссурой, монтажом, балансингом, аудио и финальной интеграцией. На странице Steam — полное раскрытие AI. Это часть набирающего силу движения соло-разработчиков, которые выпускают контент в масштабах, требовавших пять лет назад целых студий — и Jarosiński открыто документирует свой воркфлоу, потому что, как он говорит: «прозрачность — единственный способ, чтобы это работало в долгую». В версии 2.0 эти инструменты использовались, в частности, для логотипа; корабли, враги и снаряды в игре рисуются кодом по пиксельным сеткам.`,
     'store.lang_label': 'Язык',
     'store.short_block_label': 'Короткое описание (≤ 300 знаков)',
     'store.long_block_label': 'Длинное описание (готово для Steam)',
@@ -2660,8 +2668,8 @@ SPACEFIGHTER выходит 8 июня 2026 — прямо в самом Steam B
     'bc.portfolio': '作品集',
     'bc.presskit': '媒体资料包',
     'press_label': '媒体资料包',
-    'hero.tag': '<strong>《吸血鬼幸存者》遇上弹幕地狱 —— 在太空中。</strong> 一款俯视视角的弹幕天堂 Roguelite，每一局都是全新的构筑。独立开发者作品，<strong>2026年6月8日</strong>在 Steam Bullet Fest 2026 期间发售。',
-    'chip.release': '2026年6月8日发售',
+    'hero.tag': '<strong>SPACEFIGHTER 是一款设定在太空中的俯视角弹幕英雄（Bullet Heaven）类 Roguelite 游戏。</strong> 2.0 版于 2026 年 12 月 3 日作为免费更新发布，游戏已从零重新构建。',
+    'chip.release': '2.0 版 · 2026 年 12 月 3 日',
     'chip.platform': 'Steam · Windows',
     'chip.bullet': '弹幕天堂',
     'chip.roguelite': 'Roguelite',
@@ -2700,46 +2708,47 @@ SPACEFIGHTER выходит 8 июня 2026 — прямо в самом Steam B
     'fs.based': '所在地',
     'fs.based_val': '波兰，Wrocław',
     'fs.release': '发售日期',
-    'fs.release_val': '2026年6月8日 —— 在 <strong>Steam Bullet Fest 2026</strong>（6月8日至15日）期间',
+    'fs.release_val': '2.0 版：2026 年 12 月 3 日（免费更新）',
     'fs.platforms': '平台',
     'fs.platforms_val': 'Windows (Steam)',
     'fs.genres': '类型',
     'fs.genres_val': '弹幕天堂 · Roguelite · 俯视射击 · 类幸存者',
-    'fs.price': '价格',
-    'fs.price_val': '$2.99 USD（官方首发价）',
+    'fs.coop': '多人游戏',
+    'fs.coop_val': '最多 4 人的在线合作模式（测试版）',
     'fs.languages': '语言',
-    'fs.languages_val': '英语（界面 + 音频）· 商店页面提供 EN, 简体中文, Русский, Deutsch, 日本語, Português-BR, Español-LatAm, Français, Polski',
+    'fs.languages_val': '11 种语言 · 手柄，或键盘加鼠标',
     'fs.engine': '引擎',
-    'fs.length': '游戏时长',
-    'fs.length_val': '约8小时打到最终 Boss，之后进入自由模式；每局 5–20 分钟（终局构筑 25–45 分钟）；构筑多样化带来深度耐玩性',
+    'fs.content': '内容',
+    'fs.content_val': '6 艘战舰 · 19 种武器 · 15 种被动 · 9 个 Boss · 13 名船员 · 16 项 Steam 成就',
     'fs.steam': 'Steam 页面',
     'fs.contact': '媒体联系',
-    'desc.tab50': '50 词',
-    'desc.tab200': '200 词',
-    'desc.tab500': '500 词',
-    'desc.meta50': '约50词 · 推文 / 一句话',
-    'desc.meta200': '约200词 · 文章导言',
-    'desc.meta500': '约500词 · 适合评测',
+    'desc.tab50': '短',
+    'desc.tab200': '中',
+    'desc.tab500': '长',
+    'desc.meta50': '约35词 · 推文 / 一句话',
+    'desc.meta200': '约80词 · 文章导言',
+    'desc.meta500': '约160词 · 适合评测',
     'copy_btn': '复制到剪贴板',
-    'desc.text50': `SPACEFIGHTER 是一款俯视视角的弹幕天堂 Roguelite，每一局都是全新的构筑。把三条武器树叠加成破坏游戏的协同效应，对抗拥有真实机制的 Boss，在混乱中生存下来。独立开发者作品，6月8日在 Steam 发售 —— 正值 Steam Bullet Fest 2026。`,
-    'desc.text200': `SPACEFIGHTER - The Bullet Hell 是一款俯视视角的自动射击生存游戏，2026年6月8日在 Steam 发售 —— 正好处在 Steam Bullet Fest 2026 期间。游戏融合了弹幕天堂的结构（《吸血鬼幸存者》、Brotato）与射击游戏的工艺（真实的 Boss 机制、武器协同、飞行员身份）。
+    'desc.text50': `SPACEFIGHTER 是一款设定在太空中的俯视角弹幕英雄（Bullet Heaven）类 Roguelite 游戏。2.0 版于 2026 年 12 月 3 日作为免费更新发布，游戏已从零重新构建。最多 4 人的在线合作模式（测试版）。`,
+    'desc.text200': `SPACEFIGHTER 是一款设定在太空中的俯视角弹幕英雄（Bullet Heaven）类 Roguelite 游戏。2.0 版于 2026 年 12 月 3 日作为免费更新发布，游戏已从零重新构建。
 
-玩家驾驶一艘 2D 战机，通过三条分支武器树 —— 弹道、爆炸和能量 —— 构筑自己的武器库，将它们融合成跨树组合，由此涌现出狂野的 emergent 构筑。Boss 在波次中途出场，带着真正的招式：预告动作、弱点，嵌入波次流之中而不是把波次卡死。元进度坐落在一个"母舰"中心枢纽上（运与运之间可解锁 6 项以上的升级），再加上可救援的舰员 —— 他们能跨越死亡赋予永久舰船加成。
+6 艘战舰、19 种武器、15 种被动、9 个 Boss 和 13 名船员；带工坊的母舰、怪物图鉴、16 项 Steam 成就、排行榜和 Steam 云存档。支持 11 种语言，可使用手柄或键盘加鼠标。
 
-游戏由 Michał JARO Jarosiński（波兰 Wrocław）独立开发，使用现代 AI 辅助开发工作流 —— Claude Code 负责代码库，AI 图像工具负责部分视觉素材，创意方向、平衡和整合均由开发者本人掌控。完整的 AI 披露见 Steam 页面。
+最多 4 人的在线合作模式（测试版）。游戏基于全新引擎从零构建（TypeScript、Pixi、Electron；此前为 Kotlin 和 LibGDX）。
 
-发售与 Steam Bullet Fest 2026（6月8日至15日）以及 Steam 夏季特卖（6月25日至7月9日）重合。官方首发价：$2.99 USD。`,
-    'desc.text500': `2022年《吸血鬼幸存者》出现时，一位拿着小型引擎的开发者带起了一整个类型。三年后，"弹幕天堂"已成为 Steam 上被复制最多的格式之一 —— 而大多数复制者都没抓住原作打动玩家的关键：那条元循环、那种构筑身份、那种"是我找到了协同"的感觉。
+游戏由 Michał JARO Jarosiński（波兰 Wrocław）独立开发，使用现代 AI 辅助开发工作流 —— Claude Code 负责代码库，AI 图像工具负责部分视觉素材，创意方向、平衡和整合均由开发者本人掌控。完整的 AI 披露见 Steam 页面。在 2.0 版中，这些工具被用于制作包括标志在内的部分图像；游戏中的战舰、敌人和弹幕由代码根据像素网格绘制。`,
+    'desc.text500': `SPACEFIGHTER 是一款设定在太空中的俯视角弹幕英雄（Bullet Heaven）类 Roguelite 游戏。2.0 版于 2026 年 12 月 3 日作为免费更新发布，游戏已从零重新构建。
 
-SPACEFIGHTER - The Bullet Hell 是一位独立开发者对"2026年的弹幕天堂应该是什么手感？"的回答。驾驶一艘 2D 战机，从一系列具有独立配装的战机中选择，并通过三条武器树发展你的武器库 —— 弹道、爆炸和能量。每条树都有自己的成长身份：弹道奖励精准与连续命中，爆炸推动连锁引爆与区域控制，能量则是协同构筑者，提供光束、锁定和能量再生工具。乐趣藏在跨树组合中 —— 它们能催生出狂野的 emergent 构筑。一次好的对局到第12分钟，画面已被塞满，而构筑替你做事。
+6 艘战舰、19 种武器、15 种被动、9 个 Boss 和 13 名船员；带工坊的母舰、怪物图鉴、16 项 Steam 成就、排行榜和 Steam 云存档。支持 11 种语言，可使用手柄或键盘加鼠标。
 
-许多类幸存者作品失足的地方，是 Boss 设计。SPACEFIGHTER 用拥有真正招式的 Boss 给出回答：预告动作、弱点，嵌入波次流之中而不是把波次卡死。第一次击杀让人觉得是凭实力争来的。第一次全灭也能教会你什么。死亡是数据 —— 而元进度坐落在一个"母舰"中心枢纽上（运与运之间可解锁 6 项以上的升级），再加上可救援的舰员 —— 他们能跨越死亡赋予永久舰船加成。
+战舰: Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider.
+Boss: The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher.
 
-游戏由波兰 Wrocław 的独立开发者 Michał JARO Jarosiński 制作，采用现代 AI 辅助工作流。Claude Code（Anthropic）在他的指导下处理代码库。AI 图像工具承担一部分视觉素材，导演、编辑、平衡、音频和最终整合则由开发者本人完成。Steam 页面提供完整的 AI 披露。这是新兴的独立开发者运动的一部分 —— 他们以五年前需要整个工作室才能达到的内容规模出货 —— 而 Jarosiński 公开记录这套工作流，用他自己的话说："透明是这件事能长期成立的唯一方式。"
+镜头比以前拉远 53%，6 艘战舰各自拥有专属 HUD，武器外观会随 15 个升级等级变化，敌人和 Boss 会碎裂成船体碎片，并带来全新的特效和音效。1.x 版本的进度会自动继承。
 
-SPACEFIGHTER 将于2026年6月8日发售 —— 恰好在 Steam Bullet Fest 2026（6月8日至15日）期间，这是 Valve 首次为弹幕地狱 / 弹幕天堂类型设立的专题展。第二波推广将在 Steam 夏季特卖（6月25日至7月9日）期间到来。官方首发价：$2.99 USD。
+最多 4 人的在线合作模式（测试版）。游戏基于全新引擎从零构建（TypeScript、Pixi、Electron；此前为 Kotlin 和 LibGDX）。
 
-献给《吸血鬼幸存者》、Brotato、Halls of Torment 和 20 Minutes Till Dawn 的粉丝 —— 但这次的 Boss 会真正还击。`,
+游戏由波兰 Wrocław 的独立开发者 Michał JARO Jarosiński 制作，采用现代 AI 辅助工作流。Claude Code（Anthropic）在他的指导下处理代码库。AI 图像工具承担一部分视觉素材，导演、编辑、平衡、音频和最终整合则由开发者本人完成。Steam 页面提供完整的 AI 披露。这是新兴的独立开发者运动的一部分 —— 他们以五年前需要整个工作室才能达到的内容规模出货 —— 而 Jarosiński 公开记录这套工作流，用他自己的话说："透明是这件事能长期成立的唯一方式。"在 2.0 版中，这些工具被用于制作包括标志在内的部分图像；游戏中的战舰、敌人和弹幕由代码根据像素网格绘制。`,
     'store.lang_label': '语言',
     'store.short_block_label': '简短描述（不超过300字符）',
     'store.long_block_label': '完整描述（可直接用于 Steam）',
@@ -2861,344 +2870,247 @@ SPACEFIGHTER 将于2026年6月8日发售 —— 恰好在 Steam Bullet Fest 2026
         // ── LOCALE / STORE DESCRIPTION ──
         const LOCALES = {
             'en': {
-                short: 'Vampire Survivors meets bullet hell — in space. Pilot a 2D starship, fuse weapon branches into broken builds, and survive waves of bullets and bosses with real mechanics. Solo dev project.',
-                long: `[h1]SPACEFIGHTER — Bullet Heaven in Space[/h1]
+                short: 'SPACEFIGHTER is a top-down bullet-heaven roguelite in space. Version 2.0 was released on December 3, 2026 as a free update: the game was rebuilt from scratch. 6 ships, 19 weapons, 9 bosses, online co-op for up to 4 players (beta).',
+                long: `[h1]SPACEFIGHTER[/h1]
 
-[b]Vampire Survivors meets bullet hell.[/b] One pilot, one ship, hundreds of enemies on screen, and a build that breaks the game by minute 12 — if you choose the right upgrades.
+SPACEFIGHTER is a top-down bullet-heaven roguelite in space. Version 2.0 was released on December 3, 2026 as a free update: the game was rebuilt from scratch.
 
-[h2]Build your run[/h2]
-Every run starts with a ship choice and an empty arsenal. As you level up, you pick from three weapon branches:
-[list]
-[*][b]Ballistic[/b] — fast, precise, scales with crit and pierce
-[*][b]Explosive[/b] — area damage, knockback, chain detonations
-[*][b]Energy[/b] — beams, lock-on, energy regen synergies
-[/list]
-Mix branches for cross-tree synergies, or specialize for runaway scaling. Passive upgrades amplify whatever direction you commit to. No "best build" — just builds that work this run.
+[h2]Content[/h2]
+Six ships, 19 weapons, 15 passives, 9 bosses and 13 crew members; a mothership with a workshop, a bestiary, 16 Steam achievements, leaderboards and Steam Cloud. 11 languages; gamepad, or keyboard and mouse.
 
-[h2]Bosses with real mechanics[/h2]
-Forget bullet-sponges. Every boss has a kit: tells, weak points, phase transitions, and patterns you'll learn the hard way before you learn them the right way. Defeating a boss feels earned. Failing teaches you something.
+[h2]Ships[/h2]
+Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider
 
-[h2]Survive the waves[/h2]
-Enemy variety scales with run length. Swarms, snipers, dive bombers, splitters, mini-bosses that demand your attention while the swarm catches up from behind. The screen will fill. Your job is to thrive in it.
+[h2]Bosses[/h2]
+The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher
 
-[h2]Meta-progression[/h2]
-Death is data. Each run unlocks new ships, new upgrade branches, new starting conditions and modifiers. The game opens up as you fail forward.
+[h2]What is new in 2.0[/h2]
+The camera pulls back 53% further, each of the six ships has its own HUD, weapon looks change across 15 upgrade levels, enemies and bosses break apart into hull fragments, and there are new effects and sound. Progress from 1.x carries over automatically.
+
+[h2]Co-op[/h2]
+Online co-op for up to 4 players (beta).
+
+[h2]Built from scratch[/h2]
+Built from scratch on a new engine (TypeScript, Pixi, Electron; previously Kotlin and LibGDX).
 
 [h2]Built solo[/h2]
-SPACEFIGHTER is a one-developer project. Game design, balancing, level structure, audio direction and final integration are mine. I used a modern AI-assisted workflow (Claude Code for codebase, AI tools for a portion of visual assets) to ship this solo — full disclosure in the AI Content section below.
-
-[h2]At a glance[/h2]
-[list]
-[*]Top-down 2D bullet-heaven / survivors-like
-[*]Branching upgrade trees with deep synergies
-[*]Bosses with mechanics, not just HP
-[*]Meta-progression across runs
-[*]Built solo, with transparency about tooling
-[/list]`
+SPACEFIGHTER is a one-developer project. Game design, balancing, level structure, audio direction and final integration are mine. I used a modern AI-assisted workflow (Claude Code for codebase, AI tools for a portion of visual assets) to ship this solo — full disclosure in the AI Content section below. In 2.0 these tools were used, among others, for the logo; ships, enemies and projectiles in the gameplay are drawn in code from pixel grids.`
             },
             'pl': {
-                short: 'Vampire Survivors spotyka bullet hell — w kosmosie. Pilotuj statek 2D, łącz gałęzie broni w rozbitne buildy i przeżyj fale kul oraz bossów z prawdziwymi mechanikami. Projekt solowego indie deva.',
-                long: `[h1]SPACEFIGHTER — Bullet Heaven w Kosmosie[/h1]
+                short: 'SPACEFIGHTER to kosmiczny roguelite typu bullet heaven w widoku z góry. Wersja 2.0 ukazała się 3 grudnia 2026 jako bezpłatna aktualizacja: gra została zbudowana od nowa. 6 statków, 19 broni, 9 bossów, co-op online do 4 graczy (beta).',
+                long: `[h1]SPACEFIGHTER[/h1]
 
-[b]Vampire Survivors spotyka bullet hell.[/b] Jeden pilot, jeden statek, setki wrogów na ekranie — i build, który rozrywa grę w 12. minucie, jeśli wybierzesz właściwe ulepszenia.
+SPACEFIGHTER to kosmiczny roguelite typu bullet heaven w widoku z góry. Wersja 2.0 ukazała się 3 grudnia 2026 jako bezpłatna aktualizacja: gra została zbudowana od nowa.
 
-[h2]Buduj swój run[/h2]
-Każdy run zaczyna się od wyboru statku i pustego arsenału. Z każdym poziomem wybierasz z trzech gałęzi broni:
-[list]
-[*][b]Balistyczna[/b] — szybka, precyzyjna, skaluje się z crit i przebiciem
-[*][b]Wybuchowa[/b] — obrażenia obszarowe, odrzut, łańcuchowe detonacje
-[*][b]Energetyczna[/b] — wiązki, lock-on, synergie regeneracji energii
-[/list]
-Mieszaj gałęzie dla synergii między drzewkami lub specjalizuj się dla runaway scalingu. Nie ma „najlepszego buildu" — są tylko buildy, które działają w tym runie.
+[h2]Zawartość[/h2]
+Sześć statków, 19 broni, 15 pasywów, 9 bossów i 13 członków załogi; statek matka z warsztatem, bestiariusz, 16 osiągnięć Steam, tablice wyników i Steam Cloud. 11 języków; sterowanie padem albo klawiaturą i myszą.
 
-[h2]Bossowie z prawdziwymi mechanikami[/h2]
-Zapomnij o bullet-sponge'ach. Każdy boss ma własny zestaw ruchów: telegraphe, słabe punkty, przejścia między fazami i wzorce, których nauczysz się przez śmierć — a potem przez umiejętności. Pokonanie bossa daje satysfakcję. Porażka uczy czegoś nowego.
+[h2]Statki[/h2]
+Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider
 
-[h2]Przeżyj fale[/h2]
-Różnorodność wrogów rośnie z długością runa. Roje, snajperzy, dive bombery, splitterzy, mini-bossowie wymagający uwagi, gdy rój dogania cię od tyłu. Ekran się zapełni. Twoim zadaniem jest w tym rozkwitać.
+[h2]Bossowie[/h2]
+The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher
 
-[h2]Meta-progresja[/h2]
-Śmierć to dane. Każdy run odblokowuje nowe statki, nowe gałęzie ulepszeń, nowe warunki startowe i modyfikatory. Gra otwiera się w miarę jak ponosisz porażki i idziesz dalej.
+[h2]Nowości w wersji 2.0[/h2]
+Kamera odjeżdża o 53% dalej, każdy z sześciu statków ma własny HUD, wygląd broni zmienia się przez 15 poziomów ulepszeń, wrogowie i bossowie rozpadają się na fragmenty kadłuba, doszły nowe efekty i dźwięk. Postęp z wersji 1.x przenosi się automatycznie.
+
+[h2]Co-op[/h2]
+Co-op online do 4 graczy (beta).
+
+[h2]Zbudowana od zera[/h2]
+Gra została zbudowana od zera na nowym silniku (TypeScript, Pixi, Electron; wcześniej Kotlin i LibGDX).
 
 [h2]Stworzony solo[/h2]
-SPACEFIGHTER to projekt jednego dewelopera. Game design, balancing, struktura poziomów, audio direction i finalna integracja — to moja robota. Użyłem nowoczesnego workflow wspomaganego AI (Claude Code dla kodu, narzędzia AI dla części assetów wizualnych), żeby wydać to samodzielnie — pełne informacje w sekcji „AI Generated Content" na stronie Steam.
-
-[h2]W skrócie[/h2]
-[list]
-[*]Top-down 2D bullet heaven / survivors-like
-[*]Rozgałęzione drzewka ulepszeń z głębokimi synergiami
-[*]Bossowie z mechanikami, nie tylko HP
-[*]Meta-progresja między runami
-[*]Stworzony solo, z transparentnością co do narzędzi
-[/list]
-
-⚠️ Gra jest obecnie dostępna wyłącznie w języku angielskim (interfejs i audio). Strona sklepu została przetłumaczona dla wygody.`
+SPACEFIGHTER to projekt jednego dewelopera. Game design, balancing, struktura poziomów, audio direction i finalna integracja — to moja robota. Użyłem nowoczesnego workflow wspomaganego AI (Claude Code dla kodu, narzędzia AI dla części assetów wizualnych), żeby wydać to samodzielnie — pełne informacje w sekcji „AI Generated Content" na stronie Steam. W wersji 2.0 narzędzia te posłużyły między innymi do logo; statki, wrogowie i pociski w rozgrywce są rysowane kodem z siatek pikseli.`
             },
             'de': {
-                short: 'Vampire Survivors trifft Bullet Hell – im Weltraum. Steuere ein 2D-Raumschiff, kombiniere Waffenzweige zu kaputten Builds und überlebe Wellen von Geschossen und Bossen mit echten Mechaniken. Solo-Indie-Projekt.',
-                long: `[h1]SPACEFIGHTER — Bullet Heaven im Weltraum[/h1]
+                short: 'SPACEFIGHTER ist ein Top-down-Bullet-Heaven-Roguelite im Weltraum. Version 2.0 erschien am 3. Dezember 2026 als kostenloses Update: Das Spiel wurde komplett neu gebaut. 6 Schiffe, 19 Waffen, 9 Bosse, Online-Koop für bis zu 4 Spieler (Beta).',
+                long: `[h1]SPACEFIGHTER[/h1]
 
-[b]Vampire Survivors trifft Bullet Hell.[/b] Ein Pilot, ein Schiff, hunderte Gegner auf dem Bildschirm – und ein Build, der das Spiel ab Minute 12 zerlegt, wenn du die richtigen Upgrades wählst.
+SPACEFIGHTER ist ein Top-down-Bullet-Heaven-Roguelite im Weltraum. Version 2.0 erschien am 3. Dezember 2026 als kostenloses Update: Das Spiel wurde komplett neu gebaut.
 
-[h2]Bau deinen Run[/h2]
-Jeder Run startet mit einer Schiffsauswahl und einem leeren Arsenal. Mit jedem Level wählst du aus drei Waffenzweigen:
-[list]
-[*][b]Ballistisch[/b] — schnell, präzise, skaliert mit Crit und Durchdringung
-[*][b]Explosiv[/b] — Flächenschaden, Rückstoß, Kettendetonationen
-[*][b]Energie[/b] — Strahlen, Lock-On, Energie-Regen-Synergien
-[/list]
-Mische Zweige für Cross-Tree-Synergien oder spezialisiere dich für unkontrolliertes Skaling. Es gibt keinen „besten Build" – nur Builds, die in diesem Run funktionieren.
+[h2]Inhalt[/h2]
+Sechs Schiffe, 19 Waffen, 15 Passive, 9 Bosse und 13 Besatzungsmitglieder; dazu ein Mutterschiff mit Werkstatt, ein Bestiarium, 16 Steam-Erfolge, Bestenlisten und Steam Cloud. 11 Sprachen; Steuerung mit Gamepad oder mit Tastatur und Maus.
 
-[h2]Bosse mit echten Mechaniken[/h2]
-Vergiss Bullet-Sponges. Jeder Boss hat ein Move-Set: Telegraphs, Schwachstellen, Phasenübergänge und Muster, die du erst durch Tode und dann durch Können lernst. Einen Boss zu besiegen fühlt sich verdient an. Scheitern bringt dir etwas bei.
+[h2]Schiffe[/h2]
+Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider
 
-[h2]Überlebe die Wellen[/h2]
-Die Gegner-Vielfalt skaliert mit der Run-Länge. Schwärme, Scharfschützen, Sturzbomber, Splitter, Mini-Bosse, die deine Aufmerksamkeit fordern, während der Schwarm dich von hinten einholt. Der Bildschirm wird sich füllen. Deine Aufgabe: darin gedeihen.
+[h2]Bosse[/h2]
+The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher
 
-[h2]Meta-Progression[/h2]
-Tod ist Daten. Jeder Run schaltet neue Schiffe, neue Upgrade-Zweige, neue Startbedingungen und Modifikatoren frei. Das Spiel öffnet sich, während du nach vorne scheiterst.
+[h2]Neu in Version 2.0[/h2]
+Die Kamera zieht sich um 53 % weiter zurück, jedes der sechs Schiffe hat ein eigenes HUD, das Aussehen der Waffen verändert sich über 15 Upgrade-Stufen, Gegner und Bosse zerfallen in Rumpfteile, dazu kommen neue Effekte und neuer Sound. Der Fortschritt aus Version 1.x wird automatisch übernommen.
+
+[h2]Koop[/h2]
+Online-Koop für bis zu 4 Spieler (Beta).
+
+[h2]Von Grund auf neu gebaut[/h2]
+Das Spiel wurde von Grund auf auf einer neuen Engine gebaut (TypeScript, Pixi, Electron; zuvor Kotlin und LibGDX).
 
 [h2]Solo entwickelt[/h2]
-SPACEFIGHTER ist ein Solo-Entwicklerprojekt. Game Design, Balancing, Level-Struktur, Audio-Direction und finale Integration sind von mir. Ich habe einen modernen KI-unterstützten Workflow (Claude Code für die Codebasis, KI-Tools für einen Teil der visuellen Assets) genutzt, um das solo zu shippen — vollständige Offenlegung auf der Steam-Seite unter „AI Generated Content".
-
-[h2]Auf einen Blick[/h2]
-[list]
-[*]Top-Down 2D Bullet Heaven / Survivors-Like
-[*]Verzweigte Upgrade-Trees mit tiefen Synergien
-[*]Bosse mit Mechaniken, nicht nur HP
-[*]Meta-Progression über Runs hinweg
-[*]Solo entwickelt, mit Transparenz über die Tools
-[/list]
-
-⚠️ Das Spiel ist derzeit nur in englischer Sprache verfügbar (Interface und Audio). Die Store-Seite wurde zur besseren Lesbarkeit übersetzt.`
+SPACEFIGHTER ist ein Solo-Entwicklerprojekt. Game Design, Balancing, Level-Struktur, Audio-Direction und finale Integration sind von mir. Ich habe einen modernen KI-unterstützten Workflow (Claude Code für die Codebasis, KI-Tools für einen Teil der visuellen Assets) genutzt, um das solo zu shippen — vollständige Offenlegung auf der Steam-Seite unter „AI Generated Content". In Version 2.0 wurden diese Tools unter anderem für das Logo eingesetzt; Schiffe, Gegner und Projektile im Spiel werden per Code aus Pixelrastern gezeichnet.`
             },
             'es-LA': {
-                short: 'Vampire Survivors se cruza con bullet hell — en el espacio. Pilota una nave 2D, fusiona ramas de armas en builds rotas, y sobrevive oleadas de balas y jefes con mecánicas reales. Proyecto solo de un desarrollador indie.',
-                long: `[h1]SPACEFIGHTER — Bullet Heaven en el Espacio[/h1]
+                short: 'SPACEFIGHTER es un roguelite bullet heaven de vista cenital ambientado en el espacio. La versión 2.0 salió el 3 de diciembre de 2026 como actualización gratuita: el juego fue reconstruido desde cero. 6 naves, 19 armas, 9 jefes, cooperativo en línea para hasta 4 jugadores (beta).',
+                long: `[h1]SPACEFIGHTER[/h1]
 
-[b]Vampire Survivors se cruza con bullet hell.[/b] Un piloto, una nave, cientos de enemigos en pantalla — y una build que rompe el juego en el minuto 12, si eliges las mejoras correctas.
+SPACEFIGHTER es un roguelite bullet heaven de vista cenital ambientado en el espacio. La versión 2.0 salió el 3 de diciembre de 2026 como actualización gratuita: el juego fue reconstruido desde cero.
 
-[h2]Construye tu run[/h2]
-Cada run empieza con la elección de una nave y un arsenal vacío. Con cada nivel, eliges entre tres ramas de armas:
-[list]
-[*][b]Balístico[/b] — rápido, preciso, escala con crítico y penetración
-[*][b]Explosivo[/b] — daño en área, knockback, detonaciones en cadena
-[*][b]Energía[/b] — rayos, lock-on, sinergias de regeneración de energía
-[/list]
-Mezcla ramas para sinergias cross-tree, o especialízate para un scaling descontrolado. No hay "la mejor build" — solo builds que funcionan en esta run.
+[h2]Contenido[/h2]
+Seis naves, 19 armas, 15 pasivas, 9 jefes y 13 miembros de tripulación; además una nave nodriza con taller, un bestiario, 16 logros de Steam, tablas de clasificación y Steam Cloud. 11 idiomas; se juega con mando o con teclado y ratón.
 
-[h2]Jefes con mecánicas reales[/h2]
-Olvida los enemigos esponja. Cada jefe tiene un kit: telegrafías, puntos débiles, transiciones de fase y patrones que aprendes primero muriendo, luego acertando. Derrotar a un jefe se siente ganado. Fallar te enseña algo.
+[h2]Naves[/h2]
+Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider
 
-[h2]Sobrevive las oleadas[/h2]
-La variedad de enemigos escala con la duración de la run. Enjambres, francotiradores, bombarderos en picado, enemigos que se dividen, mini-jefes que exigen tu atención mientras el enjambre te alcanza por la espalda. La pantalla se llenará. Tu trabajo es prosperar dentro de ella.
+[h2]Jefes[/h2]
+The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher
 
-[h2]Meta-progresión[/h2]
-La muerte es información. Cada run desbloquea nuevas naves, nuevas ramas de mejora, nuevas condiciones iniciales y modificadores. El juego se expande mientras fallas hacia adelante.
+[h2]Novedades de la versión 2.0[/h2]
+La cámara se aleja un 53 % más, cada una de las seis naves tiene su propio HUD, el aspecto de las armas cambia a lo largo de 15 niveles de mejora, los enemigos y los jefes se rompen en fragmentos de casco, y hay nuevos efectos y sonido. El progreso de la versión 1.x se transfiere automáticamente.
+
+[h2]Cooperativo[/h2]
+Cooperativo en línea para hasta 4 jugadores (beta).
+
+[h2]Construido desde cero[/h2]
+El juego se construyó desde cero sobre un motor nuevo (TypeScript, Pixi, Electron; antes Kotlin y LibGDX).
 
 [h2]Desarrollo solo[/h2]
-SPACEFIGHTER es un proyecto de un solo desarrollador. El diseño del juego, el balance, la estructura de niveles, la dirección de audio y la integración final son todos míos. Usé un flujo de trabajo moderno asistido por IA (Claude Code para el código, herramientas de IA para una parte de los assets visuales) para lanzar esto solo — divulgación completa en la sección "AI Generated Content" de la página de la tienda.
-
-[h2]Resumen[/h2]
-[list]
-[*]Bullet heaven / survivors-like top-down 2D
-[*]Árboles de mejora ramificados con sinergias profundas
-[*]Jefes con mecánicas, no solo HP
-[*]Meta-progresión entre runs
-[*]Desarrollado solo, con transparencia sobre las herramientas
-[/list]
-
-⚠️ Este juego está actualmente disponible solo en inglés (interfaz y audio). La página de la tienda fue traducida para mayor comodidad.`
+SPACEFIGHTER es un proyecto de un solo desarrollador. El diseño del juego, el balance, la estructura de niveles, la dirección de audio y la integración final son todos míos. Usé un flujo de trabajo moderno asistido por IA (Claude Code para el código, herramientas de IA para una parte de los assets visuales) para lanzar esto solo — divulgación completa en la sección "AI Generated Content" de la página de la tienda. En la versión 2.0 estas herramientas se usaron, entre otras cosas, para el logotipo; las naves, los enemigos y los proyectiles del juego se dibujan con código a partir de cuadrículas de píxeles.`
             },
             'fr': {
-                short: "Vampire Survivors rencontre le bullet hell — dans l'espace. Pilote un vaisseau 2D, fusionne les branches d'armes en builds cassés, et survis aux vagues de balles et de boss aux mécaniques réelles. Projet solo d'un développeur indé.",
-                long: `[h1]SPACEFIGHTER — Bullet Heaven dans l'Espace[/h1]
+                short: 'SPACEFIGHTER est un roguelite bullet heaven en vue du dessus, dans l\'espace. La version 2.0 est sortie le 3 décembre 2026 sous forme de mise à jour gratuite : le jeu a été reconstruit de zéro. 6 vaisseaux, 19 armes, 9 boss, coopération en ligne jusqu\'à 4 joueurs (bêta).',
+                long: `[h1]SPACEFIGHTER[/h1]
 
-[b]Vampire Survivors rencontre le bullet hell.[/b] Un pilote, un vaisseau, des centaines d'ennemis à l'écran — et un build qui casse le jeu à la 12e minute, si tu choisis les bonnes améliorations.
+SPACEFIGHTER est un roguelite bullet heaven en vue du dessus, dans l'espace. La version 2.0 est sortie le 3 décembre 2026 sous forme de mise à jour gratuite : le jeu a été reconstruit de zéro.
 
-[h2]Construis ton run[/h2]
-Chaque run commence par le choix d'un vaisseau et un arsenal vide. À chaque niveau, tu choisis parmi trois branches d'armes :
-[list]
-[*][b]Balistique[/b] — rapide, précis, scale avec le crit et la perforation
-[*][b]Explosif[/b] — dégâts de zone, knockback, détonations en chaîne
-[*][b]Énergie[/b] — rayons, lock-on, synergies de régénération d'énergie
-[/list]
-Mélange les branches pour des synergies cross-tree, ou spécialise-toi pour un scaling sans limite. Il n'y a pas de "meilleur build" — juste des builds qui fonctionnent dans ce run.
+[h2]Contenu[/h2]
+Six vaisseaux, 19 armes, 15 passifs, 9 boss et 13 membres d'équipage ; un vaisseau-mère avec un atelier, un bestiaire, 16 succès Steam, des classements et Steam Cloud. 11 langues ; manette, ou clavier et souris.
 
-[h2]Des boss avec de vraies mécaniques[/h2]
-Oublie les éponges à dégâts. Chaque boss a son kit : signaux, points faibles, transitions de phase, et des patterns que tu apprends d'abord en mourant, puis en réussissant. Vaincre un boss donne le sentiment de l'avoir mérité. Échouer t'apprend quelque chose.
+[h2]Vaisseaux[/h2]
+Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider
 
-[h2]Survis aux vagues[/h2]
-La variété des ennemis évolue avec la durée du run. Essaims, snipers, bombardiers en piqué, ennemis qui se divisent, mini-boss qui exigent ton attention pendant que l'essaim te rattrape par derrière. L'écran va se remplir. Ton boulot : y prospérer.
+[h2]Boss[/h2]
+The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher
 
-[h2]Méta-progression[/h2]
-La mort est de la donnée. Chaque run débloque de nouveaux vaisseaux, de nouvelles branches d'améliorations, de nouvelles conditions de départ et de nouveaux modificateurs. Le jeu s'ouvre à mesure que tu échoues en avant.
+[h2]Nouveautés de la version 2.0[/h2]
+La caméra recule de 53 % de plus, chacun des six vaisseaux a son propre HUD, l'apparence des armes change sur 15 niveaux d'amélioration, les ennemis et les boss se brisent en fragments de coque, avec de nouveaux effets et un nouveau son. La progression de la version 1.x est reprise automatiquement.
+
+[h2]Coopération[/h2]
+Coopération en ligne jusqu'à 4 joueurs (bêta).
+
+[h2]Construit de zéro[/h2]
+Le jeu a été construit de zéro sur un nouveau moteur (TypeScript, Pixi, Electron ; auparavant Kotlin et LibGDX).
 
 [h2]Développement solo[/h2]
-SPACEFIGHTER est un projet de développeur solo. Game design, équilibrage, structure des niveaux, direction audio et intégration finale sont tous de moi. J'ai utilisé un workflow moderne assisté par IA (Claude Code pour la codebase, outils d'IA pour une partie des assets visuels) pour expédier ça en solo — divulgation complète dans la section "AI Generated Content" de la page Steam.
-
-[h2]En un coup d'œil[/h2]
-[list]
-[*]Bullet heaven / survivors-like top-down 2D
-[*]Arbres d'améliorations ramifiés avec synergies profondes
-[*]Boss avec mécaniques, pas juste des PV
-[*]Méta-progression entre les runs
-[*]Développé solo, avec transparence sur les outils
-[/list]
-
-⚠️ Le jeu est actuellement disponible uniquement en anglais (interface et audio). La page de la boutique a été traduite pour plus de confort.`
+SPACEFIGHTER est un projet de développeur solo. Game design, équilibrage, structure des niveaux, direction audio et intégration finale sont tous de moi. J'ai utilisé un workflow moderne assisté par IA (Claude Code pour la codebase, outils d'IA pour une partie des assets visuels) pour expédier ça en solo — divulgation complète dans la section "AI Generated Content" de la page Steam. Dans la version 2.0, ces outils ont servi entre autres pour le logo ; les vaisseaux, les ennemis et les projectiles du jeu sont dessinés par le code à partir de grilles de pixels.`
             },
             'ja': {
-                short: '『ヴァンパイア・サバイバーズ』と弾幕シューティングの融合——宇宙で。2D宇宙戦闘機を操縦し、武器の枝を融合させて壊れたビルドを構築、本物のメカニクスを持つボスと弾幕の波を生き抜け。ソロ開発者のプロジェクト。',
-                long: `[h1]SPACEFIGHTER — 宇宙のブレットヘブン[/h1]
+                short: 'SPACEFIGHTERは、宇宙を舞台にした見下ろし型のバレットヘブン系ローグライトです。バージョン2.0は2026年12月3日に無料アップデートとして公開され、ゲームはゼロから作り直されました。6隻の艦船、19種類の武器、9体のボス、最大4人のオンライン協力プレイ（ベータ）。',
+                long: `[h1]SPACEFIGHTER[/h1]
 
-[b]『ヴァンパイア・サバイバーズ』と弾幕シューティングの融合。[/b] 一人のパイロット、一機の戦闘機、画面を埋め尽くす数百の敵——そして正しいアップグレードを選べば、12分目にゲームを壊すビルド。
+SPACEFIGHTERは、宇宙を舞台にした見下ろし型のバレットヘブン系ローグライトです。バージョン2.0は2026年12月3日に無料アップデートとして公開され、ゲームはゼロから作り直されました。
 
-[h2]ランを構築せよ[/h2]
-すべてのランは戦闘機の選択と空っぽの武器庫から始まる。レベルアップごとに、3つの武器ツリーから選ぶ：
-[list]
-[*][b]Ballistic（弾道）[/b] — 高速、精確、クリティカルと貫通でスケール
-[*][b]Explosive（爆発）[/b] — 範囲ダメージ、ノックバック、連鎖爆発
-[*][b]Energy（エネルギー）[/b] — ビーム、ロックオン、エネルギー再生のシナジー
-[/list]
-ツリーを混ぜてクロスツリーのシナジーを作るか、特化して暴走的なスケーリングを目指せ。「最強ビルド」は存在しない——あるのは、このランで機能するビルドだけだ。
+[h2]コンテンツ[/h2]
+6隻の艦船、19種類の武器、15種類のパッシブ、9体のボス、13人のクルー。ワークショップ付きの母艦、ベスティアリ、16個のSteam実績、リーダーボード、Steamクラウドに対応。11言語、ゲームパッドまたはキーボードとマウスで操作できます。
 
-[h2]本物のメカニクスを持つボス[/h2]
-HPスポンジは忘れろ。すべてのボスにはキットがある：前兆、弱点、フェーズ移行、そして何度も死んでから掴むパターン。ボスを倒した時、その勝利は獲得したものだと感じる。失敗からは何かを学ぶ。
+[h2]艦船[/h2]
+Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider
 
-[h2]ウェーブを生き抜け[/h2]
-ランの長さとともに敵のバリエーションがスケールする。群れ、スナイパー、急降下爆撃機、分裂する敵、注意を引きつけるミニボス——その間にも群れが背後から追ってくる。画面は埋まる。お前の仕事は、その中で繁栄することだ。
+[h2]ボス[/h2]
+The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher
 
-[h2]メタプログレッション[/h2]
-死はデータだ。ランごとに新しい戦闘機、新しいアップグレードの枝、新しい開始条件とモディファイアが解禁される。失敗を重ねるごとにゲームが開かれていく。
+[h2]バージョン2.0の新要素[/h2]
+カメラがこれまでより53%遠くまで引き、6隻それぞれに専用のHUDが付き、武器の見た目は15段階の強化で変化します。敵とボスは船体の破片になって砕け散り、エフェクトとサウンドも一新されました。バージョン1.xの進行状況は自動的に引き継がれます。
+
+[h2]協力プレイ[/h2]
+最大4人までのオンライン協力プレイ（ベータ）。
+
+[h2]ゼロから構築[/h2]
+新しいエンジン（TypeScript、Pixi、Electron。以前はKotlinとLibGDX）でゼロから構築されました。
 
 [h2]ソロ開発[/h2]
-SPACEFIGHTERはソロ開発者プロジェクト。ゲームデザイン、バランス、レベル構造、音響演出、そして最終統合はすべて私のものだ。現代のAIアシスト型ワークフロー（Claude Codeでコードベース、AIツールで一部のビジュアルアセット）を使ってソロでリリースを実現した——完全な開示はストアページの「AI Generated Content」セクションを参照。
-
-[h2]一目で[/h2]
-[list]
-[*]トップダウン2Dブレットヘブン / サバイバーズライク
-[*]深いシナジーを持つ分岐型アップグレードツリー
-[*]HPだけでなくメカニクスを持つボス
-[*]ランを跨ぐメタプログレッション
-[*]ソロ開発、ツールについての透明性
-[/list]
-
-⚠️ このゲームは現在、英語（インターフェースと音声）のみで提供されています。ストアページは読みやすさのために翻訳されました。`
+SPACEFIGHTERはソロ開発者プロジェクト。ゲームデザイン、バランス、レベル構造、音響演出、そして最終統合はすべて私のものだ。現代のAIアシスト型ワークフロー（Claude Codeでコードベース、AIツールで一部のビジュアルアセット）を使ってソロでリリースを実現した——完全な開示はストアページの「AI Generated Content」セクションを参照。バージョン2.0では、これらのツールをロゴなどに使用しています。ゲーム内の艦船、敵、弾はピクセルの格子からコードで描画されています。`
             },
             'pt-BR': {
-                short: 'Vampire Survivors encontra bullet hell — no espaço. Pilote uma espaçonave 2D, combine ramos de armas em builds quebradas e sobreviva a ondas de balas e chefes com mecânicas reais. Projeto solo de um desenvolvedor indie.',
-                long: `[h1]SPACEFIGHTER — Bullet Heaven no Espaço[/h1]
+                short: 'SPACEFIGHTER é um roguelite bullet heaven com visão de cima, ambientado no espaço. A versão 2.0 foi lançada em 3 de dezembro de 2026 como atualização gratuita: o jogo foi reconstruído do zero. 6 naves, 19 armas, 9 chefes, cooperativo online para até 4 jogadores (beta).',
+                long: `[h1]SPACEFIGHTER[/h1]
 
-[b]Vampire Survivors encontra bullet hell.[/b] Um piloto, uma nave, centenas de inimigos na tela — e uma build que quebra o jogo no minuto 12, se você escolher as melhorias certas.
+SPACEFIGHTER é um roguelite bullet heaven com visão de cima, ambientado no espaço. A versão 2.0 foi lançada em 3 de dezembro de 2026 como atualização gratuita: o jogo foi reconstruído do zero.
 
-[h2]Construa sua run[/h2]
-Toda run começa com a escolha de uma nave e um arsenal vazio. A cada level up, você escolhe entre três ramos de armas:
-[list]
-[*][b]Balístico[/b] — rápido, preciso, escala com crítico e perfuração
-[*][b]Explosivo[/b] — dano em área, knockback, detonações em cadeia
-[*][b]Energia[/b] — feixes, lock-on, sinergias de regeneração de energia
-[/list]
-Misture ramos para sinergias cross-tree, ou especialize para um scaling descontrolado. Não existe "a melhor build" — só existem builds que funcionam nesta run.
+[h2]Conteúdo[/h2]
+Seis naves, 19 armas, 15 passivas, 9 chefes e 13 tripulantes; uma nave-mãe com oficina, um bestiário, 16 conquistas da Steam, tabelas de classificação e Steam Cloud. 11 idiomas; controle, ou teclado e mouse.
 
-[h2]Chefes com mecânicas de verdade[/h2]
-Esqueça inimigos esponja. Cada chefe tem um kit: telegrafos, pontos fracos, transições de fase e padrões que você aprende primeiro morrendo, depois acertando. Derrotar um chefe parece merecido. Falhar te ensina algo.
+[h2]Naves[/h2]
+Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider
 
-[h2]Sobreviva às ondas[/h2]
-A variedade de inimigos escala com a duração da run. Enxames, snipers, bombardeiros em mergulho, divisores, mini-chefes que exigem sua atenção enquanto o enxame te alcança por trás. A tela vai encher. Seu trabalho é prosperar dentro dela.
+[h2]Chefes[/h2]
+The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher
 
-[h2]Meta-progressão[/h2]
-Morte é dado. Cada run desbloqueia novas naves, novos ramos de upgrade, novas condições iniciais e modificadores. O jogo se expande conforme você falha avançando.
+[h2]Novidades da versão 2.0[/h2]
+A câmera se afasta 53% a mais, cada uma das seis naves tem seu próprio HUD, o visual das armas muda ao longo de 15 níveis de melhoria, inimigos e chefes se despedaçam em fragmentos de casco, com novos efeitos e som. O progresso da versão 1.x é transferido automaticamente.
+
+[h2]Cooperativo[/h2]
+Cooperativo online para até 4 jogadores (beta).
+
+[h2]Construído do zero[/h2]
+O jogo foi construído do zero em um novo motor (TypeScript, Pixi, Electron; antes Kotlin e LibGDX).
 
 [h2]Desenvolvimento solo[/h2]
-SPACEFIGHTER é um projeto de um único desenvolvedor. Game design, balanceamento, estrutura de níveis, direção de áudio e integração final são todos meus. Usei um workflow moderno assistido por IA (Claude Code para a base de código, ferramentas de IA para uma parte dos assets visuais) para lançar isso solo — divulgação completa na seção "AI Generated Content" da página da loja.
-
-[h2]Resumo[/h2]
-[list]
-[*]Bullet heaven / survivors-like top-down 2D
-[*]Árvores de upgrade ramificadas com sinergias profundas
-[*]Chefes com mecânicas, não apenas HP
-[*]Meta-progressão entre runs
-[*]Desenvolvido solo, com transparência sobre as ferramentas
-[/list]
-
-⚠️ Este jogo está atualmente disponível apenas em inglês (interface e áudio). A página da loja foi traduzida para facilitar a leitura.`
+SPACEFIGHTER é um projeto de um único desenvolvedor. Game design, balanceamento, estrutura de níveis, direção de áudio e integração final são todos meus. Usei um workflow moderno assistido por IA (Claude Code para a base de código, ferramentas de IA para uma parte dos assets visuais) para lançar isso solo — divulgação completa na seção "AI Generated Content" da página da loja. Na versão 2.0, essas ferramentas foram usadas, entre outras coisas, no logotipo; as naves, os inimigos e os projéteis do jogo são desenhados por código a partir de grades de pixels.`
             },
             'ru': {
-                short: 'Vampire Survivors встречает bullet hell — в космосе. Управляй 2D-звездолётом, объединяй ветви оружия в сломанные билды и выживай в волнах пуль и боссов с настоящими механиками. Соло-проект инди-разработчика.',
-                long: `[h1]SPACEFIGHTER — Bullet Heaven в космосе[/h1]
+                short: 'SPACEFIGHTER — рогалик в жанре bullet heaven с видом сверху, действие которого происходит в космосе. Версия 2.0 вышла 3 декабря 2026 года как бесплатное обновление: игра создана заново с нуля. 6 кораблей, 19 видов оружия, 9 боссов, онлайн-кооператив до 4 игроков (бета).',
+                long: `[h1]SPACEFIGHTER[/h1]
 
-[b]Vampire Survivors встречает bullet hell.[/b] Один пилот, один корабль, сотни врагов на экране — и билд, который ломает игру к 12-й минуте, если ты выбрал правильные апгрейды.
+SPACEFIGHTER — рогалик в жанре bullet heaven с видом сверху, действие которого происходит в космосе. Версия 2.0 вышла 3 декабря 2026 года как бесплатное обновление: игра создана заново с нуля.
 
-[h2]Собирай свой ран[/h2]
-Каждый ран начинается с выбора корабля и пустого арсенала. С каждым уровнем выбираешь из трёх веток оружия:
-[list]
-[*][b]Баллистика[/b] — быстрая, точная, масштабируется через крит и пробитие
-[*][b]Взрыв[/b] — урон по площади, отбрасывание, цепные детонации
-[*][b]Энергия[/b] — лучи, наведение, синергии регена энергии
-[/list]
-Смешивай ветки для кросс-синергий или специализируйся для неудержимого скейлинга. Нет «лучшего билда» — есть только билды, которые работают именно в этом ране.
+[h2]Содержание[/h2]
+Шесть кораблей, 19 видов оружия, 15 пассивных улучшений, 9 боссов и 13 членов экипажа; материнский корабль с мастерской, бестиарий, 16 достижений Steam, таблицы лидеров и Steam Cloud. 11 языков; управление геймпадом либо клавиатурой и мышью.
 
-[h2]Боссы с настоящими механиками[/h2]
-Забудь про губки для урона. У каждого босса есть свой кит: тэлеграфы, слабые места, фазы и паттерны, которые ты сначала учишь через смерти, а потом — через мастерство. Победа над боссом ощущается как заслуженная. Поражение учит тебя чему-то.
+[h2]Корабли[/h2]
+Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider
 
-[h2]Выживай в волнах[/h2]
-Разнообразие врагов растёт вместе с длительностью рана. Толпы, снайперы, пикирующие бомбардировщики, разделяющиеся враги, мини-боссы, которые требуют внимания, пока толпа догоняет тебя со спины. Экран будет заполнен. Твоя задача — процветать внутри этого хаоса.
+[h2]Боссы[/h2]
+The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher
 
-[h2]Мета-прогрессия[/h2]
-Смерть — это данные. Каждый ран открывает новые корабли, новые ветки апгрейдов, новые стартовые условия и модификаторы. Игра раскрывается через твои поражения.
+[h2]Что нового в версии 2.0[/h2]
+Камера отъезжает на 53% дальше, у каждого из шести кораблей свой HUD, внешний вид оружия меняется на протяжении 15 уровней улучшений, враги и боссы распадаются на фрагменты корпуса, добавлены новые эффекты и звук. Прогресс из версии 1.x переносится автоматически.
+
+[h2]Кооператив[/h2]
+Онлайн-кооператив до 4 игроков (бета).
+
+[h2]Создана с нуля[/h2]
+Игра создана с нуля на новом движке (TypeScript, Pixi, Electron; ранее Kotlin и LibGDX).
 
 [h2]Соло-разработка[/h2]
-SPACEFIGHTER — это проект одного разработчика. Геймдизайн, баланс, структура уровней, аудионаправление и финальная интеграция — всё это моё. Я использовал современный AI-ассистированный воркфлоу (Claude Code для кодовой базы, AI-инструменты для части визуальных ассетов), чтобы выпустить это в одиночку. Полное раскрытие об использовании AI на странице магазина.
-
-[h2]Кратко о игре[/h2]
-[list]
-[*]Топ-даун 2D bullet heaven / survivors-like
-[*]Ветвящиеся древа апгрейдов с глубокими синергиями
-[*]Боссы с механиками, а не просто HP
-[*]Мета-прогрессия между ранами
-[*]Соло-проект с прозрачностью о инструментах
-[/list]
-
-⚠️ Игра в настоящий момент доступна только на английском (интерфейс и звук). Страница магазина переведена для удобства.`
+SPACEFIGHTER — это проект одного разработчика. Геймдизайн, баланс, структура уровней, аудионаправление и финальная интеграция — всё это моё. Я использовал современный AI-ассистированный воркфлоу (Claude Code для кодовой базы, AI-инструменты для части визуальных ассетов), чтобы выпустить это в одиночку. Полное раскрытие об использовании AI на странице магазина. В версии 2.0 эти инструменты использовались, в частности, для логотипа; корабли, враги и снаряды в игре рисуются кодом по пиксельным сеткам.`
             },
             'zh-CN': {
-                short: '《吸血鬼幸存者》遇上弹幕地狱——在太空中。驾驶 2D 星际战机，融合武器分支打造破坏性构筑，在子弹与拥有真正机制的 Boss 浪潮中生存。单人开发者作品。',
-                long: `[h1]SPACEFIGHTER — 太空中的弹幕天堂[/h1]
+                short: 'SPACEFIGHTER 是一款设定在太空中的俯视角弹幕英雄（Bullet Heaven）类 Roguelite 游戏。2.0 版于 2026 年 12 月 3 日作为免费更新发布，游戏已从零重新构建。6 艘战舰、19 种武器、9 个 Boss、最多 4 人在线合作（测试版）。',
+                long: `[h1]SPACEFIGHTER[/h1]
 
-[b]《吸血鬼幸存者》遇上弹幕地狱。[/b] 一名飞行员，一艘战机，屏幕上数百名敌人，以及一套到第 12 分钟就能打破游戏平衡的构筑——前提是你选对了升级。
+SPACEFIGHTER 是一款设定在太空中的俯视角弹幕英雄（Bullet Heaven）类 Roguelite 游戏。2.0 版于 2026 年 12 月 3 日作为免费更新发布，游戏已从零重新构建。
 
-[h2]构筑你的回合[/h2]
-每一局从选择战机和一无所有的武器库开始。随着等级提升，从三大武器分支中选择：
-[list]
-[*][b]弹道（Ballistic）[/b] —— 高速、精准，依靠暴击与穿透叠加伤害
-[*][b]爆破（Explosive）[/b] —— 范围伤害，击退，连锁引爆
-[*][b]能量（Energy）[/b] —— 光束、锁定、能量再生协同效应
-[/list]
-混合多个分支获得跨树协同，或专精单一方向实现指数级成长。没有"最强构筑"——只有这一局能用的构筑。
+[h2]内容[/h2]
+6 艘战舰、19 种武器、15 种被动、9 个 Boss 和 13 名船员；带工坊的母舰、怪物图鉴、16 项 Steam 成就、排行榜和 Steam 云存档。支持 11 种语言，可使用手柄或键盘加鼠标。
 
-[h2]拥有真正机制的 Boss[/h2]
-告别血量海绵。每个 Boss 都有自己的招式组：前摇、弱点、阶段转换，以及你必须先吃苦后开窍的攻击模式。击败 Boss 的感觉是赚来的。失败教会你一些东西。
+[h2]战舰[/h2]
+Standard Fighter, Tank Battleship, Combat Tech Starship, Alien Saucer, Bomber Starship, Collider
 
-[h2]在弹幕中生存[/h2]
-敌人多样性随回合长度扩展。蜂群、狙击手、俯冲轰炸机、分裂者、需要你分心应对的小 Boss——而蜂群从背后追上来。屏幕会被填满。你的工作是在其中如鱼得水。
+[h2]Boss[/h2]
+The Hunter, The Electra, The Fortress, The Wingblade, The Commando, The Trapper, The Centurion, The Maelstrom, World's Vanisher
 
-[h2]元进度[/h2]
-死亡即数据。每一局解锁新战机、新升级分支、新起始条件与修饰符。游戏在你失败前行的过程中逐渐展开。
+[h2]2.0 版新内容[/h2]
+镜头比以前拉远 53%，6 艘战舰各自拥有专属 HUD，武器外观会随 15 个升级等级变化，敌人和 Boss 会碎裂成船体碎片，并带来全新的特效和音效。1.x 版本的进度会自动继承。
+
+[h2]合作模式[/h2]
+最多 4 人的在线合作模式（测试版）。
+
+[h2]从零构建[/h2]
+游戏基于全新引擎从零构建（TypeScript、Pixi、Electron；此前为 Kotlin 和 LibGDX）。
 
 [h2]单人开发[/h2]
-SPACEFIGHTER 是单人开发者项目。游戏设计、平衡、关卡结构、音频方向与最终整合全部由我完成。我使用现代 AI 辅助工作流（Claude Code 处理代码，AI 工具生成部分视觉素材）实现了一人独立发布——详细 AI 内容披露见下方说明。
-
-[h2]速览[/h2]
-[list]
-[*]俯视 2D 弹幕天堂 / 类幸存者
-[*]深度协同的分支升级树
-[*]拥有机制的 Boss，而非血条堆
-[*]跨回合元进度
-[*]单人开发，工具透明披露
-[/list]
-
-⚠️ 本游戏目前仅支持英语界面与音频。商店页面已翻译以方便阅读。`
+SPACEFIGHTER 是单人开发者项目。游戏设计、平衡、关卡结构、音频方向与最终整合全部由我完成。我使用现代 AI 辅助工作流（Claude Code 处理代码，AI 工具生成部分视觉素材）实现了一人独立发布——详细 AI 内容披露见下方说明。在 2.0 版中，这些工具被用于制作包括标志在内的部分图像；游戏中的战舰、敌人和弹幕由代码根据像素网格绘制。`
             }
         };
 
@@ -3257,17 +3169,12 @@ SPACEFIGHTER 是单人开发者项目。游戏设计、平衡、关卡结构、�
         // Edit this array to add/remove/reorder screenshots from press/screenshots/.
         // `file` is the filename on disk; `alt` is the descriptive alt text.
         const SCREENSHOTS = [
-            { file: '1wave.webp',          alt: 'SPACEFIGHTER — first wave of enemies' },
-            { file: '11sec.webp',          alt: 'SPACEFIGHTER — early run, 11 seconds in' },
-            { file: 'hive1.webp',          alt: 'SPACEFIGHTER — Hive enemy swarm' },
-            { file: 'hivefleetwave.webp',  alt: 'SPACEFIGHTER — Hive Fleet wave' },
-            { file: 'irontidewave.webp',   alt: 'SPACEFIGHTER — Iron Tide wave' },
-            { file: 'the hunter.webp',     alt: 'SPACEFIGHTER — The Hunter boss' },
-            { file: 'boss2.webp',          alt: 'SPACEFIGHTER — boss encounter' },
-            { file: 'upgrades.webp',       alt: 'SPACEFIGHTER — upgrade selection' },
-            { file: 'uworkshop.webp',      alt: 'SPACEFIGHTER — upgrade workshop' },
-            { file: 'unlockedweapons.webp',alt: 'SPACEFIGHTER — unlocked weapons' },
-            { file: 'gameoverscreen.webp', alt: 'SPACEFIGHTER — game over screen' }
+            { file: 'boss.webp', alt: 'SPACEFIGHTER 2.0 — boss fight in a cloud of bullets' },
+            { file: 'screenshot-1.webp', alt: 'SPACEFIGHTER 2.0 — early run with the new HUD' },
+            { file: 'screenshot-2.webp', alt: 'SPACEFIGHTER 2.0 — run with the ship HUD and weapon list' },
+            { file: 'screenshot-3.webp', alt: 'SPACEFIGHTER 2.0 — dense wave with explosions' },
+            { file: 'screenshot-4.webp', alt: 'SPACEFIGHTER 2.0 — boss fight against The Centurion' },
+            { file: 'screenshot-5.webp', alt: 'SPACEFIGHTER 2.0 — swarm of enemies and projectiles' }
         ];
 
         const screenshotsGrid = document.getElementById('screenshots-grid');
