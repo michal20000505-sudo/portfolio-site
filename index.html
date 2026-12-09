@@ -1163,8 +1163,12 @@
             width: 80%;
         }
 
-        /* Game (01) */
-        #work .project-item:nth-of-type(1) .project-img-wrapper::before {
+        /* Hover labels are bound to classes, never to position: the list gets reordered. */
+        #work .project-item--dragstrip .project-img-wrapper::before {
+            content: 'Kliknij i zobacz stronę gry';
+        }
+
+        #work .project-item--spacefighter .project-img-wrapper::before {
             content: 'Kliknij i zagraj';
         }
 
@@ -1173,10 +1177,8 @@
             content: 'Kliknij i zagraj za darmo';
         }
 
-        /* Client sites (03–05): SSCAR, Body Creator, HandyBruk */
-        #work .project-item:nth-of-type(3) .project-img-wrapper::before,
-        #work .project-item:nth-of-type(4) .project-img-wrapper::before,
-        #work .project-item:nth-of-type(5) .project-img-wrapper::before {
+        /* Client sites: SSCAR, Body Creator, HandyBruk, Technoservis */
+        #work .project-item--client .project-img-wrapper::before {
             content: 'Kliknij i zobacz stronę przygotowaną dla klienta';
         }
 
@@ -2140,7 +2142,7 @@
                     </div>
                 </article>
 
-                <article class="project-item project-item--featured reveal" data-eye-title="SPACEFIGHTER" data-eye="Moja pierwsza gra na Steam. Bullet hell roguelike z bossami — od mechaniki po grafiki.">
+                <article class="project-item project-item--featured project-item--spacefighter reveal" data-eye-title="SPACEFIGHTER" data-eye="Moja pierwsza gra na Steam. Bullet hell roguelike z bossami — od mechaniki po grafiki.">
                     <div class="project-img-wrapper link-hover">
                         <a href="gra.html" data-eye-title="Link do gry" data-eye="Zagraj w SPACEFIGHTER lub zobacz szczegóły projektu.">
                             <img src="thumbnails/web/steam1.webp" alt="SPACEFIGHTER: The Bullet Hell — autorska gra, walka z bossem" width="1200" height="675" loading="lazy">
@@ -2181,7 +2183,7 @@
                     </div>
                 </article>
 
-                <article class="project-item reveal" data-eye-title="SSCAR" data-eye="Platforma dla serwisu. Rezerwacje, dekoder VIN, baza klimatyzacji — wszystko bez opłat.">
+                <article class="project-item project-item--client reveal" data-eye-title="SSCAR" data-eye="Platforma dla serwisu. Rezerwacje, dekoder VIN, baza klimatyzacji — wszystko bez opłat.">
                     <div class="project-img-wrapper link-hover">
                         <a href="https://sscar.pl" target="_blank" rel="noopener" data-eye-title="Link do SSCAR" data-eye="Odwiedź stronę serwisu i zobacz system rezerwacji w działaniu.">
                             <img src="thumbnails/web/sscar.webp" alt="SSCAR - strona internetowa dla serwisu samochodowego" width="1200" height="588" loading="lazy">
@@ -2199,7 +2201,7 @@
                     </div>
                 </article>
 
-                <article class="project-item reveal" data-eye-title="Body Creator" data-eye="Studio treningowe. Silny visual, formularze, kalkulator TDEE i galeria metamorfoz klientów.">
+                <article class="project-item project-item--client reveal" data-eye-title="Body Creator" data-eye="Studio treningowe. Silny visual, formularze, kalkulator TDEE i galeria metamorfoz klientów.">
                     <div class="project-img-wrapper link-hover">
                         <a href="https://bodycreator.com.pl" target="_blank" rel="noopener" data-eye-title="Link do Body Creator" data-eye="Przejdź do strony studia treningowego. Wygląda dobrze.">
                             <img src="thumbnails/web/bodycreator.webp" alt="Body Creator - strona studia treningowego z autonomicznymi formularzami i kalkulatorem BMI" width="1200" height="622" loading="lazy">
@@ -2217,7 +2219,7 @@
                     </div>
                 </article>
 
-                <article class="project-item reveal" data-eye-title="HandyBruk" data-eye="Firma usługowa z Wrocławia. Bruk, ogród, przeprowadzki — wszystko pod jednym dachem.">
+                <article class="project-item project-item--client reveal" data-eye-title="HandyBruk" data-eye="Firma usługowa z Wrocławia. Bruk, ogród, przeprowadzki — wszystko pod jednym dachem.">
                     <div class="project-img-wrapper link-hover">
                         <a href="handybruk/" target="_blank" rel="noopener" data-eye-title="Link do HandyBruk" data-eye="Archiwalna kopia strony. Oryginał nie jest już online, tutaj nadal można ją przejrzeć.">
                             <img src="thumbnails/web/handybruk.webp" alt="HandyBruk - strona firmy usługowej z Wrocławia: bruk, ogród, przeprowadzki" width="1600" height="827" loading="lazy">
@@ -2235,7 +2237,7 @@
                     </div>
                 </article>
 
-                <article class="project-item reveal" data-eye-title="Technoservis" data-eye="Wulkanizacja i mechanika z Wrocławia. Strona, wizytówki, ulotki i baner w jednej identyfikacji.">
+                <article class="project-item project-item--client reveal" data-eye-title="Technoservis" data-eye="Wulkanizacja i mechanika z Wrocławia. Strona, wizytówki, ulotki i baner w jednej identyfikacji.">
                     <div class="project-img-wrapper link-hover">
                         <a href="https://technoservis.pl" target="_blank" rel="noopener" data-eye-title="Link do Technoservis" data-eye="Zobacz cennik z suwakiem. Koło rośnie razem z rozmiarem felgi.">
                             <img src="thumbnails/web/technoservis.webp" alt="Technoservis - strona wulkanizacji i warsztatu z Wrocławia, żółte auto w tle" width="1600" height="900" loading="lazy">
