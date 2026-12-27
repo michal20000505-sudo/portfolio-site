@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index, follow, max-image-preview:large">
+<title>Domknij: interaktywna strona 3D | Michał Jarosiński</title><meta name="description" content="Interaktywna strona 3D programu do księgowości. Projekt autorski: faktury, skaner i cały rok na jednym stole reagują na przewijanie.">
+<link rel="canonical" href="https://m-jaro.pl/przyklad_3/"><meta name="author" content="Michał Jarosiński">
+<meta property="og:type" content="website"><meta property="og:url" content="https://m-jaro.pl/przyklad_3/"><meta property="og:title" content="Domknij: interaktywna strona 3D | Michał Jarosiński"><meta property="og:description" content="Interaktywna strona 3D programu do księgowości. Projekt autorski: faktury, skaner i cały rok na jednym stole reagują na przewijanie.">
+<meta property="og:image" content="https://m-jaro.pl/thumbnails/web/domknij.webp"><meta property="og:image:width" content="1600"><meta property="og:image:height" content="900"><meta property="og:site_name" content="Michał Jarosiński Portfolio"><meta property="og:locale" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#F0471F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F0471F'/%3E%3Cpath d='M9 7h14v18H9z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-latin.woff2) format("woff2");font-weight:300 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-latin-ext.woff2) format("woff2");font-weight:300 800;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB}
+:root{--red:#F0471F;--blue:#1D2BD8;--ink:#12141C;--lila:#BFC8FF;--p:max(5vw,20px)}
+*{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{--tlo:#F0471F;background:var(--tlo);color:var(--ink);font:400 17px/1.55 "Hanken Grotesk",system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip}
+h1,h2{font-weight:600;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}h1{font-size:clamp(2.5rem,5.3vw,5.2rem)}h2{font-size:clamp(2.1rem,4vw,3.9rem)}
+a{color:inherit}button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border:0;border-radius:8px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none;cursor:pointer;transition:transform .15s}.btn:hover{transform:translateY(-2px)}.btn:active{transform:none}
+header{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;align-items:center;gap:30px;padding:22px var(--p)}header b{font-size:25px;font-weight:800;letter-spacing:-.04em;margin-right:14px}header .btn{margin-left:auto}header a{text-decoration:none;font-weight:500}header a:not(.btn):hover{text-decoration:underline;text-underline-offset:5px}header .btn{min-height:44px;padding:0 18px;color:#fff}
+#scena{position:fixed;inset:0;width:100%;height:100lvh;display:block}.act{position:relative;z-index:1;pointer-events:none}.act button,.act a,.act dl{pointer-events:auto}
+.act{height:200vh}#start{height:115vh}#zamkniecie{height:185vh}.in{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.txt{position:absolute;left:var(--p);top:50%;transform:translateY(-50%);width:min(37vw,700px)}.txt p{margin-top:22px;max-width:30em;font-size:19px}.txt .btn{margin-top:30px}
+#skaner,#zamkniecie{color:#fff}#zamkniecie .btn{background:#fff;color:var(--blue)}
+dl{margin-top:30px;max-width:460px}dl div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px solid color-mix(in srgb,currentColor 26%,transparent)}dt{opacity:.78}dd{font-weight:600;text-align:right;min-height:1.55em;white-space:nowrap}
+#odczyt dd{transition:opacity .2s;opacity:0}#odczyt .on dd{opacity:1}#firma{display:block;font-size:22px;font-weight:600}
+#miesiace{position:fixed;z-index:2;inset:0;pointer-events:none;visibility:hidden}#miesiace button{position:absolute;left:0;top:0;pointer-events:auto;min-height:38px;padding:0 13px;border:0;border-radius:19px;background:#fff;color:var(--ink);font-size:15px;white-space:nowrap;cursor:pointer}#miesiace b,#miesiace i{font-weight:600;font-style:normal}#miesiace i{display:none}#miesiace span{opacity:.7;margin-left:3px}
+#miesiace .open{background:var(--red)}#miesiace .open span{opacity:1}#miesiace [aria-pressed=true]{background:var(--blue);color:#fff}#miesiace button:hover{box-shadow:0 0 0 2px var(--blue)}
+#rok dt{opacity:1}#stan{min-height:3.1em}
+main~section,.st{position:relative;z-index:4}.st{background:#fff;padding:clamp(80px,10vw,150px) var(--p)}.cen{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,7vw,120px);align-items:end}
+.cena{font-size:clamp(4.4rem,11vw,10rem);font-weight:300;letter-spacing:-.06em;line-height:.9;color:var(--blue);margin-top:34px}.cena small{font-size:.2em;letter-spacing:-.02em;font-weight:500;color:var(--ink)}
+label{display:flex;justify-content:space-between;font-weight:600;gap:12px}input[type=range]{appearance:none;width:100%;height:44px;background:none;cursor:pointer;margin-top:6px}input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--blue) var(--v,20%),#d9ddf0 0)}input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:#d9ddf0}input[type=range]::-moz-range-progress{height:6px;background:var(--blue)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:30px;height:30px;margin-top:-12px;border-radius:50%;background:var(--red);border:4px solid #fff;box-shadow:0 1px 6px #12141c55}input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--red);border:4px solid #fff;box-shadow:0 1px 6px #12141c55}
+ul{list-style:none;padding:0;margin-top:26px}li{padding:14px 0;border-top:1px solid #d5d9ea;display:flex;justify-content:space-between;gap:20px}li span{color:#4b5060;text-align:right}
+.kon{background:var(--red);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,7vw,120px);align-items:center}form{display:grid;gap:12px}.kon label{display:block}.kon input{width:100%;height:56px;border:0;border-radius:8px;background:#fff;padding:0 18px;font-size:17px;margin-top:8px}.kon .btn{justify-content:center;min-height:56px}.kon output{min-height:1.6em;font-weight:500}
+footer{position:relative;z-index:4;background:var(--ink);color:#fff;padding:34px var(--p);display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;font-size:15px}
+.bez3d #scena,.bez3d #miesiace{display:none}.bez3d .act{height:auto!important}.bez3d .in{position:static;height:auto;min-height:70vh}.bez3d #skaner{background:var(--ink)}.bez3d #rok{background:var(--lila)}.bez3d #zamkniecie{background:var(--blue)}
+@media(max-aspect-ratio:21/20){.txt{top:92px;transform:none;width:auto;right:var(--p)}#start .txt{top:104px}.txt p{font-size:17px;margin-top:14px;max-width:34em}.txt .btn{margin-top:18px}
+dl{margin-top:16px;max-width:none;display:grid;grid-template-columns:1fr 1fr;column-gap:18px;font-size:15px}dl div{padding:5px 0;gap:8px}#firma{font-size:18px}#stan{min-height:0}
+#miesiace button{min-height:34px;padding:0 9px;font-size:13px}#miesiace b,#miesiace span{display:none}#miesiace i{display:inline}header a:not(.btn){display:none}}
+@media(max-width:1180px) and (min-aspect-ratio:21/20){.txt{width:33vw}h1{font-size:4.6vw}h2{font-size:3.7vw}.txt p{font-size:17px}dl{font-size:16px}#miesiace button{font-size:13px;padding:0 10px;min-height:34px}}
+@media(max-width:820px){.cen,.kon{grid-template-columns:minmax(0,1fr);align-items:start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head><body>
+<header><b>Domknij</b><a href="#skaner">Odczyt faktur</a><a href="#rok">Miesiące</a><a href="#cennik">Cennik</a><a class="btn" href="#kontakt">Umów prezentację</a></header>
+<canvas id="scena" aria-hidden="true"></canvas>
+<div id="miesiace" role="group" aria-label="Miesiące"></div>
+<main>
+<section class="act" id="start"><div class="in"><div class="txt"><h1>Od sterty faktur do zamkniętego miesiąca</h1><p>Wrzucasz dokumenty, a program odczytuje kwoty, układa je w miesiące i przygotowuje JPK. Ty zatwierdzasz.</p><a class="btn" href="#skaner">Zobacz, jak to działa</a></div></div></section>
+<section class="act" id="skaner"><div class="in"><div class="txt"><h2>Odczytuje to, co trzeba zaksięgować</h2><p>Teraz w skanerze: <span id="firma">Piekarnia Poranna</span></p>
+<dl id="odczyt"><div><dt>Numer</dt><dd></dd></div><div><dt>Data</dt><dd></dd></div><div><dt>NIP</dt><dd></dd></div><div><dt>Netto</dt><dd></dd></div><div><dt>VAT</dt><dd></dd></div><div><dt>Razem</dt><dd></dd></div></dl></div></div></section>
+<section class="act" id="rok"><div class="in"><div class="txt"><h2>Cały rok leży na jednym stole</h2><p>Wybierz miesiąc, a jego dokumenty się podniosą.</p>
+<dl aria-live="polite"><div><dt>Miesiąc</dt><dd id="m-nazwa"></dd></div><div><dt>Dokumenty</dt><dd id="m-ile"></dd></div><div><dt>Netto</dt><dd id="m-netto"></dd></div><div><dt>VAT 23%</dt><dd id="m-vat"></dd></div><div><dt>Stan</dt><dd id="m-stan"></dd></div></dl></div></div></section>
+<section class="act" id="zamkniecie"><div class="in"><div class="txt"><h2>Miesiąc zamykasz Ty</h2><p>Program liczy VAT i wypełnia JPK_V7M. Bez Twojej zgody nic nie zostanie wysłane.</p><p id="stan" role="status">Listopad czeka na Twoje zatwierdzenie.</p><button class="btn" type="button" id="zatwierdz">Zatwierdź listopad</button></div></div></section>
+</main>
+<section class="st cen" id="cennik"><div><h2>Płacisz za liczbę dokumentów</h2><p class="cena"><span id="cena">89</span> <small>zł netto miesięcznie</small></p></div>
+<div><label for="ile"><span>Dokumenty w miesiącu</span><output id="ile-o" for="ile">60</output></label><input type="range" id="ile" min="10" max="500" step="10" value="60">
+<ul><li>Odczyt faktur <span>bez limitu stron</span></li><li>JPK_V7M i rejestry VAT <span>w cenie</span></li><li>Dostęp dla biura rachunkowego <span>2 osoby</span></li><li>Umowa <span>z miesiąca na miesiąc</span></li></ul></div></section>
+<section class="st kon" id="kontakt"><h2>Pokażemy program na Twoich fakturach</h2><form id="form"><label for="mail">Adres e-mail<input type="email" id="mail" required autocomplete="email" placeholder="imie@firma.pl"></label><button class="btn">Umów prezentację</button><output id="ok"></output></form></section>
+<footer><span>Projekt autorski. Nazwa, firmy, ceny i dokumenty są zmyślone.</span><a href="/#work">Więcej prac: m-jaro.pl</a></footer>
+<script>
+{const i=document.getElementById('ile'),f=()=>{const n=+i.value;document.getElementById('ile-o').textContent=n;document.getElementById('cena').textContent=Math.round(39+n*.9-Math.max(0,n-150)*.35);i.style.setProperty('--v',(n-10)/4.9+'%')};i.addEventListener('input',f);f();
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').textContent='To projekt pokazowy, więc nic nie zostało wysłane.'})}
+</script><script defer src="scena.js"></script></body></html>

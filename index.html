@@ -1186,6 +1186,14 @@
             content: 'Kliknij i obejrzyj reelsy';
         }
 
+        #work .project-item--domknij .project-img-wrapper::before {
+            content: 'Otwórz stronę 3D';
+            width: auto;
+            padding: 14px 22px;
+            border-radius: 4px;
+            background: rgba(18, 20, 28, 0.92);
+        }
+
         #work .project-item--fault .project-img-wrapper::before,
         #work .project-item--sentracker .project-img-wrapper::before {
             content: 'Otwórz eksperyment';
@@ -1254,6 +1262,11 @@
         .motion-strip img:nth-child(3) { transform: translateY(-5%); }
 
         .project-img-wrapper:hover .motion-strip img { transform: translateY(0) scale(1.03); }
+
+        .project-item--domknij .project-img-wrapper {
+            background: #1d2bd8;
+            border-color: rgba(240, 71, 31, 0.5);
+        }
 
         .project-item--sentracker .project-img-wrapper {
             background: #160b22;
@@ -2255,6 +2268,25 @@
                     </div>
                 </article>
 
+                <article class="project-item project-item--domknij reveal" data-eye-title="Domknij" data-eye="Strona 3D programu do księgowości. Przewijaj powoli: faktury lecą, skaner czyta, miesiąc się zamyka.">
+                    <div class="project-img-wrapper link-hover">
+                        <a href="przyklad_3/" data-eye-title="Link do strony 3D" data-eye="Na końcu kliknij „Zatwierdź listopad” i patrz, co zrobi pieczęć.">
+                            <img src="thumbnails/web/domknij.webp" alt="Domknij - interaktywna strona 3D programu do księgowości: skaner odczytuje faktury" width="1600" height="900" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-num">08</span>
+                            <span class="project-cat">Web 3D · Projekt autorski</span>
+                            <span class="project-flag" data-eye-title="Najnowsza strona" data-eye="Zbudowana w grudniu 2026. Działa też na telefonie.">Nowe</span>
+                        </div>
+                        <h3><a href="przyklad_3/">Domknij</a></h3>
+                        <p>Interaktywna strona 3D programu do księgowości. Przewijanie prowadzi przez cały produkt: sterta faktur wpada do skanera, kwoty pojawiają się w tabeli, a dokumenty układają się w dwanaście miesięcy na jednym stole. Na końcu to Ty zatwierdzasz listopad. Marka jest zmyślona, scena działa na komputerze i telefonie.</p>
+                        <div class="tags"><span>Three.js</span><span>Web Design</span><span>Motion</span></div>
+                        <a class="project-link" href="przyklad_3/">Zobacz stronę 3D <span>&rarr;</span></a>
+                    </div>
+                </article>
+
                 <article class="project-item project-item--motion reveal" data-eye-title="Motion design" data-eye="Reelsy na Instagram i Facebooka. Animacja, montaż i muzyka zgrane co do klatki.">
                     <div class="project-img-wrapper link-hover">
                         <a href="motion.html" class="motion-strip" data-eye-title="Link do reelsów" data-eye="Pięć reelsów czeka na odtworzenie. Włącz dźwięk, bez niego to połowa roboty.">
@@ -2265,7 +2297,7 @@
                     </div>
                     <div class="project-info">
                         <div class="project-meta">
-                            <span class="project-num">08</span>
+                            <span class="project-num">09</span>
                             <span class="project-cat">Motion Design · Reels</span>
                             <span class="project-flag" data-eye-title="Nowa zakładka" data-eye="Świeża sekcja portfolio. Tu wszystko się rusza.">Nowe</span>
                         </div>
@@ -2284,7 +2316,7 @@
                     </div>
                     <div class="project-info">
                         <div class="project-meta">
-                            <span class="project-num">09</span>
+                            <span class="project-num">10</span>
                             <span class="project-cat">Creative Dev · Editorial</span>
                         </div>
                         <h3><a href="przyklad_1/dist/">FAULT / 08</a></h3>
@@ -2302,7 +2334,7 @@
                     </div>
                     <div class="project-info">
                         <div class="project-meta">
-                            <span class="project-num">10</span>
+                            <span class="project-num">11</span>
                             <span class="project-cat">Creative Dev · Product Campaign</span>
                         </div>
                         <h3><a href="przyklad_2/dist/">SENTRACKER TRC-01</a></h3>
@@ -2320,7 +2352,7 @@
                     </div>
                     <div class="project-info">
                         <div class="project-meta">
-                            <span class="project-num">11</span>
+                            <span class="project-num">12</span>
                             <span class="project-cat">Branding · Print</span>
                         </div>
                         <h3><a href="grafika.html">Portfolio Graficzne</a></h3>

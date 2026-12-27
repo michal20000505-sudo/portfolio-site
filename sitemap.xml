@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://m-jaro.pl/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -170,6 +170,17 @@
     <image:image>
       <image:loc>https://m-jaro.pl/thumbnails/web/fault-08.webp</image:loc>
       <image:title>FAULT / 08 — koncepcyjna strona edytorska</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://m-jaro.pl/przyklad_3/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://m-jaro.pl/thumbnails/web/domknij.webp</image:loc>
+      <image:title>Domknij: interaktywna strona 3D programu do księgowości</image:title>
     </image:image>
   </url>
 
