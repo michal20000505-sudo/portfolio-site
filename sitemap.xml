@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://m-jaro.pl/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -170,6 +170,17 @@
     <image:image>
       <image:loc>https://m-jaro.pl/thumbnails/web/fault-08.webp</image:loc>
       <image:title>FAULT / 08 — koncepcyjna strona edytorska</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://m-jaro.pl/przyklad_4/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://m-jaro.pl/thumbnails/web/balustrada.webp</image:loc>
+      <image:title>Balustrada szklana: film montażowy 3D</image:title>
     </image:image>
   </url>
 

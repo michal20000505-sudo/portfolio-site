@@ -1050,6 +1050,111 @@
             margin-top: 18px;
         }
 
+        /* Film pod modelami 3D */
+        .film-row {
+            display: grid;
+            grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+            gap: 56px;
+            align-items: center;
+            margin-top: 100px;
+        }
+
+        .film-box {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: border-color 0.4s;
+        }
+
+        .film-box:hover {
+            border-color: var(--cyan);
+        }
+
+        .film-play {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            padding: 0;
+            border: 0;
+            background: none;
+            cursor: pointer;
+        }
+
+        .film-play img,
+        .film-box video {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .film-play:focus-visible {
+            outline: 3px solid var(--cyan);
+            outline-offset: -6px;
+            border-radius: 16px;
+        }
+
+        .film-icon {
+            position: absolute;
+            left: 28px;
+            bottom: 28px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 14px 22px 14px 18px;
+            border-radius: 12px;
+            background: rgba(5, 5, 5, 0.86);
+            color: var(--text-color);
+            font-family: var(--font-main);
+            font-size: 1rem;
+            font-weight: 500;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .film-icon svg {
+            width: 22px;
+            height: 22px;
+            color: var(--cyan);
+            transition: color 0.3s;
+        }
+
+        .film-play:hover .film-icon,
+        .film-play:hover .film-icon svg {
+            background: var(--cyan);
+            color: var(--bg-color);
+        }
+
+        .film-text h3 {
+            font-size: clamp(1.5rem, 2.2vw, 2.1rem);
+            font-weight: 500;
+            line-height: 1.2;
+            margin-bottom: 18px;
+            text-wrap: balance;
+        }
+
+        .film-text p {
+            color: #aaa;
+            font-weight: 300;
+            line-height: 1.8;
+            max-width: 44ch;
+            margin-bottom: 26px;
+        }
+
+        /* Nad odtwarzaczem działa zwykły kursor, bo przyciski są przeglądarki */
+        @media (hover: hover) and (pointer: fine) {
+            .film-box video {
+                cursor: auto !important;
+            }
+
+            body:has(.film-box video:hover) .cursor {
+                opacity: 0;
+            }
+        }
+
         /* --- Automation / systems section --- */
         .automation-intro {
             max-width: 70ch;
@@ -1731,6 +1836,26 @@
                 gap: 50px;
             }
 
+            .film-row {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                margin-top: 70px;
+            }
+
+            .film-icon {
+                left: 10px;
+                bottom: 10px;
+                gap: 8px;
+                padding: 6px 12px 6px 9px;
+                border-radius: 8px;
+                font-size: 0.88rem;
+            }
+
+            .film-icon svg {
+                width: 18px;
+                height: 18px;
+            }
+
             .automation-shots {
                 grid-template-columns: 1fr;
             }
@@ -2106,6 +2231,20 @@
                             <p>Koło i zawieszenie zbudowane kodem, bez gotowych modeli — serce interaktywnego symulatora geometrii dla SSCAR.</p>
                             <a class="project-link viewer-link" href="https://www.sscar.pl/geometria-3d.html#geo-lab" target="_blank" rel="noopener" data-eye-title="Linki do symulatora" data-eye="Przejdź do pełnego symulatora na stronie SSCAR.">Zobacz, jak działa symulator <span>&rarr;</span></a>
                         </div>
+                    </div>
+                </div>
+
+                <div class="film-row reveal" data-eye-title="Balustrada szklana" data-eye="Dziesięć części, siedem kroków montażu. Włącz film, lektor opowie resztę.">
+                    <div class="film-box">
+                        <button class="film-play" type="button" data-film="przyklad_4/montaz.mp4" aria-label="Odtwórz film z dźwiękiem: montaż balustrady szklanej, 41 sekund">
+                            <img src="thumbnails/web/balustrada.webp" alt="Balustrada szklana rozłożona na dziesięć podpisanych części: pochwyt, szkło, kotwy, uszczelki, kliny, profil" width="1600" height="900" loading="lazy">
+                            <span class="film-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l12-7.5z"/></svg>Film, 41 s</span>
+                        </button>
+                    </div>
+                    <div class="film-text">
+                        <h3>Montaż balustrady szklanej</h3>
+                        <p>Film instruktażowy z lektorem. Każda część powstała z wymiarów w milimetrach, więc jeden model pokazuje przekrój, siedem kroków montażu i dziewięć wykończeń. Produkt jest przykładowy.</p>
+                        <a class="project-link" href="przyklad_4/" data-eye-title="Rozłóż na części" data-eye="Suwak rozsuwa wszystkie dziesięć elementów. Śmiało, sama się złoży.">Rozłóż ją na części <span>&rarr;</span></a>
                     </div>
                 </div>
             </div>
@@ -2506,6 +2645,18 @@
                 menuToggle.setAttribute('aria-label', 'Otwórz menu nawigacyjne');
             });
         });
+
+        // --- Film w sekcji 3D: plik wczytuje się dopiero po kliknięciu ---
+        document.querySelectorAll('.film-play').forEach(btn => btn.addEventListener('click', () => {
+            const v = document.createElement('video');
+            v.src = btn.dataset.film;
+            v.controls = v.autoplay = v.playsInline = true;
+            v.setAttribute('aria-label', 'Film: montaż balustrady szklanej');
+            btn.replaceWith(v);
+            document.querySelector('.cursor').classList.remove('hovered');
+            v.focus();
+            v.play().catch(() => { });
+        }));
 
         // --- Cursor System (GPU transform via custom properties) ---
         const cursor = document.querySelector('.cursor');
