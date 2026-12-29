@@ -97,7 +97,7 @@
 
   <url>
     <loc>https://m-jaro.pl/cennik.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -111,7 +111,7 @@
 
   <url>
     <loc>https://m-jaro.pl/druk.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -204,6 +204,13 @@
       <image:loc>https://m-jaro.pl/thumbnails/web/sentracker-trc01.webp</image:loc>
       <image:title>SENTRACKER TRC-01 — koncepcyjna strona produktowa</image:title>
     </image:image>
+  </url>
+
+  <url>
+    <loc>https://m-jaro.pl/sklad-ksiazki/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 
   <url>

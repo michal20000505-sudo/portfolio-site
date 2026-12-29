@@ -20,7 +20,8 @@
      wpływu na stawki) – ustawia `ads-manager ga4-setup m-jaro`.
    - Clarity (nagrania sesji, mapy cieplne): ładowana WYŁĄCZNIE po zgodzie „tak”,
      też dopiero po „load” – kto odmówi, nie pobiera jej wcale. Cofnięcie zgody:
-     clarity('consent', false) kasuje jej cookies i zatrzymuje nagrywanie.
+     clarity('consent', false) kasuje jej cookies i zatrzymuje nagrywanie. Strona z
+     window.mjBezNagran = true (ustawione przed tym skryptem) nie ładuje jej nigdy.
    - Wybór zapisany w localStorage („mj-zgody”). Zmiana: window.mjZgody() (link w stopce
      polityki cookies).
    ========================================================================== */
@@ -82,7 +83,8 @@
     }
 
     function wlaczClarity() {
-        if (clarityWlaczona) return;
+        // strona, która obiecuje, że nikt nie zobaczy wczytanego tekstu (sklad-ksiazki/), wyłącza nagrania
+        if (clarityWlaczona || window.mjBezNagran) return;
         clarityWlaczona = true;
         window.clarity = window.clarity || function () {
             (window.clarity.q = window.clarity.q || []).push(arguments);
