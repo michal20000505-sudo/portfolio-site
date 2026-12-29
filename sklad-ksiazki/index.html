@@ -111,7 +111,7 @@ section{padding:92px 0;border-top:1px solid var(--s2)}
 .poz b{font-weight:700;font-size:1.25rem}
 .poz .zl{font-weight:700;font-size:1.25rem;font-variant-numeric:tabular-nums;white-space:nowrap}
 .poz p{grid-column:2/4;color:var(--t2);font-size:1.02rem;line-height:1.5;max-width:58ch}
-.brutto{margin-top:12px;font-size:1.35rem;font-weight:500;color:var(--p);min-height:1.5em}
+.brutto{margin-top:14px;font-size:1.1rem;max-width:30ch;color:var(--p);min-height:3em}
 
 .spr{list-style:none;margin:0;padding:0}
 .spr li{padding:16px 0;border-bottom:1px solid var(--s2);max-width:66ch}
@@ -214,7 +214,7 @@ dialog .akcje{justify-content:flex-end}dialog .akcje .btn{flex:0 0 auto}
 <section id="cena"><div class="dwie">
   <div><h2>Cena gotowej książki</h2>
     <p class="sum" style="margin-top:30px;color:var(--p)"><span id="suma">790</span><small>zł netto</small></p>
-    <p class="brutto" id="brutto">971,70 zł z VAT</p>
+    <p class="brutto" id="brutto">Na fakturze z VAT 971,70 zł. Przy umowie o dzieło VAT nie dochodzi.</p>
     <p class="pod" id="pod"></p>
     <p style="margin-top:22px"><a class="btn" id="mail1" href="#kontakt">Wyślij zapytanie z tą wyceną</a></p>
   </div>
@@ -235,7 +235,7 @@ dialog .akcje{justify-content:flex-end}dialog .akcje .btn{flex:0 0 auto}
 <p id="kosztp" style="margin:20px 0 34px;color:var(--t2);max-width:66ch"></p>
 <table class="koszt"><tbody>
 <tr><th scope="row">Korekta</th><td id="kk"></td><td>Literówki, przecinki, ortografia. Zrób ją przed składem, bo poprawki w złożonym tekście przesuwają strony.</td></tr>
-<tr><th scope="row">Skład, okładka, e-book</th><td id="ks2"></td><td>Moja cena netto za komplet, z VAT 971,70 zł. U innych sam skład powieści na 250 stron kosztuje od 299 do ponad 1900 zł, a okładka zwykle 300–700 zł.</td></tr>
+<tr><th scope="row">Skład, okładka, e-book</th><td id="ks2"></td><td>Moja cena za komplet, na fakturze z VAT 971,70 zł. U innych sam skład powieści na 250 stron kosztuje od 299 do ponad 1900 zł, a okładka zwykle 300–700 zł.</td></tr>
 <tr><th scope="row">Numer ISBN</th><td>0 zł</td><td>Nadaje go Biblioteka Narodowa w serwisie e-isbn.pl, także osobie bez firmy. Dostajesz od razu 10 numerów: osobny jest potrzebny na papier i na e-book.</td></tr>
 <tr><th scope="row">Egzemplarze obowiązkowe</th><td>2 albo 17 książek</td><td>Dwie przy nakładzie do 100 sztuk, siedemnaście przy większym. Dolicz je do nakładu.</td></tr>
 <tr><th scope="row">Druk</th><td>zależy od nakładu</td><td>Do wyceny drukarnia potrzebuje formatu, liczby stron, papieru i rodzaju oprawy. Pierwsze trzy masz już z podglądu.</td></tr>
@@ -261,6 +261,6 @@ dialog .akcje{justify-content:flex-end}dialog .akcje .btn{flex:0 0 auto}
 <input type="file" id="f" class="vh" accept=".docx,.txt,.md" tabindex="-1" aria-label="Plik z tekstem książki">
 <div id="upusc" aria-hidden="true">Upuść plik tutaj</div>
 <dialog id="okno" aria-labelledby="okh"><h2 id="okh">Wklej tekst</h2><textarea id="tx" aria-label="Tekst książki" placeholder="Najlepiej z tytułem, autorem i rozdziałami"></textarea><div class="akcje"><button class="btn g" id="anul">Anuluj</button><button class="btn" id="zloz">Złóż książkę</button></div></dialog>
-<script src="app.js?v=c41f26e5" defer></script>
+<script src="app.js?v=3681c68c" defer></script>
 </body>
 </html>
