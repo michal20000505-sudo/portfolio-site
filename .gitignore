@@ -56,3 +56,14 @@ api/data/
 
 # Screenshots dropped in for agent context
 /image*.png
+
+# tools/reel-sscar-rok — zdjęcia klienta, muzyka i wyniki zostają poza publicznym repo (README: jak je odtworzyć)
+tools/reel-sscar-rok/assets/img/
+tools/reel-sscar-rok/prep/*.wav
+tools/reel-sscar-rok/prep/*.mp3
+tools/reel-sscar-rok/stills/
+tools/reel-sscar-rok/*.mp4
+tools/reel-sscar-rok/*.wav
+tools/reel-sscar-rok/*.jpg
+tools/reel-sscar-rok/*.log
+tools/reel-sscar-rok/list_*.txt
