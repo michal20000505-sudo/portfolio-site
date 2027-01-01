@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zacisze: strona z kalkulatorem rolet | Michał Jarosiński</title>
+<meta name="robots" content="index, follow, max-image-preview:large"><meta name="description" content="Strona firmy montującej rolety zewnętrzne: okno w nagłówku zmienia rozmiar razem z suwakami, a cena przelicza się od razu. Projekt pokazowy.">
+<link rel="canonical" href="https://m-jaro.pl/przyklad_6/"><meta name="author" content="Michał Jarosiński">
+<meta property="og:type" content="website"><meta property="og:url" content="https://m-jaro.pl/przyklad_6/"><meta property="og:title" content="Zacisze: strona z kalkulatorem rolet | Michał Jarosiński"><meta property="og:description" content="Strona firmy montującej rolety zewnętrzne: okno w nagłówku zmienia rozmiar razem z suwakami, a cena przelicza się od razu. Projekt pokazowy.">
+<meta property="og:image" content="https://m-jaro.pl/thumbnails/web/zacisze.webp"><meta property="og:image:width" content="1600"><meta property="og:image:height" content="900"><meta property="og:site_name" content="Michał Jarosiński Portfolio"><meta property="og:locale" content="pl_PL"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="base.css">
+<style>
+.hero{padding:0;position:relative}
+.top{display:grid}.photo,.say{grid-area:1/1}
+.photo{position:relative;overflow:hidden;aspect-ratio:2752/1186;background:#fbe8d2}
+.scene{position:absolute;left:0;top:0;width:100%;aspect-ratio:2752/1536;margin-top:-7.6%;container-type:inline-size}
+.scene *{--u:calc(100cqw/2752)}
+.scene>img{position:absolute;left:0;width:100%;height:auto;display:block}
+.scene>.front{left:auto;right:0;width:calc(1512*var(--u));top:calc(1176*var(--u));pointer-events:none}
+/* 1 cm of the window = 3.9 px of the photo; the frame is a nine-slice border, the panes fill the middle */
+.win{position:absolute;box-sizing:border-box;top:calc(248*var(--u));left:calc((1963 - var(--w)*1.95)*var(--u));width:calc((var(--w)*3.9 + 115)*var(--u));height:calc((var(--h)*3.9 + 138)*var(--u));border-style:solid;border-color:transparent;border-width:calc(174*var(--u)) calc(186*var(--u)) calc(80*var(--u)) calc(70*var(--u));border-image:url(okno.webp) 174 186 80 70 stretch;transition:width .3s,height .3s,left .3s}
+.glass{display:flex;height:100%;background:#1c1b1d}
+.glass img{display:block;height:100%;flex:1 1 0;min-width:0;object-fit:cover;object-position:50% 80%}
+.glass .post{flex:0 0 calc(64*var(--u));object-fit:fill}
+.one .post,.one .post+img{display:none}
+.open{position:absolute;overflow:hidden;left:calc(-53*var(--u));right:calc(-88*var(--u));top:calc(-61*var(--u));bottom:calc(-55*var(--u))}
+.shut{position:absolute;inset:0;background:url(pancerz.webp) bottom/100% calc(1080*var(--u));transform:translateY(-101%);transition:transform 1.5s cubic-bezier(.45,.05,.4,1)}
+.open::after{content:"";position:absolute;inset:0 0 auto;height:calc(46*var(--u));background:linear-gradient(rgba(16,13,12,.62) 55%,transparent)}
+.size{position:absolute;left:calc(-63*var(--u));right:calc(-111*var(--u));top:calc(-169*var(--u));height:calc(108*var(--u));display:grid;place-items:center;color:#fff;font-weight:600;font-size:clamp(13px,calc(40*var(--u)),30px);white-space:nowrap;font-variant-numeric:tabular-nums}
+.say{position:relative;z-index:2;padding:clamp(28px,4.6vw,92px) var(--p);width:min(50%,calc(620px + var(--p)));align-self:start}
+.lead{font-size:clamp(17px,1.45vw,23px);margin:18px 0 26px;max-width:34ch;line-height:1.5}
+.lead b{white-space:nowrap}
+.btn.alt{background:var(--ink)}.btn.alt:hover{background:#000}
+.calc{padding:clamp(18px,1.7vw,30px) var(--p) clamp(28px,2.6vw,44px);display:grid;grid-template-columns:repeat(3,1fr);gap:14px clamp(24px,3.4vw,58px)}
+.calc label{display:grid;grid-template-columns:1fr auto;font-weight:650}
+.calc output{font-variant-numeric:tabular-nums}
+input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--gd);height:30px;margin:0}
+.foot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:18px 34px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px}
+.seg{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:0}
+.seg legend{position:absolute;clip-path:inset(50%)}
+.seg input{position:absolute;opacity:0}
+.seg .calc label,.seg label{display:block}
+.seg span{display:block;border:1.5px solid #7d8f85;border-radius:4px;padding:11px 16px;cursor:pointer;font-weight:550}
+.seg input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.seg input:focus-visible+span{outline:3px solid var(--g);outline-offset:2px}
+.sum strong{font-size:clamp(28px,2.7vw,42px);letter-spacing:-.02em;line-height:1.1;display:block;font-variant-numeric:tabular-nums}
+.sum small{color:var(--mut);font-size:15px}
+.tab{background:var(--soft)}.tab p{max-width:66ch;margin:14px 0 26px;color:var(--mut)}
+.tab td:not(:first-child){white-space:nowrap}
+.job{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(26px,5vw,76px);align-items:center}
+.job img{width:100%;height:auto;display:block;border-radius:4px;aspect-ratio:4/5;object-fit:cover}
+.job dl{margin-top:22px}.job dl div{display:grid;grid-template-columns:minmax(120px,.6fr) 1.4fr;gap:14px;border-bottom:1px solid var(--line);padding:11px 0}
+.job dt{color:var(--mut)}.job dd{margin:0;font-weight:550}
+.job p{margin-top:16px;max-width:58ch}
+.faq{background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:26px clamp(30px,5vw,84px)}
+.faq h3{font-size:20px;line-height:1.3;margin-bottom:6px;font-weight:650}.faq p{color:#cbd6d0;max-width:66ch}
+.faq div>div{padding:18px 0;border-bottom:1px solid #3c4a42}.faq div>div:first-child{padding-top:0}
+@media(max-width:880px){.job,.faq{grid-template-columns:1fr}.top{display:block}.say{width:auto;padding:26px var(--p) 24px}.lead{max-width:none}
+.photo{aspect-ratio:1/.98}.scene{width:212%;left:-102%;margin-top:-17%}
+.calc{grid-template-columns:1fr;gap:12px;padding:22px var(--p) 34px}.foot{padding-top:18px}.foot .btn{width:100%;text-align:center}
+.tab th,.tab td{font-size:14.5px;padding-right:9px}.tab thead th{white-space:normal}.bar .btn{padding:11px 14px;font-size:14px}}
+</style>
+</head>
+<body>
+<div class="bar"><b><i>ZACISZE</i></b><a class="btn" href="#cennik">Zobacz ceny</a></div>
+<section class="hero">
+ <div class="top">
+  <div class="say">
+   <h1>Ile kosztuje roleta na Twoje okno?</h1>
+   <p class="lead">Roleta elektryczna na okno 180 × 150 cm kosztuje z montażem <b>1110–2050 zł</b>. Ustaw wymiar swojego okna i zobacz przedział.</p>
+   <button class="btn alt" id="move">Opuść roletę</button>
+  </div>
+  <div class="photo"><div class="scene">
+   <img src="dom.webp" width="2752" height="1536" alt="Ściana domu od strony ogrodu z oknem i roletą zewnętrzną w kolorze antracytowym" fetchpriority="high">
+   <div class="win" id="win" style="--w:180;--h:150">
+    <div class="glass"><img src="szyba-l.webp" alt=""><img class="post" src="slupek.webp" alt=""><img src="szyba-p.webp" alt=""></div>
+    <div class="open"><div class="shut" id="shut"></div></div>
+    <span class="size" id="size"></span>
+   </div>
+   <img class="front" src="trawa.webp" width="1512" height="176" alt="">
+  </div></div>
+ </div>
+ <div class="calc">
+  <label>Szerokość okna<output id="ow"></output><input type="range" id="w" min="60" max="300" step="10" value="180"></label>
+  <label>Wysokość okna<output id="oh"></output><input type="range" id="h" min="60" max="250" step="10" value="150"></label>
+  <label>Liczba takich okien<output id="on"></output><input type="range" id="n" min="1" max="12" value="1"></label>
+  <div class="foot"><fieldset class="seg" id="kind"><legend>Rodzaj rolety</legend></fieldset><div class="sum" aria-live="polite"><strong id="price"></strong><small id="how"></small></div><a class="btn" href="#cennik">Zamów bezpłatny pomiar</a></div>
+ </div>
+</section>
+<section class="tab" id="cennik">
+ <h2>Ceny dla najczęstszych wymiarów</h2>
+ <p>Kwoty za jedną roletę z montażem. Dokładną cenę podajemy po bezpłatnym pomiarze.</p>
+ <div class="wrap"><table><thead><tr><th>Wymiar okna</th><th>Ręczna</th><th>Elektryczna</th><th>Podtynkowa, premium</th></tr></thead><tbody><tr><th scope="row">100 × 120 cm</th><td>610–910 zł</td><td>630–1150 zł</td><td>1090–2230 zł</td></tr><tr><th scope="row">120 × 150 cm</th><td>790–1150 zł</td><td>830–1510 zł</td><td>1510–3130 zł</td></tr><tr><th scope="row">180 × 150 cm</th><td>1060–1510 zł</td><td>1110–2050 zł</td><td>2140–4480 zł</td></tr><tr><th scope="row">100 × 220 cm</th><td>910–1310 zł</td><td>950–1750 zł</td><td>1790–3730 zł</td></tr><tr><th scope="row">240 × 220 cm</th><td>1830–2540 zł</td><td>1940–3600 zł</td><td>3950–8350 zł</td></tr></tbody></table></div>
+</section>
+<section class="faq">
+ <h2>Krótkie odpowiedzi</h2>
+ <div><div><h3>Ile kosztuje roleta zewnętrzna z montażem?</h3><p>Dla okna 120 × 150 cm: ręczna 790–1150 zł, elektryczna 830–1510 zł, podtynkowa 1510–3130 zł. Kwoty zawierają montaż.</p></div><div><h3>Czy rolety da się założyć w istniejącym domu?</h3><p>Tak. Wybiera się wtedy roletę natynkową, ze skrzynką na elewacji albo we wnęce okna. Podtynkową planuje się na etapie budowy lub ocieplenia.</p></div><div><h3>Czy roletami można sterować telefonem?</h3><p>Tak. Rolety elektryczne mogą działać według harmonogramu, razem z ogrzewaniem i oświetleniem.</p></div></div>
+</section>
+<div class="end"><p>Projekt pokazowy. Marka jest zmyślona, a ceny są przykładowe. Przyciski niczego nie wysyłają. <a href="/#work">Więcej prac: m-jaro.pl</a></p></div>
+<script>
+const $=i=>document.getElementById(i),R={r:['Ręczna',300,400],e:['Elektryczna',320,600],p:['Podtynkowa, premium',700,1500]},M=[250,430];
+const f=x=>(Math.round(x/10)*10).toLocaleString('pl-PL',{useGrouping:'min2'});
+const cost=(w,h,k,n=1)=>[1,2].map(i=>f((w*h/1e4*R[k][i]+M[i-1])*n)).join('–')+'\u00a0zł';
+let kind='e',down=0;
+for(const k in R){const l=document.createElement('label');l.innerHTML=`<input type="radio" name="k" ${k===kind?'checked':''}><span>${R[k][0]}</span>`;l.firstChild.onchange=()=>{kind=k;draw()};$('kind').append(l)}
+function draw(){const w=+$('w').value,h=+$('h').value,n=+$('n').value;
+ $('ow').textContent=w+' cm';$('oh').textContent=h+' cm';$('on').textContent=n;
+ $('price').textContent=cost(w,h,kind,n);$('how').textContent=(n>1?n+' × ':'')+(w*h/1e4).toLocaleString('pl-PL')+' m², z montażem, przedział orientacyjny';
+ $('win').style.setProperty('--w',w);$('win').style.setProperty('--h',h);$('win').classList.toggle('one',w<100);$('size').textContent=w+' × '+h+(w<90?'':' cm')}
+const roll=v=>{down=v;$('shut').style.transform=`translateY(${v*100-101}%)`;$('move').textContent=v>.9?'Podnieś roletę':'Opuść roletę'};
+['w','h','n'].forEach(i=>$(i).oninput=draw);
+$('move').onclick=()=>roll(down>.9?0:1.01);
+draw();requestAnimationFrame(()=>setTimeout(()=>roll(.38),350));
+</script>
+</body>
+</html>

@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://m-jaro.pl/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -35,7 +35,7 @@
 
   <url>
     <loc>https://m-jaro.pl/grafika.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -92,6 +92,26 @@
       <image:loc>https://m-jaro.pl/lightbox/wizyt%C3%B3wka-max-bucz.webp</image:loc>
       <image:title>Schmidt Construction — wizytówka</image:title>
       <image:caption>Wizytówka dla producenta maszyn budowlanych.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://m-jaro.pl/lightbox/katalog-balustrady.webp</image:loc>
+      <image:title>Balustrady francuskie · katalog</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://m-jaro.pl/lightbox/ksiazka-latarnik.webp</image:loc>
+      <image:title>Latarnik · książka</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://m-jaro.pl/lightbox/stoisko-yoake.webp</image:loc>
+      <image:title>YOAKE · stoisko targowe</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://m-jaro.pl/lightbox/katalog-noze.webp</image:loc>
+      <image:title>Noże i haki · księga katalogowa</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://m-jaro.pl/lightbox/karty-pociag.webp</image:loc>
+      <image:title>Nocny pociąg · karty pracy</image:title>
     </image:image>
   </url>
 
@@ -170,6 +190,50 @@
     <image:image>
       <image:loc>https://m-jaro.pl/thumbnails/web/fault-08.webp</image:loc>
       <image:title>FAULT / 08 — koncepcyjna strona edytorska</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://m-jaro.pl/przyklad_5/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://m-jaro.pl/thumbnails/web/przester.webp</image:loc>
+      <image:title>Przester: strona festiwalu</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://m-jaro.pl/przyklad_6/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://m-jaro.pl/thumbnails/web/zacisze.webp</image:loc>
+      <image:title>Zacisze: strona z kalkulatorem rolet</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://m-jaro.pl/przyklad_7/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://m-jaro.pl/thumbnails/web/instrukcja-lozko.webp</image:loc>
+      <image:title>Instrukcja montażu łóżka z modelu 3D</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://m-jaro.pl/przyklad_8/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <image:image>
+      <image:loc>https://m-jaro.pl/thumbnails/web/stoisko.webp</image:loc>
+      <image:title>YOAKE: stoisko targowe w 3D</image:title>
     </image:image>
   </url>
 

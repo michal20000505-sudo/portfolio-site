@@ -1092,6 +1092,31 @@
             object-fit: cover;
         }
 
+        .film-link,
+        .film-link img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .film-link img {
+            transition: transform 0.6s var(--ease-out);
+        }
+
+        .film-link:hover img {
+            transform: scale(1.03);
+        }
+
+        .film-row--rev {
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
+        }
+
+        .film-row--rev .film-box {
+            order: 2;
+        }
+
+        .film-link:focus-visible,
         .film-play:focus-visible {
             outline: 3px solid var(--cyan);
             outline-offset: -6px;
@@ -1291,12 +1316,22 @@
             content: 'Kliknij i obejrzyj reelsy';
         }
 
-        #work .project-item--domknij .project-img-wrapper::before {
+        #work .project-item--domknij .project-img-wrapper::before,
+        #work .project-item--przester .project-img-wrapper::before,
+        #work .project-item--zacisze .project-img-wrapper::before {
             content: 'Otwórz stronę 3D';
             width: auto;
             padding: 14px 22px;
             border-radius: 4px;
             background: rgba(18, 20, 28, 0.92);
+        }
+
+        #work .project-item--przester .project-img-wrapper::before {
+            content: 'Otwórz stronę festiwalu';
+        }
+
+        #work .project-item--zacisze .project-img-wrapper::before {
+            content: 'Otwórz kalkulator';
         }
 
         #work .project-item--fault .project-img-wrapper::before,
@@ -1371,6 +1406,16 @@
         .project-item--domknij .project-img-wrapper {
             background: #1d2bd8;
             border-color: rgba(240, 71, 31, 0.5);
+        }
+
+        .project-item--przester .project-img-wrapper {
+            background: #c9beff;
+            border-color: rgba(255, 74, 38, 0.5);
+        }
+
+        .project-item--zacisze .project-img-wrapper {
+            background: #fbe8d2;
+            border-color: rgba(251, 232, 210, 0.45);
         }
 
         .project-item--sentracker .project-img-wrapper {
@@ -1842,6 +1887,14 @@
                 margin-top: 70px;
             }
 
+            .film-row--rev {
+                grid-template-columns: 1fr;
+            }
+
+            .film-row--rev .film-box {
+                order: 0;
+            }
+
             .film-icon {
                 left: 10px;
                 bottom: 10px;
@@ -2247,6 +2300,28 @@
                         <a class="project-link" href="przyklad_4/" data-eye-title="Rozłóż na części" data-eye="Suwak rozsuwa wszystkie dziesięć elementów. Śmiało, sama się złoży.">Rozłóż ją na części <span>&rarr;</span></a>
                     </div>
                 </div>
+
+                <div class="film-row film-row--rev reveal" data-eye-title="Instrukcja montażu" data-eye="Sześć kroków i ani jednego słowa. Da się złożyć.">
+                    <div class="film-box">
+                        <a class="film-link" href="przyklad_7/" aria-label="Instrukcja montażu łóżka"><img src="thumbnails/web/instrukcja-lozko.webp" alt="Rysunek konturowy ramy łóżka, zielona belka środkowa opuszcza się na swoje miejsce" width="1600" height="900" loading="lazy"></a>
+                    </div>
+                    <div class="film-text">
+                        <h3>Instrukcja montażu łóżka</h3>
+                        <p>Z jednego modelu 3D powstało osiem stron do druku i ruchoma wersja na telefon, do której prowadzi kod QR. Kroki są bez słów, więc ten sam druk działa w Polsce i za granicą. Produkt jest przykładowy.</p>
+                        <a class="project-link" href="przyklad_7/" data-eye-title="Złóż je palcem" data-eye="Przesuń suwak i łóżko złoży się samo. Bez brakującej śruby.">Złóż łóżko <span>&rarr;</span></a>
+                    </div>
+                </div>
+
+                <div class="film-row reveal" data-eye-title="Stoisko targowe" data-eye="Słońce świeci z narożnika, bo tam nic go nie zasłania.">
+                    <div class="film-box">
+                        <a class="film-link" href="przyklad_8/" aria-label="Stoisko targowe YOAKE"><img src="thumbnails/web/stoisko.webp" alt="Wizualizacja stoiska targowego YOAKE: czerwone słońce w narożniku ścian, granatowe fale, telewizor, półki z kubkami i trybunka" width="1600" height="900" loading="lazy"></a>
+                    </div>
+                    <div class="film-text">
+                        <h3>Stoisko targowe YOAKE</h3>
+                        <p>Dwie ściany po 3 metry, zaprojektowane od razu w 3D. Czerwone słońce wschodzi w narożniku, bo tam nie zasłoni go telewizor ani półki. Na stronie złożysz ściany suwakiem i włączysz strefy do druku. Marka jest zmyślona.</p>
+                        <a class="project-link" href="przyklad_8/" data-eye-title="Złóż ściany" data-eye="Suwak zagina ściany w narożnik. Jest też wersja granatowa.">Obejrzyj stoisko <span>&rarr;</span></a>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -2417,12 +2492,50 @@
                         <div class="project-meta">
                             <span class="project-num">08</span>
                             <span class="project-cat">Web 3D · Projekt autorski</span>
-                            <span class="project-flag" data-eye-title="Najnowsza strona" data-eye="Zbudowana w grudniu 2026. Działa też na telefonie.">Nowe</span>
+                            <span class="project-flag" data-eye-title="Strona 3D" data-eye="Zbudowana w grudniu 2026. Działa też na telefonie.">Nowe</span>
                         </div>
                         <h3><a href="przyklad_3/">Domknij</a></h3>
                         <p>Interaktywna strona 3D programu do księgowości. Przewijanie prowadzi przez cały produkt: sterta faktur wpada do skanera, kwoty pojawiają się w tabeli, a dokumenty układają się w dwanaście miesięcy na jednym stole. Na końcu to Ty zatwierdzasz listopad. Marka jest zmyślona, scena działa na komputerze i telefonie.</p>
                         <div class="tags"><span>Three.js</span><span>Web Design</span><span>Motion</span></div>
                         <a class="project-link" href="przyklad_3/">Zobacz stronę 3D <span>&rarr;</span></a>
+                    </div>
+                </article>
+
+                <article class="project-item project-item--przester reveal" data-eye-title="Przester" data-eye="Festiwal, którego nie ma, ale bilety już wyglądają prawdziwie.">
+                    <div class="project-img-wrapper link-hover">
+                        <a href="przyklad_5/" data-eye-title="Link do strony festiwalu" data-eye="Na dole przełączysz zaślepkę z licznikiem na pełną stronę.">
+                            <img src="thumbnails/web/przester.webp" alt="Przester - strona festiwalu muzyki elektronicznej z wielkim tytułem na tle pomarańczowej tarczy" width="1600" height="900" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-num">09</span>
+                            <span class="project-cat">Web Design · Projekt autorski</span>
+                            <span class="project-flag">Nowe</span>
+                        </div>
+                        <h3><a href="przyklad_5/">Przester</a></h3>
+                        <p>Strona festiwalu muzyki elektronicznej, która rośnie razem z wydarzeniem. Najpierw odlicza dni i zbiera adresy, potem zmienia się w pełną stronę ze składem, biletami, aktualnościami i wersją angielską. Festiwal, daty i artyści są zmyśleni.</p>
+                        <div class="tags"><span>Web Design</span><span>Typografia</span><span>PL / EN</span></div>
+                        <a class="project-link" href="przyklad_5/">Zobacz stronę <span>&rarr;</span></a>
+                    </div>
+                </article>
+
+                <article class="project-item project-item--zacisze reveal" data-eye-title="Zacisze" data-eye="Zmień szerokość okna i patrz na zdjęcie. Cena liczy się sama.">
+                    <div class="project-img-wrapper link-hover">
+                        <a href="przyklad_6/" data-eye-title="Link do kalkulatora" data-eye="Kliknij „Opuść roletę”. Jest na co popatrzeć.">
+                            <img src="thumbnails/web/zacisze.webp" alt="Zacisze - strona z kalkulatorem ceny rolet zewnętrznych i oknem, które zmienia rozmiar" width="1600" height="900" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <span class="project-num">10</span>
+                            <span class="project-cat">Web Design · Projekt pokazowy</span>
+                            <span class="project-flag">Nowe</span>
+                        </div>
+                        <h3><a href="przyklad_6/">Zacisze</a></h3>
+                        <p>Strona firmy montującej rolety zewnętrzne. Przesuwasz suwak, okno na zdjęciu zmienia wymiary, a przedział ceny liczy się od razu. Klient wie, ile zapłaci, zanim zadzwoni. Marka jest zmyślona, a ceny są przykładowe.</p>
+                        <div class="tags"><span>Web Design</span><span>Kalkulator</span><span>UX</span></div>
+                        <a class="project-link" href="przyklad_6/">Policz cenę <span>&rarr;</span></a>
                     </div>
                 </article>
 
@@ -2436,7 +2549,7 @@
                     </div>
                     <div class="project-info">
                         <div class="project-meta">
-                            <span class="project-num">09</span>
+                            <span class="project-num">11</span>
                             <span class="project-cat">Motion Design · Reels</span>
                             <span class="project-flag" data-eye-title="Nowa zakładka" data-eye="Świeża sekcja portfolio. Tu wszystko się rusza.">Nowe</span>
                         </div>
@@ -2455,7 +2568,7 @@
                     </div>
                     <div class="project-info">
                         <div class="project-meta">
-                            <span class="project-num">10</span>
+                            <span class="project-num">12</span>
                             <span class="project-cat">Creative Dev · Editorial</span>
                         </div>
                         <h3><a href="przyklad_1/dist/">FAULT / 08</a></h3>
@@ -2473,7 +2586,7 @@
                     </div>
                     <div class="project-info">
                         <div class="project-meta">
-                            <span class="project-num">11</span>
+                            <span class="project-num">13</span>
                             <span class="project-cat">Creative Dev · Product Campaign</span>
                         </div>
                         <h3><a href="przyklad_2/dist/">SENTRACKER TRC-01</a></h3>
@@ -2491,11 +2604,11 @@
                     </div>
                     <div class="project-info">
                         <div class="project-meta">
-                            <span class="project-num">12</span>
+                            <span class="project-num">14</span>
                             <span class="project-cat">Branding · Print</span>
                         </div>
                         <h3><a href="grafika.html">Portfolio Graficzne</a></h3>
-                        <p>Pełna kolekcja projektów graficznych: branding, plakaty, DTP oraz materiały reklamowe. Zobacz
+                        <p>Pełna kolekcja projektów graficznych: branding, plakaty, katalogi, książki oraz materiały reklamowe. Zobacz
                             wyselekcjonowane prace z lat 2014-2026.</p>
                         <div class="tags"><span>Branding</span><span>Print</span><span>Art Direction</span></div>
                         <a class="project-link" href="grafika.html">Zobacz galerię <span>&rarr;</span></a>
