@@ -17,9 +17,10 @@ Motyw: licznik dni od otwarcia (2.01.2024 = 0, 2.01.2027 = 1096). Dzień i data 
 - `src/shots.js`: lista ujęć (zdjęcie, uderzenie muzyki, dzień, podpis). `src/time.js`: siatka muzyki, 120 uderzeń na minutę.
 - `src/main.js`: choreografia i napisy. `src/gl.js`: shader sceny, płomienie, poświata, rozmycie ruchu.
 - `prep/prep.py`: usunięcie wklejonych podpisów (LaMa), rozmycie tablic, dobudowa kadru, mapy głębi. Wymaga `opencv-python-headless`, `onnxruntime`, `model/lama.onnx`, `model/depth.onnx`.
-- `prep/music_edit.py`: skrót utworu do 50 s i efekty, wynik `music.wav` (−13,5 LUFS).
+  Modele z Hugging Face: `Carve/LaMa-ONNX` (`lama_fp32.onnx`) i `onnx-community/depth-anything-v2-small` (`onnx/model.onnx`).
+- `prep/music_edit.py`: skrót utworu do 50 s i efekty, wynik `music.wav` (−13,5 LUFS). Polecenie do muzyki: `prep/lyria_prompt.txt`.
 
-Zdjęcia, klatki, muzyka i filmy nie są w repo, bo repo jest publiczne. Rdzeń, fonty i `node_modules` pochodzą z `../reel-sscar`.
+Zdjęcia, klatki, muzyka i filmy nie są w repo, bo repo jest publiczne. Na HARDPC: zdjęcia źródłowe i treść postów w `assets/source/` (katalog dla `prep.py`, modele dograć do `assets/source/model/`), gotowy film jako `SSCAR_3_urodziny*.mp4`. Rdzeń, fonty i `node_modules` pochodzą z `../reel-sscar`.
 
 ## Render
 `node record.js stills 12.1 30.3` i `python sheet.py stills/a.jpg 12.1 30.3`: pojedyncze klatki.
