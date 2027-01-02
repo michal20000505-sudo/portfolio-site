@@ -67,3 +67,15 @@ tools/reel-sscar-rok/*.wav
 tools/reel-sscar-rok/*.jpg
 tools/reel-sscar-rok/*.log
 tools/reel-sscar-rok/list_*.txt
+
+# tools/reel-sscar-3lata — zdjęcia klienta, muzyka i wyniki zostają poza publicznym repo (README: jak je odtworzyć)
+tools/reel-sscar-3lata/assets/
+tools/reel-sscar-3lata/prep/*.wav
+tools/reel-sscar-3lata/prep/*.mp3
+tools/reel-sscar-3lata/prep/__pycache__/
+tools/reel-sscar-3lata/stills/
+tools/reel-sscar-3lata/*.mp4
+tools/reel-sscar-3lata/*.wav
+tools/reel-sscar-3lata/*.jpg
+tools/reel-sscar-3lata/*.log
+tools/reel-sscar-3lata/list.txt
